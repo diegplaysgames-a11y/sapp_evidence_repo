@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "architecture_version": "SAPP v0.1.2.9",
+  "frozen_llm_backbone": "Qwen3.5-9B-Q4_K_M (GGUF, 0 weight gradients)",
+  "hardware_envelope": "1x AMD Radeon RX 9060 XT (16 GiB VRAM, Consumer Local Workstation, $0.00 Cloud/API Spend)",
+  "ip_protection_note": "Binary .sappneuro connectome payloads are withheld as proprietary IP; SHA-256 digests and byte sizes are published below for cryptographic state-progression provenance.",
+  "checkpoints": [
+    {
+      "stage": "after_slice3_multirepo",
+      "checkpoint_id": "sapp_cortical_ring_v0_1_2_9_after_slice3_multirepo",
+      "byte_size": 29215,
+      "sha256": "9e947a8dc607b7e3ad7b83904f1fbcf78aaa8f6d8a69ecd684caa15dbc247d4d",
+      "description": "End of Slice 3 (20/118, Cold Start -> 9 Engrams, CRC 0x46d589ca)"
+    },
+    {
+      "stage": "after_slice4_multirepo",
+      "checkpoint_id": "sapp_cortical_ring_v0_1_2_9_after_slice4_multirepo",
+      "byte_size": 47120,
+      "sha256": "ed5444c5d5472cec91e68bdfc2b1b9baf67e6d410473f4953a4220d8ae79abb5",
+      "description": "End of Slice 4 (40/118, 23 Engrams)"
+    },
+    {
+      "stage": "after_slice5_multirepo",
+      "checkpoint_id": "sapp_cortical_ring_v0_1_2_9_after_slice5_multirepo",
+      "byte_size": 60622,
+      "sha256": "7550d3f0a9e88b6b730bedb8aad35324dea8b0324ea2d05fc7762ef29cafc606",
+      "description": "End of Slice 5 (60/118, Percolation Phase Transition -> 35.0% Pass Rate, 38 Engrams)"
+    },
+    {
+      "stage": "after_slice6_multirepo",
+      "checkpoint_id": "sapp_cortical_ring_v0_1_2_9_after_slice6_multirepo",
+      "byte_size": 70937,
+      "sha256": "a3bfb360ad8091cd6a8e1cd62874b2c8fb72fdc4ddf578440417d59421addf73",
+      "description": "End of Slice 6 (78/118, 38.89% Pass Rate, 49 Engrams \u2014 Seed Input for Hermetic Slice 3 Arm B)"
+    },
+    {
+      "stage": "after_slice2",
+      "checkpoint_id": "sapp_cortical_ring_v0_1_2_9_after_slice2",
+      "byte_size": 82999,
+      "sha256": "f0d93dfe9adcb5c8ad77cfbde0489458711bec03210e371fedd03f6264301983",
+      "description": "End of Slice 2 (98/118, SymPy Transfer -> 35.0% Pass Rate, 61 Engrams)"
+    },
+    {
+      "stage": "after_slice1_final_118gauntlet",
+      "checkpoint_id": "sapp_cortical_ring_v0_1_2_9_118gauntlet",
+      "byte_size": 94898,
+      "sha256": "aa654c72f92891cb09c1a630d7356d503589a952e9323f0978227d03b82bd66b",
+      "description": "End of Slice 1 / Complete 118-Instance Gauntlet (118/118, 72 Engrams, 907,219 STDP Updates, CRC 0x4adcd10a)"
+    },
+    {
+      "stage": "after_slice3_seeded_s456_ab",
+      "checkpoint_id": "sapp_cortical_ring_v0_1_2_9_after_slice3_seeded_s456_ab",
+      "byte_size": 77293,
+      "sha256": "7b76e7e5980b249af7baee2739cb72fb0ba422b2d92ea44b740b7c30b523bcf0",
+      "description": "End of Hermetic Slice 3 Arm B Seeded Run (6/20 = 30.0% Pass Rate, 2.00x over Cold Arm A, CRC 0x322e8c25)"
+    }
+  ]
+}

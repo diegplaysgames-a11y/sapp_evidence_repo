@@ -1,0 +1,164 @@
+{
+  "total_evaluated": 20,
+  "resolved": 7,
+  "pass_rate_pct": 35.0,
+  "scrammed": 9,
+  "failed_attempts": 4,
+  "results": [
+    {
+      "instance_id": "sympy__sympy-15011",
+      "repo": "sympy/sympy",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 11,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "sympy__sympy-15308",
+      "repo": "sympy/sympy",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 3,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "\\right)' == '\\\\mathrm{tr}... (A \\\\right )'\nE     \nE     - \\mathrm{tr}\\left (A \\right )\nE     + \\operatorname{Tr}\\left(A\\right)\n                               DO *NOT* COMMIT!                               \n=========================== short test summary info ===========================\nFAILED sympy/printing/tests/test_latex.py::test_trace - AssertionError: asser...\n1 failed, 125 deselected in 3.21s"
+    },
+    {
+      "instance_id": "sympy__sympy-15345",
+      "repo": "sympy/sympy",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 10,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "sympy__sympy-15346",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "sympy__sympy-15609",
+      "repo": "sympy/sympy",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "sympy__sympy-15678",
+      "repo": "sympy/sympy",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 22,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "here f(x) = f(x)\nE    +    and   exp(x) = exp(x)\nE    +  and   Derivative(y, x) = Derivative(y, x)\nE    +  and   exp(x) = exp(x)\n                               DO *NOT* COMMIT!                               \n=========================== short test summary info ===========================\nFAILED sympy/geometry/tests/test_util.py::test_idiff - assert y*exp(x) == ((y...\n1 failed, 4 deselected in 0.91s"
+    },
+    {
+      "instance_id": "sympy__sympy-16106",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "sympy__sympy-16281",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "sympy__sympy-16503",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "sympy__sympy-16792",
+      "repo": "sympy/sympy",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 10,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "sympy__sympy-17022",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "sympy__sympy-17139",
+      "repo": "sympy/sympy",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 4,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "sympy__sympy-17630",
+      "repo": "sympy/sympy",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 14,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "ct(f\"Unknown config option: {key}\\n\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n                               DO *NOT* COMMIT!                               \n=========================== short test summary info ===========================\nFAILED sympy/matrices/expressions/tests/test_matadd.py::test_zero_matrix_add\n1 failed, 1 passed, 21 deselected, 1 warning in 0.46s"
+    },
+    {
+      "instance_id": "sympy__sympy-17655",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "sympy__sympy-18057",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "sympy__sympy-18087",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "sympy__sympy-18189",
+      "repo": "sympy/sympy",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "sympy__sympy-18199",
+      "repo": "sympy/sympy",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 6,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "nknown config option: {key}\\n\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n                               DO *NOT* COMMIT!                               \n=========================== short test summary info ===========================\nFAILED sympy/solvers/tests/test_solveset.py::test_solve_modular - assert Cond...\n1 failed, 130 deselected, 1 xfailed, 1 warning in 2.47s"
+    },
+    {
+      "instance_id": "sympy__sympy-18532",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "sympy__sympy-18621",
+      "repo": "sympy/sympy",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 3,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    }
+  ]
+}

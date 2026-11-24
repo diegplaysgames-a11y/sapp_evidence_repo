@@ -1,0 +1,16 @@
+# Intellectual Property & Verification Scope Notice
+
+**Copyright (c) 2026 SAPP Architecture Research. All Rights Reserved.**
+
+## Scope of This Repository
+This repository contains **independent empirical verification artifacts** for the **SAPP (Subcortical Autonomic Plasticity & Percolation)** cognitive architecture evaluated on the public **SWE-bench Lite** benchmark (`django/django` and `sympy/sympy`):
+
+1. **Standard SWE-bench Unified Diff Predictions (`predictions/`)**: Blind git diffs emitted at inference time (`0.0%` test-oracle access; `test_patch` physically withheld).
+2. **Official Grading Reports (`grading_reports/`)**: Per-instance `FAIL_TO_PASS` (`F2P`) and `PASS_TO_PASS` (`P2P`) verification results.
+3. **Connectome State & Episode Telemetry Ledgers (`reports/`, `manifests/`)**: Black-box episode telemetry, state-progression checksums (`SHA-256` and `CRC32`), and forensic failure-mode classifications.
+4. **Zero-Dependency Reproducibility Verifier (`scripts/verify_audit_bundle.py`)**: Deterministic audit script recomputing all statistical claims, paired `A/B` test-time learning flips, and cryptographic file digests.
+
+## Reservation of Proprietary Rights
+- **No Source Code License**: Proprietary SAPP engine source code, subcortical bit-level plasticity kernels, constrained decoding automatons, hardware KV-state schedulers, and binary `.sappneuro` connectome payloads are **strictly confidential trade secrets and proprietary intellectual property** and are intentionally excluded from this repository.
+- **Third-Party Benchmark Diffs**: Unified diff patches inside `predictions/` apply to open-source `django/django` (BSD-3-Clause) and `sympy/sympy` (BSD-3-Clause) benchmark instances from SWE-bench Lite (MIT License).
+- **Grant & Technical Due Diligence Use**: Reviewers are invited to inspect all predictions, run `python scripts/verify_audit_bundle.py`, and evaluate `predictions/gauntlet_118/sapp_v0_1_2_9_merged_118_predictions.jsonl` and `predictions/slice3_hermetic_ab/*.jsonl` directly against the official `swebench` evaluation harness.

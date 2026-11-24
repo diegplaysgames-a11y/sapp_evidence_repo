@@ -1,0 +1,9 @@
+﻿=== SAPP v0.1.2.9 SLICE 3 SEEDED A/B PROOF STARTED 2026-11-23T23:08:24.4561072-05:00 (Done=0/20) ===
+
+>>> [START ARM B] Slice 3 Seeded (20 instances — django/django, S4-6 Connectome) @ 2026-11-23T23:08:24.4633555-05:00 | Brain Console http://127.0.0.1:7878 <<<
+==================================================================================================
+  SAPP v0.1.2.9 SLICE 3 HEAD-TO-HEAD A/B TEST-TIME LEARNING COMPARISON (IDENTICAL FROZEN BINARY)  
+==================================================================================================
+  Arm A (Cold Blank 0-Engram Baseline) : 3 / 20 RESOLVED (15.0%) | Pristine SCRAMs: 11 | Failed: 6
+  Arm B (Seeded Slices 4-6 Connectome) : 6 / 20 RESOLVED (30.0%) | Pristine SCRAMs: 10 | Failed: 4
+==================================================================================================
