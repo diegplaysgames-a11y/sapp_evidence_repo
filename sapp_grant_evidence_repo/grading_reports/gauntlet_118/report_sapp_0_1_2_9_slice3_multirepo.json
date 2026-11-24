@@ -1,0 +1,154 @@
+{
+  "total_evaluated": 20,
+  "resolved": 3,
+  "pass_rate_pct": 15.0,
+  "scrammed": 11,
+  "failed_attempts": 6,
+  "results": [
+    {
+      "instance_id": "django__django-10924",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 16,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "e \"<SWE_BENCH_REPO_CACHE>/django__django\\tests\\model_fields\\test_filepathfield.py\", line 21, in test_callable_path\n    self.assertEqual(field.path(), path)\n                     ^^^^^^^^^^^^\nTypeError: 'NoneType' object is not callable\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (errors=1)"
+    },
+    {
+      "instance_id": "django__django-11001",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-11039",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-11049",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 3,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "t_invalid_string\n    self.assertEqual(\nAssertionError: '[DD] [[HH:]MM:]ss[.uuuuuu] format.' != \"'not a datetime' value has an invalid fo[50 chars]mat.\"\n- [DD] [[HH:]MM:]ss[.uuuuuu] format.\n+ 'not a datetime' value has an invalid format. It must be in [DD] [[HH:]MM:]ss[.uuuuuu] format.\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)"
+    },
+    {
+      "instance_id": "django__django-11099",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 4,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-11179",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 1,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-11283",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-11422",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-11583",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 12,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "Data\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py\", line 1240, in resolve\n    s = self._flavour.realpath(self, strict=strict)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen ntpath>\", line 722, in realpath\nOSError: _getfinalpathname: embedded null character in path\n\n----------------------------------------------------------------------\nRan 2 tests in 0.161s\n\nFAILED (errors=2)"
+    },
+    {
+      "instance_id": "django__django-11620",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 12,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": " in _mock_call\n    return self._execute_mock_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<LOCAL_HOST>'s PC\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\unittest\\mock.py\", line 1193, in _execute_mock_call\n    raise effect\ndjango.http.response.Http404\n\n----------------------------------------------------------------------\nRan 1 test in 0.054s\n\nFAILED (errors=1)"
+    },
+    {
+      "instance_id": "django__django-11630",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-11742",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 52,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "ce value.', hint=None, obj=<django.db.models.fields.CharField: field>, id='fields.E008'>\n\n- [<Error: level=40, msg='The max_length of the field must be at least the length of the longest choice value.', hint=None, obj=<django.db.models.fields.CharField: field>, id='fields.E008'>]\n+ []\n\n----------------------------------------------------------------------\nRan 2 tests in 0.003s\n\nFAILED (failures=3)"
+    },
+    {
+      "instance_id": "django__django-11815",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-11848",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 10,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "^^^^^^^\n  File \"<SWE_BENCH_REPO_CACHE>/django__django\\django\\utils\\http.py\", line 195, in parse_http_date\n    raise ValueError(\"%r is not a valid date\" % date) from exc\nValueError: 'Friday, 31-Dec-99 08:49:37 GMT' is not a valid date\n\n----------------------------------------------------------------------\nRan 2 tests in 0.004s\n\nFAILED (errors=7)"
+    },
+    {
+      "instance_id": "django__django-11964",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-11999",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 7,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-12113",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-12125",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-12184",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-12284",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    }
+  ]
+}

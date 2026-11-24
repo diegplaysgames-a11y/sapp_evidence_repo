@@ -1,0 +1,28 @@
+=== SAPP v0.1.2.9 (alpha-12.9) 118-INSTANCE MULTI-REPO GAUNTLET STARTED 2026-11-22T08:08:54.8266438-05:00 ===
+
+>>> [START SLICE] Slice 3 (20 instances � django/django) @ 2026-11-22T08:08:54.8605304-05:00 | Brain Console http://127.0.0.1:7878 <<<
+[ERROR] sapp_eval_runner_v0_1_2_9 exited with code -1073740791 on slice3_multirepo
+=== SAPP v0.1.2.9 (alpha-12.9) 118-INSTANCE MULTI-REPO GAUNTLET RESUMED 2026-11-22T11:48:39.4533163-05:00 ===
+
+>>> [RESUME SLICE] Slice 3 (20 instances � django/django) from offset=7 (remaining=13) @ 2026-11-22T11:48:39.5602909-05:00 | Brain Console http://127.0.0.1:7878 <<<
+[GRADED slice3_multirepo] 3 / 20 RESOLVED (15.0%) | Pristine SCRAMs: 11 | Failed Attempts: 6
+
+>>> [START SLICE] Slice 4 (20 instances � django/django) @ 2026-11-22T15:53:37.5386982-05:00 | Brain Console http://127.0.0.1:7878 <<<
+[ERROR] sapp_eval_runner_v0_1_2_9 exited with code -1073741819 on slice4_multirepo
+=== SAPP v0.1.2.9 (alpha-12.9) 118-INSTANCE MULTI-REPO GAUNTLET RESUMED 2026-11-22T20:44:27.4624356-05:00 ===
+
+>>> [RESUME SLICE] Slice 4 (20 instances � django/django) from offset=7 (remaining=13) @ 2026-11-22T20:44:27.5192275-05:00 | Brain Console http://127.0.0.1:7878 <<<
+[GRADED slice4_multirepo] 4 / 20 RESOLVED (20.0%) | Pristine SCRAMs: 5 | Failed Attempts: 11
+
+>>> [START SLICE] Slice 5 (20 instances � django:19 + sympy:1) @ 2026-11-22T23:34:07.8176988-05:00 | Brain Console http://127.0.0.1:7878 <<<
+[GRADED slice5_multirepo] 7 / 20 RESOLVED (35.0%) | Pristine SCRAMs: 5 | Failed Attempts: 8
+
+>>> [START SLICE] Slice 6 (18 instances � django:9 + sympy:9) @ 2026-11-23T04:20:31.0577627-05:00 | Brain Console http://127.0.0.1:7878 <<<
+[GRADED slice6_multirepo] 7 / 18 RESOLVED (38.89%) | Pristine SCRAMs: 7 | Failed Attempts: 4
+
+>>> [START SLICE] Slice 2 (20 instances � sympy/sympy) @ 2026-11-23T08:51:08.4508389-05:00 | Brain Console http://127.0.0.1:7878 <<<
+[GRADED slice2] 7 / 20 RESOLVED (35.0%) | Pristine SCRAMs: 8 | Failed Attempts: 5
+
+>>> [START SLICE] Slice 1 (20 instances � sympy/sympy) @ 2026-11-23T15:09:34.4353250-05:00 | Brain Console http://127.0.0.1:7878 <<<
+[GRADED slice1] 7 / 20 RESOLVED (35.0%) | Pristine SCRAMs: 9 | Failed Attempts: 4
+=== SAPP v0.1.2.9 118-INSTANCE GAUNTLET COMPLETE 2026-11-23T21:31:44.6960113-05:00 ===
