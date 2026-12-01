@@ -1,11 +1,14 @@
-# SAPP — Independent Benchmark & Test-Time Learning Verification Repository (`v0.1.2.9` & `v0.1.3.0-alpha.0`)
+# SAPP — Independent Benchmark & Silicon Test-Time Learning Verification Repository (`v0.1.2.9` – `v0.1.4.4`)
 
 > **Grant & Technical Due-Diligence Evidence Bundle**  
-> **Hardware Envelope**: `1x AMD Radeon RX 9060 XT` (`16 GiB` Consumer GPU) · **Frozen Backbone**: `Qwen3.5-9B-Q4_K_M` (`0` Gradient Updates) · **Cloud/API Spend**: **`$0.00`**
+> **Hardware Envelope**: `1x AMD Radeon RX 9060 XT` (`16 GiB` Consumer GPU · `8.66 GiB` Peak VRAM · `~330 MB` Host RAM)  
+> **Frozen Backbone**: `Qwen3.5-9B-Q4_K_M` (`5.6 GiB` GGUF · **`0` Gradient Updates**) · **Cloud/API Spend**: **`$0.00`**
 
-This repository provides **cryptographically verifiable empirical artifacts** for the **SAPP (Subcortical Autonomic Plasticity & Percolation)** cognitive architecture on the public **SWE-bench Lite** benchmark (`django/django` and `sympy/sympy`).
+This repository provides **cryptographically verifiable empirical artifacts** for the **SAPP (Subcortical Autonomic Plasticity & Percolation)** cognitive architecture across:
+1. **Official `SWE-bench Verified` (`250 / 500` Instances Completed across 7 Repositories)** — including the **Generative Wheel of Experience (`Wave 1 -> Wave 2`)** zero-oracle test-time learning proof (**`22.40% -> 27.20%` `RESOLVED`, `+21.43%` relative lift** on frozen `9B` weights, **`93.60%–96.00%` strict `PASS_TO_PASS` preservation**, and **`245 / 250` (`98.00%`) free of `REGRESSION (P2P Fail)` verdicts**; Wave 3 & Sweeps 3–4 active).
+2. **Official `SWE-bench Lite` (`118`-Instance Multi-Repo Gauntlet + Hermetic `Slice 3` `A/B` Proof)** — **`29.66%` overall (`35.90%` post-percolation, `38.89%` peak)** and **`15.00% -> 30.00%` (`2.00x`)** causal seeded `A/B` doubling.
 
-To protect core intellectual property (`NOTICE_PROPRIETARY_IP.md`), proprietary SAPP engine source code and binary `.sappneuro` connectome payloads are withheld. Everything a technical reviewer needs to independently verify SAPP's empirical claims—**raw unified `git diff` predictions, official `F2P`/`P2P` grading reports, episode-by-episode telemetry ledgers, checkpoint `SHA-256` chains, and a zero-dependency verification suite**—is included in full.
+To protect core intellectual property (`NOTICE_PROPRIETARY_IP.md`), proprietary SAPP Rust source code and binary `.sappneuro` connectome payloads are withheld. Everything a technical reviewer needs to independently verify SAPP's empirical claims—**raw unified `git diff` predictions, official `F2P`/`P2P` grading reports, episode-by-episode telemetry & skill-routing ledgers, checkpoint `SHA-256` chains, and a zero-dependency verification suite**—is included in full.
 
 ---
 
@@ -17,9 +20,17 @@ Requires only standard **Python 3.8+** (`0` third-party packages):
 python scripts/verify_audit_bundle.py
 ```
 
-To independently re-grade all `118` unified diffs or the `20 vs. 20` Hermetic `A/B` runs using the official open-source `SWE-bench` Docker harness:
+To independently re-grade SAPP's unified diffs using the official open-source `SWE-bench` Docker harness:
 
 ```bash
+# Official SWE-bench Verified (First 250 / 500 Instances: Sweeps 1 + 2)
+python -m swebench.harness.run_evaluation \
+  --dataset_name princeton-nlp/SWE-bench_Verified \
+  --predictions_path predictions/verified_500/merged_sweeps1_2_250_predictions.jsonl \
+  --max_workers 4 \
+  --run_id sapp_verified_sweeps1_2_250
+
+# Official SWE-bench Lite (118-Instance Multi-Repo Gauntlet)
 python -m swebench.harness.run_evaluation \
   --dataset_name princeton-nlp/SWE-bench_Lite \
   --predictions_path predictions/gauntlet_118/sapp_v0_1_2_9_merged_118_predictions.jsonl \
@@ -29,7 +40,27 @@ python -m swebench.harness.run_evaluation \
 
 ---
 
-## Headline Empirical Results (`SAPP v0.1.2.9`)
+## Part I — Official `SWE-bench Verified` (`250 / 500` Instances & Experience Wheel Proof)
+
+### A. `Sweeps 1 + 2` Summary (`7` Open-Source Repositories, `0` Gradient Updates)
+
+| Benchmark Stage | Repositories (`N`) | Emitted | `SCRAM`s | Official `RESOLVED` | Precision | Strict `P2P` (`Non-Regression Verdicts`) | Connectome |
+|---|---|---:|---:|---:|---:|---:|---|
+| **Sweep 1 (`v0.1.4.1`)** | `astropy`, `sklearn`, `matplotlib`, `seaborn`, `xarray`, `django` (`125`) | `56` | `69` | **`35 / 125` (`28.00%`)** | **`62.50%`** | **`120 / 125` (`96.00%`)** · `123/125` (`98.40%`) | `91` Engrams |
+| **Sweep 2 — Wave 1 (`v0.1.4.1`)** | `django/django` (106), `pytest-dev/pytest` (19) (`125`) | `49` | `76` | **`28 / 125` (`22.40%`)** | **`57.14%`** | **`115 / 125` (`92.00%`)** · `123/125` (`98.40%`) | `105` Engrams |
+| **Sweep 2 — Wave 2 (`v0.1.4.3` Wheel)** | Recycle `76` Endogenous `SCRAM`s (`0.0%` Oracle Signal) (`125`) | **`60` (`+11`)** | **`65`** | **`34 / 125` (`27.20%`)** | **`56.67%`** | **`114 / 125` (`91.20%`)** · `122/125` (`97.60%`) | **`116` Engrams** |
+| **Cumulative (`250 / 500`)** | **7 Repositories (`250` Verified Instances)** | **`116`** | **`134`** | **`69 / 250` (`27.60%`)** | **`59.48%`** | **`234 / 250` (`93.60%`)** · `245/250` (`98.00%`) | `1.56M` STDP |
+
+### B. Generative Wheel of Experience (`Wave 1 -> Wave 2`): `+21.43%` Relative Solve-Rate Lift Without Oracle Signal
+At the end of Sweep 2 Wave 1, all `49` non-empty patches were **permanently locked** (`0.0%` oracle access), and only the `76` endogenous `CONSTITUTIONAL SCRAM` abstentions (`model_patch == ""`) were recycled through the evolved `105`-engram `.sappneuro` connectome:
+- **True Held-Out Unlock Conversion**: SAPP unlocked **`+11` new self-verified patches** (`49 -> 60`), of which **`6 / 11` (`54.55%`) passed full held-out `F2P + P2P` oracle grading** (`7 / 11 = 63.64%` passed `F2P`), lifting Sweep 2 from **`28 / 125` (`22.40%`) to `34 / 125` (`27.20%`)**:
+  - **`django/django` (`+4` Official Solves)**: `django-14311` (`fix-review -> django-pro` skill shift), `django-15315` (`92t -> 37t`), `django-15863` (`github-acti -> backend-sec` skill shift, `90t -> 33t`), `django-16662`.
+  - **`pytest-dev/pytest` (`2 / 2 = 100%` Official Solves, `+66.7%` Repo Lift)**: `pytest-5840` (`92t -> 59t`) and `pytest-6202` (`test-fixing -> python-line` skill shift, **`101t SCRAM -> 14t RESOLVED` in `160.89s`**).
+- Full analysis and `76`-row paired routing ledger: `reports/SAPP_VERIFIED_250_EXPERIENCE_WHEEL_AUDIT.md` and `reports/sweep2_experience_wheel_wave1_to_wave2_unlocks.csv`.
+
+---
+
+## Part II — Official `SWE-bench Lite` (`118`-Instance Gauntlet & Hermetic `A/B` Proof)
 
 ### A. Causal Hermetic `Slice 3` Test-Time Learning `A/B` Proof (`2.00x` Pass Rate, `0` Gradient Updates)
 
@@ -42,14 +73,7 @@ Using the **exact same frozen `SAPP v0.1.2.9` binary** and **exact same frozen `
 | **Emitted Patch Precision (`RESOLVED / Emitted`)** | `3 / 9` (`33.33%`) | **`6 / 10` (`60.00%`)** | **`+26.67` pp (`1.80x`)** |
 | **Official `PASS_TO_PASS` (`P2P`) Safety** | **`20 / 20` (`100.00%`)** | **`20 / 20` (`100.00%`)** | **`0.00%` regressions** |
 
-- **Paired `Fail -> Pass` Flips (`+3`)**: `django__django-10924` (coordinated 2-file callable fix), `django__django-11001` (`85`-turn SCRAM $\rightarrow$ `16`-turn `0`-rewind clean solve, `7.54x` faster), and `django__django-11049`.
-- **Retained Wins (`3 / 3`)**: `django__django-11099`, `django__django-11179` (`2.06x` faster), `django__django-11999`.
-
----
-
 ### B. 118-Instance Multi-Repo `SWE-bench Lite` Gauntlet (`Slice 3 -> 4 -> 5 -> 6 -> 2 -> 1`)
-
-Continuous sequential execution across `68` `django/django` and `50` `sympy/sympy` instances (`32.93h` total episode wall time on a single `16 GiB` consumer GPU):
 
 | Execution Order | Repo Composition | N | Official `RESOLVED` | Pass Rate | `P2P` Non-Regression | Cumulative `STDP` Updates | Consolidated Engrams |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -62,9 +86,6 @@ Continuous sequential execution across `68` `django/django` and `50` `sympy/symp
 | **Post-Percolation (`Slices 5–1`)** | `django` (28) + `sympy` (50) | **78** | **28** | **`35.90%`** | **`76 / 78` (`97.44%`)** | — | — |
 | **Full 118-Instance Gauntlet** | **`django` (68) + `sympy` (50)** | **118** | **35** | **`29.66%`** | **`112 / 118` (`94.92%`)** | **`907,219`** | **`72`** |
 
-- **Monotonic Intra-`django` Climb**: Across the four sequential `django/django` cohorts, `django` resolve rate climbed strictly monotonically: **`15.00%`** (`3/20`, Slice 3) $\rightarrow$ **`20.00%`** (`4/20`, Slice 4) $\rightarrow$ **`31.58%`** (`6/19`, Slice 5) $\rightarrow$ **`44.44%`** (`4/9`, Slice 6).
-- **Constitutional Non-Regression**: Across the final three slices (`58` consecutive instances), SAPP achieved **`58 / 58` (`100.00%`) `PASS_TO_PASS` safety** (`0` regressions). All `45` `CONSTITUTIONAL SCRAM` episodes rolled back cleanly to `0` diff lines.
-
 ---
 
 ## High-Level System Interface (Black-Box Overview)
@@ -72,31 +93,24 @@ Continuous sequential execution across `68` `django/django` and `50` `sympy/symp
 ```mermaid
 flowchart LR
     Issue["Blind SWE-bench Issue\n(test_patch withheld)"] --> Cortical["Frozen 9B LLM Backbone\n(Qwen3.5-9B-Q4_K_M, 0 Gradients)"]
-    Subcortical["Subcortical Plasticity & Arbiter Core\n(CPU-Resident, 0 GPU VRAM Overhead)"] <--> Cortical
-    Cortical --> Crucible["Transactional Verification Crucible\n(Isolated Repo Overlay + Non-Regression Gate)"]
-    Crucible -->|Verified Diff or 0-Line SCRAM| Output["Standard Unified Git Diff\n(predictions/*.jsonl)"]
-    Crucible -->|Episode Consolidation Signal| Subcortical
+    Subcortical["Subcortical Plasticity, CfC, Hippocampal\n& Grammar-Mask Core (CPU L3, 0 B GPU VRAM)"] <--> Cortical
+    Cortical --> Crucible["In-RAM Copy-on-Write ShadowCrucible\n(AST + Critic + Non-Regression Gate)"]
+    Crucible -->|Verified Diff or 0-Line SCRAM| Output["Standard Unified Git Diff\n(predictions/**/*.jsonl)"]
+    Crucible -->|Endogenous Consolidation / Wheel Recycle| Subcortical
 ```
-
----
-
-## `v0.1.3.0-alpha.0` Architecture Hardening Milestone (Tag: `v0.1.3.0-alpha.0`)
-
-Forensic root-cause analysis of all `83` non-resolved `v0.1.2.9` episodes revealed that on `10+` `SCRAM` episodes, the frozen `9B` model had already authored the exact Python fix before hitting deterministic `v0.1.2.9` harness friction (memoization `0-hit` lockouts, legacy spec-update test conflicts, single-file-per-turn edit constraints, and episode-boundary guest residency resets).
-
-**`SAPP v0.1.3.0-alpha.0`** resolves all five bottleneck classes while adding CPU-resident procedural schema consolidation at **`49 µs` step latency and `0 B` additional GPU VRAM** (`175 / 175` automated verification tests passing). See `reports/SAPP_V0_1_3_0_ALPHA_VERIFICATION_BRIEF.md` for the full verification brief.
 
 ---
 
 ## Repository Directory Map
 
-- `reports/SAPP_V0_1_3_0_ALPHA_VERIFICATION_BRIEF.md` — `v0.1.3.0-alpha.0` hardening summary, `175/175` test verification certificate, and pre-registered evaluation protocol.
-- `reports/SAPP_V0_1_2_9_118GAUNTLET_FORENSIC_AUDIT.md` — Complete 118-episode forensic audit, statistical tables, `35/35` resolved ledger, `83/83` non-resolved root-cause appendix, and Hermetic `Slice 3` `A/B` analysis.
-- `reports/sapp_v0_1_2_9_118ep_connectome_provenance.csv` — 118-row episode telemetry, `CRC32` chain, `STDP` plasticity counts, and official `F2P`/`P2P` verdicts.
-- `reports/sapp_v0_1_2_9_slice3_hermetic_ab_paired_20ep.csv` — 20-row paired `Arm A` vs. `Arm B` test-time learning ledger.
-- `predictions/gauntlet_118/` — Official SWE-bench unified diffs per slice + merged `118`-row JSONL.
-- `predictions/slice3_hermetic_ab/` — Paired `Arm A` (Cold) and `Arm B` (Seeded) unified diffs (`20` rows each).
-- `grading_reports/` — Official per-instance `F2P` / `P2P` grading reports (`JSON`).
-- `manifests/connectome_checkpoint_manifest.json` — `SHA-256` and byte-size progression of withheld `.sappneuro` connectome checkpoints.
-- `logs/` — Summary execution timeline logs for the 118-instance gauntlet and Hermetic `Slice 3` `A/B` evaluation.
-- `scripts/verify_audit_bundle.py` — Zero-dependency Python 3 audit & cryptographic checksum verifier.
+- `reports/SAPP_VERIFIED_250_EXPERIENCE_WHEEL_AUDIT.md` — `SWE-bench Verified` (`250 / 500`) & Generative Wheel of Experience (`Wave 1 -> Wave 2`) forensic audit.
+- `reports/sapp_verified_250_connectome_provenance.csv` — `250`-row episode provenance, `CRC32` chain, `STDP` updates, and official `F2P`/`P2P` verdicts across Sweeps 1 & 2.
+- `reports/sweep2_experience_wheel_wave1_to_wave2_unlocks.csv` — `76`-row paired `Wave 1 SCRAM -> Wave 2 Recycle` skill-routing & official unlock ledger.
+- `reports/SAPP_V0_1_2_9_118GAUNTLET_FORENSIC_AUDIT.md` — Complete `118`-episode `SWE-bench Lite` forensic audit & Hermetic `Slice 3` `A/B` analysis.
+- `reports/SAPP_V0_1_3_0_ALPHA_VERIFICATION_BRIEF.md` — `v0.1.3.0-alpha.0` hippocampal learner & multi-file crucible verification brief.
+- `predictions/verified_500/` — Official `SWE-bench Verified` unified diffs (`sweep1`, `sweep2_wave1`, `sweep2_wave2`, and `merged_sweeps1_2_250`).
+- `predictions/gauntlet_118/` & `predictions/slice3_hermetic_ab/` — Official `SWE-bench Lite` unified diffs.
+- `grading_reports/verified_500/`, `grading_reports/gauntlet_118/`, & `grading_reports/slice3_hermetic_ab/` — Official per-instance `F2P` / `P2P` JSON grading reports.
+- `manifests/connectome_checkpoint_manifest.json` — `SHA-256` and byte-size progression of withheld `.sappneuro` connectome checkpoints across Lite and Verified.
+- `logs/` — Sanitized execution timeline logs for `SWE-bench Lite` and `SWE-bench Verified`.
+- `scripts/verify_audit_bundle.py` — Zero-dependency Python 3 audit & cryptographic checksum verifier (`100%` automated reconciliation).

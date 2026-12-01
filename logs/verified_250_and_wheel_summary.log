@@ -1,0 +1,335 @@
+=== SAPP SWE-BENCH VERIFIED SWEEP 1 (125 INSTANCES: ASTROPY, SKLEARN, MATPLOTLIB, SEABORN, XARRAY) ===
+django__django-7530          | django/core/management/commands/make | CONSTITUTIONAL SCRAM     | 78t  | 0L (routerbase-)     | 651.87s
+django__django-9296          | django/core/paginator.py::REPL       | VERIFIED (FIN@T32)       | 32t  | 6L (thesaurus-s)     | 512.67s
+django__django-10097         | django/core/validators.py::REPL      | CONSTITUTIONAL SCRAM     | 96t  | 0L (python-test)     | 1725.16s
+django__django-10554         | django/db/models/query.py::REPL      | CONSTITUTIONAL SCRAM     | 83t  | 0L (thesaurus-a)     | 773.56s
+django__django-10880         | django/db/models/aggregates.py::REPL | CONSTITUTIONAL SCRAM     | 92t  | 0L (startup-bus)     | 1130.06s
+django__django-10914         | django/conf/global_settings.py::REPL | VERIFIED (Pass@2-T19)    | 47t  | 2L (hunt-file-u)     | 403.63s
+django__django-10973         | django/db/backends/postgresql/client | VERIFIED (REPL@T28)      | 28t  | 38L (backend-sec)    | 275.40s
+django__django-10999         | django/utils/dateparse.py::REPL      | VERIFIED (REM-Wake@T8)   | 69t  | 2L (thesaurus-a)     | 1624.52s
+django__django-11066         | django/contrib/contenttypes/manageme | CONSTITUTIONAL SCRAM     | 88t  | 0L (database-mi)     | 1253.06s
+django__django-11087         | django/db/models/query.py::REPL      | CONSTITUTIONAL SCRAM     | 85t  | 0L (thesaurus-s)     | 811.87s
+django__django-11095         | django/contrib/admin/options.py::REP | VERIFIED (REPL@T21)      | 21t  | 26L (requesting-)    | 261.43s
+django__django-11099         | django/contrib/auth/validators.py::R | VERIFIED (REM-Wake@T6)   | 69t  | 4L (oneroster-c)     | 885.43s
+django__django-11119         | django/template/engine.py::REPL      | CONSTITUTIONAL SCRAM     | 86t  | 0L (context-eng)     | 829.50s
+django__django-11133         | django/http/response.py::REPL        | VERIFIED (REM-Wake@T15)  | 73t  | 12L (python-byte)    | 840.60s
+django__django-11138         | django/db/backends/mysql/operations. | CONSTITUTIONAL SCRAM     | 84t  | 0L (python-mark)     | 706.35s
+django__django-11141         | django/db/migrations/loader.py::REPL | CONSTITUTIONAL SCRAM     | 86t  | 0L (framework-m)     | 899.37s
+django__django-11149         | django/contrib/admin/options.py::REP | CONSTITUTIONAL SCRAM     | 87t  | 0L (thesaurus-v)     | 1353.99s
+django__django-11163         | django/forms/models.py::REPL         | VERIFIED (REPL@T13)      | 13t  | 2L (returns-rev)     | 150.28s
+django__django-11179         | django/db/models/deletion.py::REPL   | VERIFIED (Pass@2-T28)    | 59t  | 2L (pydantic-mo)     | 675.43s
+django__django-11206         | django/utils/numberformat.py::REPL   | CONSTITUTIONAL SCRAM     | 89t  | 0L (code-simpli)     | 1628.53s
+django__django-11211         | django/contrib/contenttypes/fields.p | CONSTITUTIONAL SCRAM     | 87t  | 0L (github-issu)     | 1183.31s
+django__django-11239         | django/db/backends/postgresql/client | VERIFIED (REPL@T16)      | 16t  | 18L (ssl-tls-man)    | 255.76s
+django__django-11265         | django/db/models/sql/query.py::REPL  | CONSTITUTIONAL SCRAM     | 83t  | 0L (thesaurus-s)     | 570.62s
+django__django-11276         | django/utils/html.py::REPL           | CONSTITUTIONAL SCRAM     | 75t  | 0L (find-bugs)       | 864.70s
+django__django-11292         | django/core/management/commands/chec | VERIFIED (REM-Wake@T23)  | 76t  | 5L (pentest-com)     | 1124.21s
+django__django-11299         | django/db/models/sql/query.py::REPL  | VERIFIED (REM-Wake@T26)  | 79t  | 2L (python-sql-)     | 824.62s
+django__django-11333         | django/urls/resolvers.py::REPL       | CONSTITUTIONAL SCRAM     | 88t  | 0L (python-lru-)     | 1106.30s
+django__django-11400         | django/contrib/admin/filters.py::REP | VERIFIED (PYTEST-PRESERVED@T19) | 28t  | 8L (python-bloo)     | 408.48s
+django__django-11433         | django/forms/models.py::REPL         | CONSTITUTIONAL SCRAM     | 88t  | 0L (extract-doc)     | 1542.43s
+django__django-11451         | django/contrib/auth/backends.py::REP | VERIFIED (REPL@T12)      | 12t  | 2L (python-sql-)     | 181.88s
+django__django-11477         | django/urls/resolvers.py::REPL       | CONSTITUTIONAL SCRAM     | 75t  | 0L (python-test)     | 331.28s
+django__django-11490         | django/db/models/sql/compiler.py::RE | CONSTITUTIONAL SCRAM     | 85t  | 0L (python-sql-)     | 1214.10s
+django__django-11532         | django/core/mail/message.py::REPL    | CONSTITUTIONAL SCRAM     | 86t  | 0L (framework-m)     | 736.88s
+django__django-11551         | django/contrib/admin/checks.py::REPL | VERIFIED (Pass@2-T7)     | 41t  | 38L (thesaurus-v)    | 1083.04s
+django__django-11555         | django/db/models/sql/query.py::REPL  | VERIFIED (REM-Wake@T31)  | 86t  | 25L (python-cons)    | 974.57s
+django__django-11603         | django/db/models/aggregates.py::REPL | VERIFIED (REPL@T11)      | 11t  | 9L (what-could-)     | 252.91s
+django__django-11728         | django/contrib/admindocs/utils.py::R | VERIFIED (REPL@T26)      | 26t  | 5L (thesaurus-s)     | 586.21s
+django__django-11734         | django/db/models/sql/query.py::REPL  | CONSTITUTIONAL SCRAM     | 80t  | 0L (python-bloo)     | 610.91s
+django__django-11740         | django/db/migrations/autodetector.py | CONSTITUTIONAL SCRAM     | 80t  | 0L (unit-testin)     | 540.60s
+django__django-11749         | django/core/management/__init__.py:: | CONSTITUTIONAL SCRAM     | 79t  | 0L (thesaurus-s)     | 614.72s
+django__django-11790         | django/contrib/auth/forms.py::REPL   | VERIFIED (PYTEST-PRESERVED@T31) | 39t  | 3L (python-jwt-)     | 476.11s
+django__django-11815         | django/db/migrations/serializer.py:: | VERIFIED (REPL@T28)      | 28t  | 3L (thesaurus-v)     | 519.88s
+django__django-11820         | django/db/models/base.py::REPL       | CONSTITUTIONAL SCRAM     | 99t  | 0L (ai-prompt-r)     | 1375.61s
+django__django-11848         | django/utils/http.py::REPL           | CONSTITUTIONAL SCRAM     | 91t  | 0L (python-cons)     | 1526.36s
+django__django-11880         | django/forms/fields.py::REPL         | VERIFIED (REPL@T32)      | 32t  | 3L (python-perf)     | 440.42s
+django__django-11885         | django/db/models/deletion.py::REPL   | CONSTITUTIONAL SCRAM     | 78t  | 0L (pydantic-mo)     | 403.68s
+django__django-11951         | django/db/models/query.py::REPL      | VERIFIED (REM-Wake@T27)  | 87t  | 4L (django-acce)     | 1024.24s
+django__django-11964         | django/db/models/fields/__init__.py: | CONSTITUTIONAL SCRAM     | 82t  | 0L (python-test)     | 759.83s
+django__django-11999         | django/db/models/fields/__init__.py: | CONSTITUTIONAL SCRAM     | 85t  | 0L (returns-rev)     | 949.55s
+django__django-12039         | django/db/backends/ddl_references.py | VERIFIED (Pass@2-T28)    | 61t  | 8L (thesaurus-v)     | 1101.44s
+django__django-12050         | django/db/models/sql/query.py::REPL  | CONSTITUTIONAL SCRAM     | 90t  | 0L (thesaurus-s)     | 1007.68s
+django__django-12125         | django/db/models/fields/__init__.py: | CONSTITUTIONAL SCRAM     | 85t  | 0L (thesaurus-v)     | 1211.49s
+django__django-12143         | django/contrib/admin/options.py::REP | VERIFIED (REPL@T17)      | 17t  | 2L (thesaurus-a)     | 296.75s
+django__django-12155         | django/contrib/admindocs/utils.py::R | VERIFIED (PYTEST-PRESERVED@T37) | 37t  | 8L (python-cons)     | 930.04s
+django__django-12193         | django/forms/widgets.py::REPL        | VERIFIED (REPL@T15)      | 15t  | 1L (django-pro)      | 235.83s
+django__django-12209         | django/db/models/base.py::REPL       | VERIFIED (REM-Wake@T19)  | 74t  | 3L (change-mana)     | 1218.87s
+django__django-12262         | django/template/library.py::REPL     | VERIFIED (REM-Wake@T18)  | 70t  | 2L (thesaurus-v)     | 1328.42s
+django__django-12273         | django/db/models/fields/__init__.py: | CONSTITUTIONAL SCRAM     | 100t | 0L (thesaurus-v)     | 1461.17s
+django__django-12276         | django/forms/widgets.py::REPL        | CONSTITUTIONAL SCRAM     | 95t  | 0L (django-acce)     | 1206.46s
+django__django-12304         | django/db/models/enums.py::REPL      | VERIFIED (REPL@T26)      | 26t  | 7L (thesaurus-v)     | 477.81s
+django__django-12308         | django/contrib/admin/utils.py::REPL  | CONSTITUTIONAL SCRAM     | 87t  | 0L (on-call-han)     | 527.22s
+django__django-12325         | django/db/models/options.py::REPL    | CONSTITUTIONAL SCRAM     | 80t  | 0L (antigravity)     | 536.23s
+django__django-12406         | django/forms/widgets.py::REPL        | CONSTITUTIONAL SCRAM     | 80t  | 0L (thesaurus-v)     | 553.90s
+django__django-12419         | django/conf/global_settings.py::REPL | VERIFIED (REPL@T26)      | 26t  | 2L (mailtrap-se)     | 289.29s
+django__django-12663         | django/db/models/base.py::REPL       | CONSTITUTIONAL SCRAM     | 81t  | 0L (python-sql-)     | 712.10s
+django__django-12708         | django/db/backends/base/schema.py::R | CONSTITUTIONAL SCRAM     | 80t  | 0L (database-mi)     | 873.06s
+django__django-12713         | django/contrib/admin/options.py::REP | VERIFIED (Pass@2-T23)    | 63t  | 24L (database-ad)    | 1186.29s
+django__django-12741         | django/db/backends/base/operations.p | CONSTITUTIONAL SCRAM     | 85t  | 0L (thesaurus-s)     | 899.43s
+django__django-12754         | django/db/migrations/autodetector.py | CONSTITUTIONAL SCRAM     | 93t  | 0L (framework-m)     | 1005.72s
+django__django-12774         | django/db/models/query.py::REPL      | VERIFIED (REPL@T20)      | 20t  | 12L (thesaurus-v)    | 358.39s
+django__django-12858         | django/db/models/fields/related.py:: | CONSTITUTIONAL SCRAM     | 83t  | 0L (system-prom)     | 817.42s
+django__django-12965         | django/db/backends/mysql/compiler.py | CONSTITUTIONAL SCRAM     | 83t  | 0L (python-sql-)     | 675.13s
+django__django-13012         | django/db/models/expressions.py::REP | VERIFIED (REPL@T34)      | 34t  | 12L (python-sql-)    | 393.92s
+django__django-13023         | django/db/models/fields/__init__.py: | VERIFIED (REPL@T24)      | 24t  | 8L (python-recu)     | 286.96s
+django__django-13028         | django/db/models/sql/query.py::REPL  | CONSTITUTIONAL SCRAM     | 82t  | 0L (python-bloo)     | 717.43s
+django__django-13033         | django/db/models/sql/compiler.py::RE | VERIFIED (REM-Wake@T27)  | 83t  | 2L (python-sql-)     | 1818.45s
+django__django-13089         | django/core/cache/backends/db.py::RE | VERIFIED (REPL@T26)      | 26t  | 8L (thesaurus-i)     | 668.42s
+django__django-13109         | django/db/models/fields/related.py:: | VERIFIED (REPL@T24)      | 24t  | 2L (python-bloo)     | 374.58s
+django__django-13112         | django/db/models/fields/__init__.py: | CONSTITUTIONAL SCRAM     | 81t  | 0L (site-archit)     | 450.06s
+django__django-13121         | django/db/backends/base/operations.p | CONSTITUTIONAL SCRAM     | 79t  | 0L (python-sql-)     | 496.31s
+django__django-13128         | django/db/models/expressions.py::REP | CONSTITUTIONAL SCRAM     | 82t  | 0L (constant-ti)     | 885.07s
+django__django-13158         | django/forms/models.py::REPL         | CONSTITUTIONAL SCRAM     | 84t  | 0L (python-bloo)     | 1010.44s
+django__django-13195         | django/http/response.py::REPL        | VERIFIED (Pass@2-T19)    | 49t  | 1L (hunt-host-h)     | 816.57s
+django__django-13212         | django/core/validators.py::REPL      | CONSTITUTIONAL SCRAM     | 82t  | 0L (oneroster-c)     | 800.75s
+django__django-13279         | django/contrib/sessions/backends/bas | CONSTITUTIONAL SCRAM     | 84t  | 0L (python-cons)     | 793.12s
+django__django-13297         | django/views/generic/base.py::REPL   | CONSTITUTIONAL SCRAM     | 85t  | 0L (debugging-a)     | 1027.36s
+django__django-13315         | django/db/models/fields/related.py:: | CONSTITUTIONAL SCRAM     | 77t  | 0L (context-man)     | 419.37s
+django__django-13343         | django/db/models/fields/files.py::RE | VERIFIED (REPL@T32)      | 32t  | 9L (python-ssta)     | 396.64s
+django__django-13344         | django/core/handlers/asgi.py::REPL   | CONSTITUTIONAL SCRAM     | 72t  | 0L (thesaurus-v)     | 499.66s
+django__django-13346         | django/db/models/fields/json.py::REP | CONSTITUTIONAL SCRAM     | 76t  | 0L (thesaurus-d)     | 816.51s
+django__django-13363         | django/db/models/functions/datetime. | VERIFIED (REM-Wake@T27)  | 88t  | 4L (constant-ti)     | 1407.03s
+django__django-13401         | django/db/models/fields/__init__.py: | VERIFIED (Pass@2-T20)    | 56t  | 11L (python-cons)    | 709.87s
+django__django-13406         | django/db/models/query.py::REPL      | CONSTITUTIONAL SCRAM     | 85t  | 0L (python-trie)     | 1912.88s
+django__django-13410         | django/core/files/locks.py::REPL     | VERIFIED (REPL@T25)      | 25t  | 14L (using-git-w)    | 279.55s
+django__django-13417         | django/db/models/sql/query.py::REPL  | CONSTITUTIONAL SCRAM     | 84t  | 0L (python-sql-)     | 663.54s
+django__django-13449         | django/db/models/expressions.py::REP | CONSTITUTIONAL SCRAM     | 89t  | 0L (python-sql-)     | 1028.42s
+django__django-13512         | django/forms/fields.py::REPL         | VERIFIED (REPL@T14)      | 14t  | 3L (django-perf)     | 171.55s
+django__django-13513         | django/views/debug.py::REPL          | CONSTITUTIONAL SCRAM     | 76t  | 0L (thesaurus-s)     | 908.42s
+django__django-13516         | django/core/management/base.py::REPL | VERIFIED (Pass@2-T24)    | 61t  | 1L (framework-m)     | 825.41s
+django__django-13551         | django/contrib/auth/tokens.py::REPL  | VERIFIED (REPL@T21)      | 21t  | 10L (python-jwt-)    | 431.07s
+django__django-13568         | django/contrib/auth/checks.py::REPL  | CONSTITUTIONAL SCRAM     | 85t  | 0L (constraint-)     | 960.05s
+django__django-13569         | django/db/models/sql/compiler.py::RE | CONSTITUTIONAL SCRAM     | 90t  | 0L (python-sql-)     | 944.68s
+django__django-13590         | django/db/models/sql/query.py::REPL  | CONSTITUTIONAL SCRAM     | 107t | 0L (error-debug)     | 1497.08s
+django__django-13658         | django/core/management/__init__.py:: | VERIFIED (REPL@T24)      | 24t  | 12L (thesaurus-a)    | 393.12s
+django__django-13670         | django/utils/dateformat.py::REPL     | VERIFIED (REPL@T30)      | 30t  | 6L (python-cons)     | 401.09s
+django__django-13741         | django/contrib/auth/forms.py::REPL   | VERIFIED (REPL@T10)      | 10t  | 1L (change-mana)     | 172.67s
+django__django-13786         | django/db/migrations/operations/mode | VERIFIED (REPL@T30)      | 30t  | 2L (create-bran)     | 390.27s
+django__django-13794         | django/template/defaultfilters.py::R | CONSTITUTIONAL SCRAM     | 94t  | 0L (error-debug)     | 1321.83s
+django__django-13807         | django/db/backends/sqlite3/base.py:: | VERIFIED (Pass@2-T12)    | 41t  | 6L (python-line)     | 405.74s
+django__django-13809         | django/core/management/commands/runs | VERIFIED (REPL@T19)      | 19t  | 5L (python-deve)     | 305.82s
+django__django-13810         | django/core/handlers/base.py::REPL   | VERIFIED (Pass@2-T12)    | 39t  | 4L (github-issu)     | 632.99s
+django__django-13820         | django/db/migrations/loader.py::REPL | CONSTITUTIONAL SCRAM     | 91t  | 0L (database-mi)     | 1883.62s
+django__django-13821         | django/db/backends/sqlite3/base.py:: | VERIFIED (Pass@2-T25)    | 51t  | 6L (eol-resisto)     | 364.34s
+django__django-13837         | django/utils/autoreload.py::REPL     | VERIFIED (PYTEST-PRESERVED@T25) | 92t  | 2L (file-path-t)     | 1635.00s
+django__django-13925         | django/db/models/base.py::REPL       | CONSTITUTIONAL SCRAM     | 84t  | 0L (python-recu)     | 742.12s
+django__django-13933         | django/forms/models.py::REPL         | CONSTITUTIONAL SCRAM     | 93t  | 0L (thesaurus-v)     | 1015.40s
+django__django-13964         | django/db/models/fields/related_desc | CONSTITUTIONAL SCRAM     | 84t  | 0L (python-bloo)     | 992.55s
+django__django-14007         | django/db/models/sql/compiler.py::RE | CONSTITUTIONAL SCRAM     | 83t  | 0L (python-sql-)     | 499.73s
+django__django-14011         | django/core/servers/basehttp.py::REP | CONSTITUTIONAL SCRAM     | 93t  | 0L (hunt-race-c)     | 1122.04s
+django__django-14017         | django/db/models/query_utils.py::REP | CONSTITUTIONAL SCRAM     | 90t  | 0L (thesaurus-d)     | 1228.26s
+django__django-14034         | django/forms/fields.py::REPL         | CONSTITUTIONAL SCRAM     | 93t  | 0L (python-bloo)     | 1871.03s
+django__django-14053         | django/contrib/staticfiles/storage.p | CONSTITUTIONAL SCRAM     | 97t  | 0L (yield-intel)     | 1693.75s
+django__django-14089         | django/utils/datastructures.py::REPL | VERIFIED (FIN@T30)       | 30t  | 3L (remove-anim)     | 615.03s
+django__django-14122         | django/db/models/sql/compiler.py::RE | CONSTITUTIONAL SCRAM     | 88t  | 0L (python-sql-)     | 838.62s
+django__django-14140         | django/db/models/query_utils.py::REP | VERIFIED (REPL@T17)      | 17t  | 5L (github-issu)     | 212.43s
+=== SAPP SWE-BENCH VERIFIED SWEEP 1 OFFICIAL SCORE: 35 / 125 RESOLVED (28.00%) | P2P Safety: 123 / 125 (98.40%) ===
+
+=== SAPP SWE-BENCH VERIFIED SWEEP 2 — WAVE 1 (125 INSTANCES: DJANGO [106] + PYTEST [19]) ===
+django__django-14155         | django/urls/resolvers.py::REPL       | VERIFIED (REPL@T29)      | 29t  | 15L (thesaurus-s)    | 490.40s
+django__django-14170         | django/db/models/lookups.py::REPL    | CONSTITUTIONAL SCRAM     | 84t  | 0L (thesaurus-m)     | 695.51s
+django__django-14238         | django/db/models/fields/__init__.py: | VERIFIED (REPL@T29)      | 29t  | 6L (thesaurus-v)     | 513.01s
+django__django-14311         | django/utils/autoreload.py::REPL     | CONSTITUTIONAL SCRAM     | 84t  | 0L (fix-review)      | 672.91s
+django__django-14315         | django/db/backends/postgresql/client | VERIFIED (Pass@2-T18)    | 55t  | 4L (django-perf)     | 987.16s
+django__django-14349         | django/core/validators.py::REPL      | VERIFIED (Pass@2-FIN@T31) | 65t  | 4L (test-fixing)     | 833.90s
+django__django-14351         | django/db/models/sql/compiler.py::RE | CONSTITUTIONAL SCRAM     | 79t  | 0L (python-mark)     | 609.83s
+django__django-14373         | django/utils/dateformat.py::REPL     | VERIFIED (Pass@2-FIN@T32) | 61t  | 2L (thesaurus-m)     | 736.04s
+django__django-14376         | django/db/backends/mysql/base.py::RE | CONSTITUTIONAL SCRAM     | 83t  | 0L (database-mi)     | 598.77s
+django__django-14404         | django/contrib/admin/sites.py::REPL  | CONSTITUTIONAL SCRAM     | 85t  | 0L (django-perf)     | 865.76s
+django__django-14434         | django/db/backends/ddl_references.py | CONSTITUTIONAL SCRAM     | 80t  | 0L (python-mark)     | 732.33s
+django__django-14493         | django/contrib/staticfiles/storage.p | CONSTITUTIONAL SCRAM     | 88t  | 0L (file-path-t)     | 1291.43s
+django__django-14500         | django/db/migrations/executor.py::RE | CONSTITUTIONAL SCRAM     | 82t  | 0L (markstream-)     | 720.94s
+django__django-14534         | django/forms/boundfield.py::REPL     | VERIFIED (Pass@2-T21)    | 52t  | 2L (python-cons)     | 529.04s
+django__django-14539         | django/utils/html.py::REPL           | CONSTITUTIONAL SCRAM     | 89t  | 0L (google-anal)     | 2146.70s
+django__django-14559         | django/db/models/query.py::REPL      | VERIFIED (FIN@T37)       | 37t  | 7L (returns-rev)     | 884.34s
+django__django-14580         | django/db/migrations/writer.py::REPL | CONSTITUTIONAL SCRAM     | 77t  | 0L (database-mi)     | 728.65s
+django__django-14608         | django/forms/utils.py::REPL          | CONSTITUTIONAL SCRAM     | 75t  | 0L (extract-doc)     | 475.35s
+django__django-14631         | django/forms/boundfield.py::REPL     | CONSTITUTIONAL SCRAM     | 78t  | 0L (thesaurus-m)     | 714.45s
+django__django-14672         | django/db/models/fields/reverse_rela | CONSTITUTIONAL SCRAM     | 95t  | 0L (check-ident)     | 1782.22s
+django__django-14725         | django/forms/formsets.py::REPL       | CONSTITUTIONAL SCRAM     | 79t  | 0L (monte-carlo)     | 600.61s
+django__django-14752         | django/contrib/admin/views/autocompl | VERIFIED (Pass@2-T24)    | 52t  | 10L (thesaurus-v)    | 867.52s
+django__django-14765         | django/db/migrations/state.py::REPL  | VERIFIED (Pass@2-T15)    | 49t  | 8L (thesaurus-i)     | 464.04s
+django__django-14771         | django/utils/autoreload.py::REPL     | VERIFIED (PYTEST-PRESERVED@T31) | 31t  | 2L (python-stre)     | 464.59s
+django__django-14787         | django/utils/decorators.py::REPL     | CONSTITUTIONAL SCRAM     | 73t  | 0L (thesaurus-s)     | 1308.20s
+django__django-14792         | django/db/backends/postgresql/operat | CONSTITUTIONAL SCRAM     | 88t  | 0L (returns-rev)     | 1494.79s
+django__django-14855         | django/contrib/admin/helpers.py::REP | VERIFIED (FIN@T31)       | 31t  | 6L (python-test)     | 386.45s
+django__django-14915         | django/forms/models.py::REPL         | VERIFIED (REPL@T34)      | 34t  | 5L (python-cons)     | 448.21s
+django__django-14999         | django/db/migrations/operations/mode | CONSTITUTIONAL SCRAM     | 88t  | 0L (constraint-)     | 872.76s
+django__django-15022         | django/contrib/admin/options.py::REP | CONSTITUTIONAL SCRAM     | 89t  | 0L (expo-dev-cl)     | 1381.60s
+django__django-15037         | django/db/backends/postgresql/intros | CONSTITUTIONAL SCRAM     | 81t  | 0L (constraint-)     | 509.08s
+django__django-15098         | django/utils/translation/trans_real. | VERIFIED (Pass@2-T23)    | 51t  | 2L (python-patt)     | 587.04s
+django__django-15103         | django/utils/html.py::REPL           | CONSTITUTIONAL SCRAM     | 100t | 0L (what-could-)     | 2454.80s
+django__django-15104         | django/db/migrations/autodetector.py | VERIFIED (REPL@T5)       | 5t   | 2L (database-mi)     | 192.57s
+django__django-15127         | django/contrib/messages/storage/base | VERIFIED (Pass@2-T28)    | 57t  | 17L (thesaurus-v)    | 720.82s
+django__django-15128         | django/db/models/sql/query.py::REPL  | CONSTITUTIONAL SCRAM     | 80t  | 0L (python-ssta)     | 1072.62s
+django__django-15161         | django/db/models/expressions.py::REP | CONSTITUTIONAL SCRAM     | 80t  | 0L (thesaurus-d)     | 577.16s
+django__django-15252         | django/db/migrations/recorder.py::RE | CONSTITUTIONAL SCRAM     | 79t  | 0L (python-conn)     | 601.40s
+django__django-15268         | django/db/migrations/operations/mode | VERIFIED (REPL@T27)      | 27t  | 74L (framework-m)    | 392.32s
+django__django-15277         | django/db/models/fields/__init__.py: | VERIFIED (REPL@T22)      | 22t  | 3L (python-bina)     | 170.57s
+django__django-15278         | django/db/backends/sqlite3/schema.py | VERIFIED (PYTEST-PRESERVED@T28) | 54t  | 2L (python-jwt-)     | 521.80s
+django__django-15280         | django/db/models/fields/related_desc | CONSTITUTIONAL SCRAM     | 80t  | 0L (test-fixing)     | 869.94s
+django__django-15315         | django/db/models/fields/__init__.py: | CONSTITUTIONAL SCRAM     | 92t  | 0L (python-recu)     | 1439.07s
+django__django-15368         | django/db/models/query.py::REPL      | VERIFIED (REPL@T23)      | 23t  | 2L (python-sql-)     | 471.34s
+django__django-15375         | django/db/models/sql/query.py::REPL  | CONSTITUTIONAL SCRAM     | 79t  | 0L (python-sql-)     | 529.42s
+django__django-15380         | django/db/migrations/autodetector.py | CONSTITUTIONAL SCRAM     | 81t  | 0L (deprecation)     | 778.72s
+django__django-15382         | django/db/models/sql/compiler.py::RE | CONSTITUTIONAL SCRAM     | 81t  | 0L (python-sql-)     | 523.18s
+django__django-15467         | django/contrib/admin/options.py::REP | VERIFIED (Pass@2-FIN@T35) | 93t  | 2L (database-ad)     | 1560.03s
+django__django-15499         | django/db/migrations/operations/mode | CONSTITUTIONAL SCRAM     | 78t  | 0L (python-perf)     | 525.82s
+django__django-15503         | django/db/models/fields/json.py::REP | VERIFIED (REM-Wake@T17)  | 72t  | 10L (database-mi)    | 898.37s
+django__django-15525         | django/core/serializers/base.py::REP | CONSTITUTIONAL SCRAM     | 92t  | 0L (thesaurus-i)     | 1349.62s
+django__django-15554         | django/db/models/sql/query.py::REPL  | CONSTITUTIONAL SCRAM     | 80t  | 0L (python-bloo)     | 581.47s
+django__django-15561         | django/db/models/fields/__init__.py: | CONSTITUTIONAL SCRAM     | 81t  | 0L (unit-testin)     | 621.85s
+django__django-15563         | django/db/models/sql/compiler.py::RE | CONSTITUTIONAL SCRAM     | 82t  | 0L (python-sql-)     | 707.71s
+django__django-15569         | django/db/models/query_utils.py::REP | VERIFIED (Pass@2-T18)    | 47t  | 2L (test-guard)      | 596.58s
+django__django-15572         | django/template/autoreload.py::REPL  | CONSTITUTIONAL SCRAM     | 81t  | 0L (github-acti)     | 865.96s
+django__django-15629         | django/db/backends/mysql/schema.py:: | VERIFIED (REM-Wake@T34)  | 85t  | 5L (python-sql-)     | 817.42s
+django__django-15695         | django/db/migrations/operations/mode | CONSTITUTIONAL SCRAM     | 84t  | 0L (thesaurus-i)     | 1043.11s
+django__django-15731         | django/db/models/manager.py::REPL    | CONSTITUTIONAL SCRAM     | 81t  | 0L (thesaurus-v)     | 960.78s
+django__django-15732         | django/db/backends/base/schema.py::R | CONSTITUTIONAL SCRAM     | 79t  | 0L (python-mark)     | 896.74s
+django__django-15741         | django/utils/formats.py::REPL        | VERIFIED (REPL@T19)      | 19t  | 4L (debugging-a)     | 223.91s
+django__django-15814         | django/db/models/query.py::REPL      | CONSTITUTIONAL SCRAM     | 89t  | 0L (pentest-com)     | 1181.66s
+django__django-15851         | django/db/backends/postgresql/client | VERIFIED (REPL@T18)      | 18t  | 3L (thesaurus-s)     | 368.12s
+django__django-15863         | django/template/defaultfilters.py::R | CONSTITUTIONAL SCRAM     | 90t  | 0L (github-acti)     | 1627.36s
+django__django-15916         | django/forms/models.py::REPL         | VERIFIED (REPL@T11)      | 11t  | 2L (python-test)     | 170.70s
+django__django-15930         | django/db/models/sql/compiler.py::RE | CONSTITUTIONAL SCRAM     | 81t  | 0L (code-docume)     | 864.54s
+django__django-15957         | django/db/models/query.py::REPL      | CONSTITUTIONAL SCRAM     | 93t  | 0L (python-bloo)     | 801.79s
+django__django-15973         | django/db/models/fields/related.py:: | CONSTITUTIONAL SCRAM     | 80t  | 0L (thesaurus-i)     | 590.81s
+django__django-15987         | django/core/management/commands/load | VERIFIED (REPL@T17)      | 17t  | 11L (detect-ai-t)    | 244.03s
+django__django-16032         | django/db/models/sql/where.py::REPL  | CONSTITUTIONAL SCRAM     | 79t  | 0L (python-sql-)     | 391.19s
+django__django-16082         | django/db/models/expressions.py::REP | VERIFIED (REPL@T12)      | 12t  | 1L (thesaurus-d)     | 228.11s
+django__django-16100         | django/contrib/admin/options.py::REP | CONSTITUTIONAL SCRAM     | 84t  | 0L (database-ad)     | 1365.02s
+django__django-16116         | django/core/management/commands/make | CONSTITUTIONAL SCRAM     | 77t  | 0L (framework-m)     | 1016.48s
+django__django-16136         | django/views/generic/base.py::REPL   | CONSTITUTIONAL SCRAM     | 75t  | 0L (python-patt)     | 778.30s
+django__django-16139         | django/contrib/auth/forms.py::REPL   | VERIFIED (Pass@2-T28)    | 57t  | 3L (hunt-forgot)     | 971.33s
+django__django-16145         | django/core/management/commands/runs | CONSTITUTIONAL SCRAM     | 91t  | 0L (python-deve)     | 1228.40s
+django__django-16255         | django/contrib/sitemaps/__init__.py: | VERIFIED (REPL@T20)      | 20t  | 15L (thesaurus-s)    | 263.31s
+django__django-16256         | django/db/models/fields/related_desc | CONSTITUTIONAL SCRAM     | 82t  | 0L (python-bloo)     | 850.53s
+django__django-16263         | django/db/models/sql/query.py::REPL  | CONSTITUTIONAL SCRAM     | 85t  | 0L (python-bloo)     | 532.85s
+django__django-16315         | django/db/backends/postgresql/operat | CONSTITUTIONAL SCRAM     | 81t  | 0L (drizzle-mig)     | 537.74s
+django__django-16333         | django/contrib/auth/forms.py::REPL   | VERIFIED (REM-Wake@T8)   | 65t  | 1L (using-git-w)     | 857.26s
+django__django-16429         | django/utils/timesince.py::REPL      | VERIFIED (REPL@T24)      | 24t  | 1L (python-test)     | 920.94s
+django__django-16454         | django/core/management/base.py::REPL | CONSTITUTIONAL SCRAM     | 82t  | 0L (thesaurus-a)     | 742.10s
+django__django-16485         | django/template/defaultfilters.py::R | VERIFIED (Pass@2-FIN@T31) | 66t  | 4L (django-acce)     | 1686.81s
+django__django-16493         | django/db/models/fields/files.py::RE | VERIFIED (Pass@2-T24)    | 53t  | 4L (atlas-cloud)     | 878.24s
+django__django-16502         | django/core/handlers/wsgi.py::REPL   | CONSTITUTIONAL SCRAM     | 77t  | 0L (spec-to-cod)     | 464.47s
+django__django-16527         | django/contrib/admin/templatetags/ad | VERIFIED (REPL@T9)       | 9t   | 1L (django-perf)     | 178.78s
+django__django-16560         | django/db/models/constraints.py::REP | CONSTITUTIONAL SCRAM     | 75t  | 0L (code-docume)     | 453.27s
+django__django-16569         | django/forms/formsets.py::REPL       | VERIFIED (Pass@2-T7)     | 35t  | 2L (thesaurus-v)     | 685.83s
+django__django-16595         | django/db/migrations/operations/fiel | VERIFIED (REPL@T27)      | 27t  | 33L (framework-m)    | 471.78s
+django__django-16612         | django/contrib/admin/sites.py::REPL  | CONSTITUTIONAL SCRAM     | 89t  | 0L (hunt-open-r)     | 998.92s
+django__django-16631         | django/contrib/sessions/backends/bas | CONSTITUTIONAL SCRAM     | 76t  | 0L (python-jwt-)     | 553.24s
+django__django-16642         | django/http/response.py::REPL        | VERIFIED (Pass@2-T19)    | 49t  | 4L (typescript-)     | 745.43s
+django__django-16661         | django/contrib/admin/options.py::REP | CONSTITUTIONAL SCRAM     | 83t  | 0L (python-test)     | 1633.68s
+django__django-16662         | django/db/migrations/operations/mode | CONSTITUTIONAL SCRAM     | 82t  | 0L (python-dag-)     | 874.66s
+django__django-16667         | django/forms/widgets.py::REPL        | VERIFIED (REPL@T28)      | 28t  | 6L (on-call-han)     | 687.69s
+django__django-16801         | django/db/models/fields/files.py::RE | VERIFIED (REM-Wake@T23)  | 86t  | 4L (python-perf)     | 1626.06s
+django__django-16819         | django/db/migrations/operations/mode | CONSTITUTIONAL SCRAM     | 77t  | 0L (database-mi)     | 515.82s
+django__django-16877         | django/template/defaultfilters.py::R | VERIFIED (REPL@T21)      | 21t  | 9L (redteam-rep)     | 386.21s
+django__django-16899         | django/contrib/admin/checks.py::REPL | CONSTITUTIONAL SCRAM     | 99t  | 0L (pentest-che)     | 1516.77s
+django__django-16901         | django/db/backends/mysql/operations. | CONSTITUTIONAL SCRAM     | 86t  | 0L (database-mi)     | 642.53s
+django__django-16938         | django/core/serializers/python.py::R | CONSTITUTIONAL SCRAM     | 87t  | 0L (python-perf)     | 831.82s
+django__django-16950         | django/db/models/fields/__init__.py: | CONSTITUTIONAL SCRAM     | 82t  | 0L (thesaurus-d)     | 885.36s
+django__django-17029         | django/apps/registry.py::REPL        | VERIFIED (FIN@T36)       | 36t  | 2L (thesaurus-i)     | 493.14s
+django__django-17084         | django/db/models/expressions.py::REP | VERIFIED (REPL@T31)      | 31t  | 2L (thesaurus-s)     | 458.20s
+django__django-17087         | django/contrib/postgres/fields/array | CONSTITUTIONAL SCRAM     | 85t  | 0L (thesaurus-v)     | 786.70s
+pytest-dev__pytest-5262      | src/_pytest/capture.py::REPL         | VERIFIED (REPL@T18)      | 18t  | 10L (code-review)    | 313.29s
+pytest-dev__pytest-5631      | src/_pytest/compat.py::REPL          | VERIFIED (REPL@T30)      | 30t  | 4L (thesaurus-s)     | 456.19s
+pytest-dev__pytest-5787      | src/_pytest/_code/code.py::REPL      | CONSTITUTIONAL SCRAM     | 81t  | 0L (agentic-tes)     | 794.84s
+pytest-dev__pytest-5809      | src/_pytest/pastebin.py::REPL        | CONSTITUTIONAL SCRAM     | 86t  | 0L (error-detec)     | 727.03s
+pytest-dev__pytest-5840      | src/_pytest/pathlib.py::REPL         | CONSTITUTIONAL SCRAM     | 92t  | 0L (agentic-tes)     | 1741.70s
+pytest-dev__pytest-6197      | src/_pytest/python.py::REPL          | CONSTITUTIONAL SCRAM     | 84t  | 0L (python-lru-)     | 1248.47s
+pytest-dev__pytest-6202      | src/_pytest/python.py::REPL          | CONSTITUTIONAL SCRAM     | 101t | 0L (test-fixing)     | 1308.95s
+pytest-dev__pytest-7205      | src/_pytest/setuponly.py::REPL       | CONSTITUTIONAL SCRAM     | 89t  | 0L (python-byte)     | 1088.28s
+pytest-dev__pytest-7236      | src/_pytest/runner.py::REPL          | CONSTITUTIONAL SCRAM     | 72t  | 0L (test-automa)     | 392.71s
+pytest-dev__pytest-7324      | src/_pytest/mark/expression.py::REPL | VERIFIED (REM-Wake@T35)  | 93t  | 22L (team-collab)    | 1294.18s
+pytest-dev__pytest-7432      | src/_pytest/skipping.py::REPL        | CONSTITUTIONAL SCRAM     | 82t  | 0L (what-could-)     | 1574.20s
+pytest-dev__pytest-7490      | src/_pytest/nodes.py::REPL           | CONSTITUTIONAL SCRAM     | 75t  | 0L (python-mark)     | 534.43s
+pytest-dev__pytest-7521      | src/_pytest/capture.py::REPL         | CONSTITUTIONAL SCRAM     | 75t  | 0L (python-pack)     | 548.57s
+pytest-dev__pytest-7571      | src/_pytest/logging.py::REPL         | CONSTITUTIONAL SCRAM     | 83t  | 0L (python-ssta)     | 691.38s
+pytest-dev__pytest-7982      | src/_pytest/pathlib.py::REPL         | CONSTITUTIONAL SCRAM     | 97t  | 0L (python-test)     | 928.54s
+pytest-dev__pytest-8399      | src/_pytest/unittest.py::REPL        | VERIFIED (REPL@T22)      | 22t  | 2L (unit-testin)     | 273.58s
+pytest-dev__pytest-10051     | src/_pytest/logging.py::REPL         | CONSTITUTIONAL SCRAM     | 82t  | 0L (python-pack)     | 903.75s
+pytest-dev__pytest-10081     | src/_pytest/unittest.py::REPL        | VERIFIED (Pass@2-FIN@T34) | 85t  | 19L (python-pack)    | 1026.48s
+pytest-dev__pytest-10356     | src/_pytest/mark/structures.py::REPL | VERIFIED (Pass@2-T26)    | 51t  | 12L (test-fixing)    | 492.43s
+=== SAPP SWE-BENCH VERIFIED SWEEP 2 WAVE 1 OFFICIAL SCORE: 28 / 125 RESOLVED (22.40%) | P2P Safety: 123 / 125 (98.40%) ===
+
+=== SAPP v0.1.4.3 GENERATIVE WHEEL OF EXPERIENCE — SWEEP 2 WAVE 2 (76 ENDOGENOUS SCRAMS, 0.0% ORACLE SIGNAL) ===
+django__django-14170         | django/db/models/lookups.py::REPL    | RECYCLED -> WAVE 3       | 91t  | 0L (python-sql-)     | 885.14s
+django__django-14311         | django/utils/autoreload.py::REPL     | VERIFIED (PYTEST-PRESERVED@T33) [W2] | 95t  | 2L (django-pro)      | 1391.46s
+django__django-14351         | django/db/models/sql/compiler.py::RE | RECYCLED -> WAVE 3       | 79t  | 0L (python-mark)     | 606.54s
+django__django-14376         | django/db/backends/mysql/base.py::RE | RECYCLED -> WAVE 3       | 83t  | 0L (backend-dev)     | 647.33s
+django__django-14404         | django/contrib/admin/sites.py::REPL  | VERIFIED (Pass@2-FIN@T33) [W2] | 90t  | 2L (gh-review-r)     | 1621.74s
+django__django-14434         | django/db/backends/ddl_references.py | RECYCLED -> WAVE 3       | 86t  | 0L (python-mark)     | 798.97s
+django__django-14493         | django/contrib/staticfiles/storage.p | RECYCLED -> WAVE 3       | 91t  | 0L (file-path-t)     | 1366.81s
+django__django-14500         | django/db/migrations/executor.py::RE | RECYCLED -> WAVE 3       | 84t  | 0L (framework-m)     | 942.61s
+django__django-14539         | django/utils/html.py::REPL           | RECYCLED -> WAVE 3       | 87t  | 0L (cc-skill-pr)     | 2254.47s
+django__django-14580         | django/db/migrations/serializer.py:: | VERIFIED (REM-Wake@T31) [W2] | 82t  | 2L (database-mi)     | 960.28s
+django__django-14608         | django/forms/forms.py::REPL          | RECYCLED -> WAVE 3       | 77t  | 0L (error-diagn)     | 516.73s
+django__django-14631         | django/forms/forms.py::REPL          | RECYCLED -> WAVE 3       | 79t  | 0L (thesaurus-m)     | 842.53s
+django__django-14672         | django/db/models/fields/reverse_rela | RECYCLED -> WAVE 3       | 90t  | 0L (check-ident)     | 1173.91s
+django__django-14725         | django/forms/formsets.py::REPL       | RECYCLED -> WAVE 3       | 77t  | 0L (weather-dat)     | 589.34s
+django__django-14787         | django/utils/decorators.py::REPL     | RECYCLED -> WAVE 3       | 74t  | 0L (thesaurus-s)     | 1450.87s
+django__django-14792         | django/db/backends/postgresql/operat | RECYCLED -> WAVE 3       | 91t  | 0L (returns-rev)     | 1579.75s
+django__django-14999         | django/db/migrations/operations/mode | RECYCLED -> WAVE 3       | 85t  | 0L (constraint-)     | 790.47s
+django__django-15022         | django/contrib/admin/options.py::REP | VERIFIED (Pass@2-T20) [W2] | 55t  | 8L (python-sql-)     | 699.65s
+django__django-15037         | django/db/models/fields/related.py:: | RECYCLED -> WAVE 3       | 81t  | 0L (reference-b)     | 515.51s
+django__django-15103         | django/utils/html.py::REPL           | RECYCLED -> WAVE 3       | 103t | 0L (web-securit)     | 2004.30s
+django__django-15128         | django/db/models/sql/query.py::REPL  | RECYCLED -> WAVE 3       | 88t  | 0L (python-bloo)     | 1173.37s
+django__django-15161         | django/db/models/expressions.py::REP | RECYCLED -> WAVE 3       | 80t  | 0L (thesaurus-d)     | 576.77s
+django__django-15252         | django/db/migrations/recorder.py::RE | RECYCLED -> WAVE 3       | 77t  | 0L (python-conn)     | 674.49s
+django__django-15280         | django/db/models/fields/related_desc | RECYCLED -> WAVE 3       | 80t  | 0L (test-driven)     | 652.10s
+django__django-15315         | django/db/models/fields/__init__.py: | VERIFIED (REPL@T37) [W2] | 37t  | 14L (python-recu)    | 574.34s
+django__django-15375         | django/db/models/sql/compiler.py::RE | RECYCLED -> WAVE 3       | 80t  | 0L (python-sql-)     | 794.72s
+django__django-15380         | django/db/migrations/autodetector.py | RECYCLED -> WAVE 3       | 81t  | 0L (deprecation)     | 773.06s
+django__django-15382         | django/db/models/sql/query.py::REPL  | RECYCLED -> WAVE 3       | 81t  | 0L (python-bloo)     | 616.38s
+django__django-15499         | django/db/migrations/operations/mode | RECYCLED -> WAVE 3       | 78t  | 0L (database-mi)     | 529.01s
+django__django-15525         | django/core/serializers/base.py::REP | RECYCLED -> WAVE 3       | 90t  | 0L (thesaurus-i)     | 1391.07s
+django__django-15554         | django/db/models/sql/query.py::REPL  | RECYCLED -> WAVE 3       | 80t  | 0L (python-bloo)     | 584.36s
+django__django-15561         | django/db/models/fields/__init__.py: | RECYCLED -> WAVE 3       | 81t  | 0L (unit-testin)     | 619.31s
+django__django-15563         | django/db/models/sql/compiler.py::RE | RECYCLED -> WAVE 3       | 80t  | 0L (python-sql-)     | 511.64s
+django__django-15572         | django/template/autoreload.py::REPL  | RECYCLED -> WAVE 3       | 78t  | 0L (redteam-rep)     | 868.17s
+django__django-15695         | django/db/migrations/operations/mode | RECYCLED -> WAVE 3       | 84t  | 0L (database-mi)     | 1207.11s
+django__django-15731         | django/db/models/manager.py::REPL    | RECYCLED -> WAVE 3       | 81t  | 0L (thesaurus-v)     | 992.94s
+django__django-15732         | django/db/backends/base/schema.py::R | RECYCLED -> WAVE 3       | 81t  | 0L (database-mi)     | 756.34s
+django__django-15814         | django/db/models/query.py::REPL      | VERIFIED (REM-Wake@T27) [W2] | 84t  | 2L (pentest-com)     | 1390.86s
+django__django-15863         | django/template/defaultfilters.py::R | VERIFIED (REPL@T33) [W2] | 33t  | 7L (backend-sec)     | 750.66s
+django__django-15930         | django/db/models/expressions.py::REP | RECYCLED -> WAVE 3       | 89t  | 0L (user-manage)     | 1498.52s
+django__django-15957         | django/db/models/query.py::REPL      | RECYCLED -> WAVE 3       | 78t  | 0L (python-bloo)     | 398.07s
+django__django-15973         | django/db/models/fields/related.py:: | RECYCLED -> WAVE 3       | 84t  | 0L (database-mi)     | 646.67s
+django__django-16032         | django/db/models/query.py::REPL      | RECYCLED -> WAVE 3       | 80t  | 0L (python-bloo)     | 414.22s
+django__django-16100         | django/contrib/admin/options.py::REP | RECYCLED -> WAVE 3       | 87t  | 0L (error-handl)     | 1147.97s
+django__django-16116         | django/core/management/commands/make | RECYCLED -> WAVE 3       | 88t  | 0L (jev-use)         | 987.45s
+django__django-16136         | django/views/generic/base.py::REPL   | RECYCLED -> WAVE 3       | 82t  | 0L (python-patt)     | 974.27s
+django__django-16145         | django/core/management/commands/runs | RECYCLED -> WAVE 3       | 88t  | 0L (windows-ser)     | 1290.61s
+django__django-16256         | django/db/models/fields/related_desc | RECYCLED -> WAVE 3       | 82t  | 0L (python-bloo)     | 845.36s
+django__django-16263         | django/db/models/sql/query.py::REPL  | RECYCLED -> WAVE 3       | 85t  | 0L (python-bloo)     | 531.61s
+django__django-16315         | django/db/backends/postgresql/operat | RECYCLED -> WAVE 3       | 81t  | 0L (drizzle-mig)     | 534.61s
+django__django-16454         | django/core/management/base.py::REPL | RECYCLED -> WAVE 3       | 85t  | 0L (thesaurus-a)     | 655.07s
+django__django-16502         | django/core/servers/basehttp.py::REP | RECYCLED -> WAVE 3       | 78t  | 0L (python-conn)     | 508.99s
+django__django-16560         | django/db/models/constraints.py::REP | RECYCLED -> WAVE 3       | 79t  | 0L (code-docume)     | 621.73s
+django__django-16612         | django/contrib/admin/sites.py::REPL  | RECYCLED -> WAVE 3       | 89t  | 0L (hunt-http-s)     | 1267.71s
+django__django-16631         | django/contrib/sessions/backends/bas | RECYCLED -> WAVE 3       | 71t  | 0L (python-jwt-)     | 382.89s
+django__django-16661         | django/contrib/admin/options.py::REP | VERIFIED (REM-Wake@T33) [W2] | 89t  | 7L (routerbase-)     | 1118.98s
+django__django-16662         | django/db/migrations/writer.py::REPL | VERIFIED (REM-Wake@T32) [W2] | 86t  | 11L (python-dag-)    | 1283.48s
+django__django-16819         | django/db/migrations/operations/mode | RECYCLED -> WAVE 3       | 79t  | 0L (database-mi)     | 585.50s
+django__django-16899         | django/contrib/admin/checks.py::REPL | RECYCLED -> WAVE 3       | 101t | 0L (burp-suite-)     | 1707.91s
+django__django-16901         | django/db/models/expressions.py::REP | RECYCLED -> WAVE 3       | 84t  | 0L (thesaurus-d)     | 653.26s
+django__django-16938         | django/db/models/sql/compiler.py::RE | RECYCLED -> WAVE 3       | 82t  | 0L (python-perf)     | 915.66s
+django__django-16950         | django/forms/models.py::REPL         | RECYCLED -> WAVE 3       | 82t  | 0L (thesaurus-d)     | 1044.26s
+django__django-17087         | django/db/models/fields/__init__.py: | RECYCLED -> WAVE 3       | 86t  | 0L (thesaurus-v)     | 826.46s
+pytest-dev__pytest-5787      | src/_pytest/reports.py::REPL         | RECYCLED -> WAVE 3       | 80t  | 0L (test-guard)      | 745.94s
+pytest-dev__pytest-5809      | src/_pytest/pastebin.py::REPL        | RECYCLED -> WAVE 3       | 104t | 0L (debugging-a)     | 1753.40s
+pytest-dev__pytest-5840      | src/_pytest/pathlib.py::REPL         | VERIFIED (Pass@2-T30) [W2] | 59t  | 4L (agentic-tes)     | 1224.47s
+pytest-dev__pytest-6197      | src/_pytest/python.py::REPL          | RECYCLED -> WAVE 3       | 85t  | 0L (python-lru-)     | 1049.99s
+pytest-dev__pytest-6202      | src/_pytest/python.py::REPL          | VERIFIED (REPL@T14) [W2] | 14t  | 2L (python-line)     | 160.89s
+pytest-dev__pytest-7205      | src/_pytest/setuponly.py::REPL       | RECYCLED -> WAVE 3       | 104t | 0L (python-byte)     | 1768.63s
+pytest-dev__pytest-7236      | src/_pytest/debugging.py::REPL       | RECYCLED -> WAVE 3       | 78t  | 0L (test-automa)     | 947.42s
+pytest-dev__pytest-7432      | src/_pytest/skipping.py::REPL        | RECYCLED -> WAVE 3       | 88t  | 0L (agentic-tes)     | 1381.87s
+pytest-dev__pytest-7490      | src/_pytest/nodes.py::REPL           | RECYCLED -> WAVE 3       | 75t  | 0L (python-mark)     | 537.00s
+pytest-dev__pytest-7521      | src/_pytest/capture.py::REPL         | RECYCLED -> WAVE 3       | 81t  | 0L (python-pack)     | 814.37s
+pytest-dev__pytest-7571      | src/_pytest/logging.py::REPL         | RECYCLED -> WAVE 3       | 87t  | 0L (python-ssta)     | 911.00s
+pytest-dev__pytest-7982      | src/_pytest/pathlib.py::REPL         | RECYCLED -> WAVE 3       | 102t | 0L (python-test)     | 1358.06s
+pytest-dev__pytest-10051     | src/_pytest/logging.py::REPL         | RECYCLED -> WAVE 3       | 82t  | 0L (python-pack)     | 837.48s
+[EXPERIENCE WHEEL WAVE 2 COMPLETE]: Evaluated 76 | New Connectome Unlocks: +11 | Total Locked: 60 / 125 | Recycled Next: 65
+=== SAPP SWE-BENCH VERIFIED SWEEP 2 AFTER WAVE 2 OFFICIAL SCORE: 34 / 125 RESOLVED (27.20%, +21.43% RELATIVE LIFT) | P2P Safety: 122 / 125 (97.60%) ===
