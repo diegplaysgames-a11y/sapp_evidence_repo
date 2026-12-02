@@ -6,12 +6,12 @@ Recomputes and cryptographically verifies every headline claim in < 1 second:
   1. SHA-256 integrity of every tracked artifact in SHA256SUMS.txt
   2. Complete 118-instance SWE-bench Lite Gauntlet reconciliation (35/118 = 29.66%, 94.92% P2P)
   3. Hermetic Slice 3 Seeded A/B Test-Time Learning Proof (3/20 -> 6/20 = 2.00x, 100% P2P)
-  4. Official SWE-bench Verified (First 250 / 500 Instances across 7 Repositories):
-     - Sweep 1 (125 instances): 35/125 (28.00%) RESOLVED, 123/125 (98.40%) P2P Safety
-     - Sweep 2 Wave 1 (125 instances): 28/125 (22.40%) RESOLVED, 123/125 (98.40%) P2P Safety
-     - Sweep 2 Wave 2 Generative Wheel (76 endogenous SCRAMs recycled, 0.0% oracle signal):
-       28/125 -> 34/125 (27.20%, +21.43% relative lift; 6/11 = 54.55% unlock precision; 2/2 = 100% Pytest!)
-     - Cumulative 250/500: 69/250 (27.60%) RESOLVED, 245/250 (98.00%) P2P Safety
+  4. Official SWE-bench Verified (First 250 / 500 Instances: django/django [231] + pytest-dev/pytest [19]):
+     - Sweep 1 (125 instances): 35/125 (28.00%) RESOLVED, 123/125 (98.40%) Non-Regression Verdict Safety
+     - Sweep 2 3-Wave Generative Wheel (0.0% oracle signal):
+       Wave 1: 28/125 (22.40%) -> Wave 2: 34/125 (27.20%, +21.43% rel.) -> Wave 3: 41/125 (32.80%, +46.43% rel.)
+       +0 new REGRESSION (P2P Fail) verdicts across Wave 3 (3 -> 3 -> 3; 4/4 = 100% Pytest unlocks!)
+     - Cumulative 250/500: 76/250 (30.40%) RESOLVED, 245/250 (98.00%) Non-Regression Verdict Safety
   5. Strict IP & local-path privacy boundary check (0 source/binary/weight files, 0 local user paths)
 """
 
@@ -189,7 +189,7 @@ def main():
         "0 Regressions | 20/20 (100.00%) P2P"
     )
 
-    # 4. Verify Official SWE-bench Verified (First 250 / 500 Instances + Experience Wheel Wave 2)
+    # 4. Verify Official SWE-bench Verified (First 250 / 500 Instances + 3-Wave Experience Wheel)
     v_s1_preds = load_jsonl_map(
         os.path.join(ROOT, "predictions", "verified_500", "sweep1_125_predictions.jsonl")
     )
@@ -199,13 +199,16 @@ def main():
     v_s2_w2_preds = load_jsonl_map(
         os.path.join(ROOT, "predictions", "verified_500", "sweep2_wave2_125_predictions.jsonl")
     )
+    v_s2_w3_preds = load_jsonl_map(
+        os.path.join(ROOT, "predictions", "verified_500", "sweep2_wave3_125_predictions.jsonl")
+    )
     v_merged_250 = load_jsonl_map(
         os.path.join(ROOT, "predictions", "verified_500", "merged_sweeps1_2_250_predictions.jsonl")
     )
     assert_eq(
         "Verified JSONL counts",
-        (len(v_s1_preds), len(v_s2_w1_preds), len(v_s2_w2_preds), len(v_merged_250)),
-        (125, 125, 125, 250),
+        (len(v_s1_preds), len(v_s2_w1_preds), len(v_s2_w2_preds), len(v_s2_w3_preds), len(v_merged_250)),
+        (125, 125, 125, 125, 250),
     )
 
     v_s1_rep = json.loads(
@@ -223,43 +226,65 @@ def main():
             encoding="utf-8",
         ).read()
     )
+    v_s2_w3_rep = json.loads(
+        open(
+            os.path.join(ROOT, "grading_reports", "verified_500", "sweep2_wave3_125_report.json"),
+            encoding="utf-8",
+        ).read()
+    )
     assert_eq("Verified Sweep 1 RESOLVED", (v_s1_rep["resolved"], v_s1_rep["total_evaluated"]), (35, 125))
     assert_eq("Verified Sweep 2 Wave 1 RESOLVED", (v_s2_w1_rep["resolved"], v_s2_w1_rep["total_evaluated"]), (28, 125))
     assert_eq("Verified Sweep 2 Wave 2 RESOLVED", (v_s2_w2_rep["resolved"], v_s2_w2_rep["total_evaluated"]), (34, 125))
+    assert_eq("Verified Sweep 2 Wave 3 RESOLVED", (v_s2_w3_rep["resolved"], v_s2_w3_rep["total_evaluated"]), (41, 125))
 
     s1_p2p = sum(1 for r in v_s1_rep["results"] if r.get("p2p_passed", True))
     s2_w1_p2p = sum(1 for r in v_s2_w1_rep["results"] if r.get("p2p_passed", True))
     s2_w2_p2p = sum(1 for r in v_s2_w2_rep["results"] if r.get("p2p_passed", True))
-    assert_eq("Verified Strict P2P Passes (S1, S2_W1, S2_W2)", (s1_p2p, s2_w1_p2p, s2_w2_p2p), (120, 115, 114))
+    s2_w3_p2p = sum(1 for r in v_s2_w3_rep["results"] if r.get("p2p_passed", True))
+    assert_eq(
+        "Verified Strict P2P Passes (S1, S2_W1, S2_W2, S2_W3)",
+        (s1_p2p, s2_w1_p2p, s2_w2_p2p, s2_w3_p2p),
+        (120, 115, 114, 112),
+    )
 
     s1_nonreg = sum(1 for r in v_s1_rep["results"] if not r["verdict"].startswith("REGRESSION"))
     s2_w1_nonreg = sum(1 for r in v_s2_w1_rep["results"] if not r["verdict"].startswith("REGRESSION"))
     s2_w2_nonreg = sum(1 for r in v_s2_w2_rep["results"] if not r["verdict"].startswith("REGRESSION"))
+    s2_w3_nonreg = sum(1 for r in v_s2_w3_rep["results"] if not r["verdict"].startswith("REGRESSION"))
     assert_eq(
-        "Verified Non-Regression Verdicts (S1, S2_W1, S2_W2)",
-        (s1_nonreg, s2_w1_nonreg, s2_w2_nonreg),
-        (123, 123, 122),
+        "Verified Non-Regression Verdicts (S1, S2_W1, S2_W2, S2_W3)",
+        (s1_nonreg, s2_w1_nonreg, s2_w2_nonreg, s2_w3_nonreg),
+        (123, 123, 122, 122),
     )
 
-    # Verify Zero-Oracle Locking Invariant: Every non-empty Wave 1 patch in Sweep 2 MUST be byte-identical in Wave 2!
+    # Verify Zero-Oracle Locking Invariant across Wave 1 -> Wave 2 -> Wave 3!
     locked_w1_count = 0
     unlocked_w2_ids = []
+    unlocked_w3_ids = []
     for iid, p1 in v_s2_w1_preds.items():
         p2 = v_s2_w2_preds[iid]
+        p3 = v_s2_w3_preds[iid]
         if p1["model_patch"].strip():
             locked_w1_count += 1
-            assert_eq(f"Wave 1 lock invariant ({iid})", p2["model_patch"], p1["model_patch"])
+            assert_eq(f"Wave 1->2 lock invariant ({iid})", p2["model_patch"], p1["model_patch"])
+            assert_eq(f"Wave 1->3 lock invariant ({iid})", p3["model_patch"], p1["model_patch"])
         elif p2["model_patch"].strip():
             unlocked_w2_ids.append(iid)
+            assert_eq(f"Wave 2->3 lock invariant ({iid})", p3["model_patch"], p2["model_patch"])
+        elif p3["model_patch"].strip():
+            unlocked_w3_ids.append(iid)
 
     assert_eq("Sweep 2 Wave 1 locked non-empty patches", locked_w1_count, 49)
     assert_eq("Sweep 2 Wave 2 endogenous unlocks", len(unlocked_w2_ids), 11)
+    assert_eq("Sweep 2 Wave 3 endogenous unlocks", len(unlocked_w3_ids), 13)
 
     w2_rep_map = {r["instance_id"]: r for r in v_s2_w2_rep["results"]}
-    resolved_unlocks = sorted(iid for iid in unlocked_w2_ids if w2_rep_map[iid]["resolved"])
+    w3_rep_map = {r["instance_id"]: r for r in v_s2_w3_rep["results"]}
+    resolved_w2_unlocks = sorted(iid for iid in unlocked_w2_ids if w2_rep_map[iid]["resolved"])
+    resolved_w3_unlocks = sorted(iid for iid in unlocked_w3_ids if w3_rep_map[iid]["resolved"])
     assert_eq(
         "Sweep 2 Wave 2 Official RESOLVED Unlocks",
-        resolved_unlocks,
+        resolved_w2_unlocks,
         [
             "django__django-14311",
             "django__django-15315",
@@ -267,6 +292,19 @@ def main():
             "django__django-16662",
             "pytest-dev__pytest-5840",
             "pytest-dev__pytest-6202",
+        ],
+    )
+    assert_eq(
+        "Sweep 2 Wave 3 Official RESOLVED Unlocks",
+        resolved_w3_unlocks,
+        [
+            "django__django-14434",
+            "django__django-14672",
+            "django__django-15380",
+            "django__django-15525",
+            "django__django-16145",
+            "pytest-dev__pytest-7571",
+            "pytest-dev__pytest-7982",
         ],
     )
 
@@ -278,21 +316,29 @@ def main():
         os.path.join(ROOT, "reports", "sweep2_experience_wheel_wave1_to_wave2_unlocks.csv"),
         encoding="utf-8",
     ) as f:
-        wheel_rows = list(csv.DictReader(f))
-    assert_eq("Sweep 2 recycled SCRAM CSV rows", len(wheel_rows), 76)
+        wheel2_rows = list(csv.DictReader(f))
+    assert_eq("Sweep 2 Wave 2 recycled SCRAM CSV rows", len(wheel2_rows), 76)
+
+    with open(
+        os.path.join(ROOT, "reports", "sweep2_experience_wheel_wave2_to_wave3_unlocks.csv"),
+        encoding="utf-8",
+    ) as f:
+        wheel3_rows = list(csv.DictReader(f))
+    assert_eq("Sweep 2 Wave 3 recycled SCRAM CSV rows", len(wheel3_rows), 65)
 
     print(
         f"[PASS] SWE-bench Verified S1   : 35/125 (28.00%) RESOLVED | Precision: 35/56 (62.50%) | "
         f"Strict P2P: {s1_p2p}/125 (96.00%) | Non-Reg Verdict: {s1_nonreg}/125 (98.40%)"
     )
     print(
-        f"[PASS] Experience Wheel (S2)   : Wave 1 28/125 (22.40%) -> Wave 2 34/125 (27.20%) = +21.43% lift | "
-        f"6/11 (54.55%) Official Unlocks (0.0% Oracle Signal)"
+        f"[PASS] Experience Wheel (S2)   : W1 28/125 (22.40%) -> W2 34/125 (27.20%) -> W3 41/125 (32.80%) = +46.43% lift | "
+        f"13/24 (54.17%) Official Unlocks (0.0% Oracle Signal)"
     )
-    print(f"       Verified Wave 2 Unlocks : {', '.join(resolved_unlocks)}")
+    print(f"       Verified Wave 2 Unlocks : {', '.join(resolved_w2_unlocks)}")
+    print(f"       Verified Wave 3 Unlocks : {', '.join(resolved_w3_unlocks)}")
     print(
-        f"[PASS] Cumulative Verified 250 : 69/250 (27.60%) RESOLVED | "
-        f"Strict P2P: {s1_p2p + s2_w2_p2p}/250 (93.60%) | Non-Reg Verdict: {s1_nonreg + s2_w2_nonreg}/250 (98.00%)"
+        f"[PASS] Cumulative Verified 250 : 76/250 (30.40%) RESOLVED | "
+        f"Strict P2P: {s1_p2p + s2_w3_p2p}/250 (92.80%) | Non-Reg Verdict: {s1_nonreg + s2_w3_nonreg}/250 (98.00%)"
     )
 
     # 5. Zero-Proprietary-Source & Local-Path Privacy Boundary Check

@@ -1,4 +1,4 @@
-=== SAPP SWE-BENCH VERIFIED SWEEP 1 (125 INSTANCES: ASTROPY, SKLEARN, MATPLOTLIB, SEABORN, XARRAY) ===
+=== SAPP SWE-BENCH VERIFIED SWEEP 1 (125 INSTANCES: DJANGO [0..124]) ===
 django__django-7530          | django/core/management/commands/make | CONSTITUTIONAL SCRAM     | 78t  | 0L (routerbase-)     | 651.87s
 django__django-9296          | django/core/paginator.py::REPL       | VERIFIED (FIN@T32)       | 32t  | 6L (thesaurus-s)     | 512.67s
 django__django-10097         | django/core/validators.py::REPL      | CONSTITUTIONAL SCRAM     | 96t  | 0L (python-test)     | 1725.16s
@@ -124,7 +124,7 @@ django__django-14053         | django/contrib/staticfiles/storage.p | CONSTITUTI
 django__django-14089         | django/utils/datastructures.py::REPL | VERIFIED (FIN@T30)       | 30t  | 3L (remove-anim)     | 615.03s
 django__django-14122         | django/db/models/sql/compiler.py::RE | CONSTITUTIONAL SCRAM     | 88t  | 0L (python-sql-)     | 838.62s
 django__django-14140         | django/db/models/query_utils.py::REP | VERIFIED (REPL@T17)      | 17t  | 5L (github-issu)     | 212.43s
-=== SAPP SWE-BENCH VERIFIED SWEEP 1 OFFICIAL SCORE: 35 / 125 RESOLVED (28.00%) | P2P Safety: 123 / 125 (98.40%) ===
+=== SAPP SWE-BENCH VERIFIED SWEEP 1 OFFICIAL SCORE: 35 / 125 RESOLVED (28.00%) | Non-Regression Verdict Safety: 123 / 125 (98.40%) ===
 
 === SAPP SWE-BENCH VERIFIED SWEEP 2 — WAVE 1 (125 INSTANCES: DJANGO [106] + PYTEST [19]) ===
 django__django-14155         | django/urls/resolvers.py::REPL       | VERIFIED (REPL@T29)      | 29t  | 15L (thesaurus-s)    | 490.40s
@@ -252,7 +252,7 @@ pytest-dev__pytest-8399      | src/_pytest/unittest.py::REPL        | VERIFIED (
 pytest-dev__pytest-10051     | src/_pytest/logging.py::REPL         | CONSTITUTIONAL SCRAM     | 82t  | 0L (python-pack)     | 903.75s
 pytest-dev__pytest-10081     | src/_pytest/unittest.py::REPL        | VERIFIED (Pass@2-FIN@T34) | 85t  | 19L (python-pack)    | 1026.48s
 pytest-dev__pytest-10356     | src/_pytest/mark/structures.py::REPL | VERIFIED (Pass@2-T26)    | 51t  | 12L (test-fixing)    | 492.43s
-=== SAPP SWE-BENCH VERIFIED SWEEP 2 WAVE 1 OFFICIAL SCORE: 28 / 125 RESOLVED (22.40%) | P2P Safety: 123 / 125 (98.40%) ===
+=== SAPP SWE-BENCH VERIFIED SWEEP 2 WAVE 1 OFFICIAL SCORE: 28 / 125 RESOLVED (22.40%) | Non-Regression Verdict Safety: 123 / 125 (98.40%) ===
 
 === SAPP v0.1.4.3 GENERATIVE WHEEL OF EXPERIENCE — SWEEP 2 WAVE 2 (76 ENDOGENOUS SCRAMS, 0.0% ORACLE SIGNAL) ===
 django__django-14170         | django/db/models/lookups.py::REPL    | RECYCLED -> WAVE 3       | 91t  | 0L (python-sql-)     | 885.14s
@@ -332,4 +332,73 @@ pytest-dev__pytest-7571      | src/_pytest/logging.py::REPL         | RECYCLED -
 pytest-dev__pytest-7982      | src/_pytest/pathlib.py::REPL         | RECYCLED -> WAVE 3       | 102t | 0L (python-test)     | 1358.06s
 pytest-dev__pytest-10051     | src/_pytest/logging.py::REPL         | RECYCLED -> WAVE 3       | 82t  | 0L (python-pack)     | 837.48s
 [EXPERIENCE WHEEL WAVE 2 COMPLETE]: Evaluated 76 | New Connectome Unlocks: +11 | Total Locked: 60 / 125 | Recycled Next: 65
-=== SAPP SWE-BENCH VERIFIED SWEEP 2 AFTER WAVE 2 OFFICIAL SCORE: 34 / 125 RESOLVED (27.20%, +21.43% RELATIVE LIFT) | P2P Safety: 122 / 125 (97.60%) ===
+=== SAPP SWE-BENCH VERIFIED SWEEP 2 AFTER WAVE 2 OFFICIAL SCORE: 34 / 125 RESOLVED (27.20%, +21.43% RELATIVE LIFT) | Non-Regression Verdict Safety: 122 / 125 (97.60%) ===
+
+=== SAPP v0.1.4.4 GENERATIVE WHEEL OF EXPERIENCE — SWEEP 2 WAVE 3 (65 ENDOGENOUS SCRAMS, 0.0% ORACLE SIGNAL) ===
+django__django-14170         | django/db/models/functions/datetime. | CONSTITUTIONAL SCRAM     | 81t  | 0L (python-bloo)     | 762.35s
+django__django-14351         | django/db/models/sql/compiler.py::RE | CONSTITUTIONAL SCRAM     | 79t  | 0L (python-mark)     | 605.62s
+django__django-14376         | django/db/backends/mysql/base.py::+2 | VERIFIED (Pass@2-FIN@T26) [W3] | 58t  | 6L (dotnet-back)     | 931.65s
+django__django-14434         | django/db/backends/ddl_references.py | VERIFIED (Pass@2-T23) [W3] | 52t  | 11L (python-mark)    | 485.65s
+django__django-14493         | django/contrib/staticfiles/storage.p | CONSTITUTIONAL SCRAM     | 86t  | 0L (file-path-t)     | 1555.96s
+django__django-14500         | django/db/migrations/executor.py::RE | CONSTITUTIONAL SCRAM     | 80t  | 0L (framework-m)     | 725.89s
+django__django-14539         | django/utils/html.py::REPL           | CONSTITUTIONAL SCRAM     | 92t  | 0L (cc-skill-pr)     | 2499.52s
+django__django-14608         | django/forms/utils.py::REPL          | CONSTITUTIONAL SCRAM     | 76t  | 0L (error-debug)     | 391.54s
+django__django-14631         | django/forms/boundfield.py::REPL     | CONSTITUTIONAL SCRAM     | 83t  | 0L (thesaurus-m)     | 716.43s
+django__django-14672         | django/db/models/fields/reverse_rela | VERIFIED (REPL@T21) [W3] | 21t  | 2L (check-ident)     | 271.60s
+django__django-14725         | django/forms/models.py::REPL         | CONSTITUTIONAL SCRAM     | 83t  | 0L (fp-data-tra)     | 644.46s
+django__django-14787         | django/utils/decorators.py::REPL     | CONSTITUTIONAL SCRAM     | 89t  | 0L (thesaurus-s)     | 2024.95s
+django__django-14792         | django/db/backends/postgresql/operat | VERIFIED (Pass@2-FIN@T28) [W3] | 78t  | 3L (returns-rev)     | 881.57s
+django__django-14999         | django/db/migrations/operations/mode | CONSTITUTIONAL SCRAM     | 82t  | 0L (thesaurus-i)     | 716.20s
+django__django-15037         | django/db/models/fields/reverse_rela | CONSTITUTIONAL SCRAM     | 84t  | 0L (python-lru-)     | 628.69s
+django__django-15103         | django/utils/html.py::REPL           | VERIFIED (REPL@T8) [W3]  | 8t   | 8L (api-securit)     | 173.05s
+django__django-15128         | django/db/models/sql/query.py::REPL  | CONSTITUTIONAL SCRAM     | 88t  | 0L (python-bloo)     | 1176.13s
+django__django-15161         | django/db/models/expressions.py::REP | CONSTITUTIONAL SCRAM     | 95t  | 0L (framework-m)     | 725.33s
+django__django-15252         | django/db/migrations/recorder.py::RE | CONSTITUTIONAL SCRAM     | 78t  | 0L (python-trie)     | 625.57s
+django__django-15280         | django/db/models/fields/related_desc | CONSTITUTIONAL SCRAM     | 83t  | 0L (test-fixing)     | 870.51s
+django__django-15375         | django/db/models/aggregates.py::REPL | CONSTITUTIONAL SCRAM     | 82t  | 0L (thesaurus-a)     | 884.60s
+django__django-15380         | django/db/migrations/autodetector.py | VERIFIED (REM-Wake@T33) [W3] | 87t  | 2L (weather-mod)     | 1495.95s
+django__django-15382         | django/db/models/sql/compiler.py::RE | CONSTITUTIONAL SCRAM     | 81t  | 0L (python-sql-)     | 531.63s
+django__django-15499         | django/db/migrations/operations/mode | CONSTITUTIONAL SCRAM     | 84t  | 0L (application)     | 664.00s
+django__django-15525         | django/core/serializers/base.py::REP | VERIFIED (Pass@2-T27) [W3] | 59t  | 7L (thesaurus-i)     | 1029.20s
+django__django-15554         | django/db/models/sql/query.py::REPL  | CONSTITUTIONAL SCRAM     | 81t  | 0L (python-bloo)     | 554.04s
+django__django-15561         | django/db/backends/base/schema.py::R | CONSTITUTIONAL SCRAM     | 80t  | 0L (sql-injecti)     | 666.01s
+django__django-15563         | django/db/models/sql/compiler.py::RE | CONSTITUTIONAL SCRAM     | 80t  | 0L (python-sql-)     | 520.09s
+django__django-15572         | django/template/autoreload.py::REPL  | CONSTITUTIONAL SCRAM     | 76t  | 0L (change-mana)     | 559.35s
+django__django-15695         | django/db/migrations/operations/mode | CONSTITUTIONAL SCRAM     | 88t  | 0L (thesaurus-i)     | 1307.60s
+django__django-15731         | django/db/models/manager.py::REPL    | CONSTITUTIONAL SCRAM     | 88t  | 0L (thesaurus-v)     | 1026.98s
+django__django-15732         | django/db/backends/base/schema.py::R | CONSTITUTIONAL SCRAM     | 81t  | 0L (database-mi)     | 752.54s
+django__django-15930         | django/db/models/expressions.py::REP | CONSTITUTIONAL SCRAM     | 81t  | 0L (python-sql-)     | 809.57s
+django__django-15957         | django/db/models/query.py::REPL      | CONSTITUTIONAL SCRAM     | 93t  | 0L (python-bloo)     | 784.80s
+django__django-15973         | django/db/migrations/operations/mode | CONSTITUTIONAL SCRAM     | 81t  | 0L (database-mi)     | 502.87s
+django__django-16032         | django/db/models/sql/compiler.py::RE | CONSTITUTIONAL SCRAM     | 80t  | 0L (python-bloo)     | 508.30s
+django__django-16100         | django/contrib/admin/options.py::REP | CONSTITUTIONAL SCRAM     | 82t  | 0L (database-ad)     | 1223.32s
+django__django-16116         | django/core/management/commands/make | CONSTITUTIONAL SCRAM     | 81t  | 0L (tool-use-gu)     | 669.28s
+django__django-16136         | django/views/generic/base.py::REPL   | VERIFIED (Pass@2-T23) [W3] | 51t  | 8L (python-patt)     | 737.17s
+django__django-16145         | django/core/management/commands/runs | VERIFIED (Pass@2-FIN@T30) [W3] | 89t  | 3L (python-deve)     | 1649.00s
+django__django-16256         | django/db/models/fields/related_desc | CONSTITUTIONAL SCRAM     | 82t  | 0L (python-bloo)     | 855.63s
+django__django-16263         | django/db/models/sql/query.py::REPL  | CONSTITUTIONAL SCRAM     | 85t  | 0L (python-bloo)     | 536.09s
+django__django-16315         | django/db/backends/postgresql/operat | CONSTITUTIONAL SCRAM     | 83t  | 0L (python-mark)     | 527.16s
+django__django-16454         | django/core/management/base.py::REPL | CONSTITUTIONAL SCRAM     | 88t  | 0L (thesaurus-a)     | 740.12s
+django__django-16502         | django/core/servers/basehttp.py::REP | CONSTITUTIONAL SCRAM     | 78t  | 0L (python-conn)     | 510.41s
+django__django-16560         | django/db/models/constraints.py::REP | CONSTITUTIONAL SCRAM     | 82t  | 0L (documentati)     | 772.98s
+django__django-16612         | django/contrib/admin/sites.py::REPL  | VERIFIED (REPL@T24) [W3] | 24t  | 2L (site-archit)     | 343.23s
+django__django-16631         | django/contrib/sessions/backends/bas | CONSTITUTIONAL SCRAM     | 85t  | 0L (python-jwt-)     | 735.38s
+django__django-16819         | django/db/migrations/operations/mode | CONSTITUTIONAL SCRAM     | 78t  | 0L (thesaurus-i)     | 471.52s
+django__django-16899         | django/contrib/admin/checks.py::REPL | CONSTITUTIONAL SCRAM     | 92t  | 0L (pentest-che)     | 1215.75s
+django__django-16901         | django/db/backends/mysql/operations. | CONSTITUTIONAL SCRAM     | 84t  | 0L (sql-pro)         | 595.28s
+django__django-16938         | django/core/serializers/python.py::R | CONSTITUTIONAL SCRAM     | 88t  | 0L (thesaurus-v)     | 987.19s
+django__django-16950         | django/forms/models.py::REPL         | VERIFIED (Pass@2-T31) [W3] | 63t  | 8L (thesaurus-d)     | 1159.39s
+django__django-17087         | django/db/models/fields/__init__.py: | CONSTITUTIONAL SCRAM     | 86t  | 0L (thesaurus-v)     | 832.74s
+pytest-dev__pytest-5787      | src/_pytest/_code/code.py::REPL      | CONSTITUTIONAL SCRAM     | 80t  | 0L (test-driven)     | 625.42s
+pytest-dev__pytest-5809      | src/_pytest/pastebin.py::REPL        | CONSTITUTIONAL SCRAM     | 96t  | 0L (monte-carlo)     | 1634.15s
+pytest-dev__pytest-6197      | src/_pytest/python.py::REPL          | CONSTITUTIONAL SCRAM     | 94t  | 0L (test-guard)      | 1761.49s
+pytest-dev__pytest-7205      | src/_pytest/setuponly.py::REPL       | CONSTITUTIONAL SCRAM     | 95t  | 0L (python-byte)     | 1062.35s
+pytest-dev__pytest-7236      | src/_pytest/unittest.py::REPL        | CONSTITUTIONAL SCRAM     | 78t  | 0L (test-fixing)     | 841.64s
+pytest-dev__pytest-7432      | src/_pytest/skipping.py::REPL        | CONSTITUTIONAL SCRAM     | 81t  | 0L (what-could-)     | 927.30s
+pytest-dev__pytest-7490      | src/_pytest/nodes.py::REPL           | CONSTITUTIONAL SCRAM     | 75t  | 0L (python-mark)     | 533.36s
+pytest-dev__pytest-7521      | src/_pytest/capture.py::REPL         | CONSTITUTIONAL SCRAM     | 89t  | 0L (python-pack)     | 900.66s
+pytest-dev__pytest-7571      | src/_pytest/logging.py::REPL         | VERIFIED (REM-Wake@T18) [W3] | 75t  | 3L (python-ssta)     | 730.78s
+pytest-dev__pytest-7982      | src/_pytest/pathlib.py::REPL         | VERIFIED (REM-Wake@T12) [W3] | 76t  | 2L (python-test)     | 991.50s
+pytest-dev__pytest-10051     | src/_pytest/logging.py::REPL         | CONSTITUTIONAL SCRAM     | 83t  | 0L (architectur)     | 850.98s
+[EXPERIENCE WHEEL WAVE 3 COMPLETE]: Evaluated 65 | New Connectome Unlocks: +13 | Total Locked: 73 / 125 | Recycled Next: 0
+=== SAPP SWE-BENCH VERIFIED SWEEP 2 AFTER WAVE 3 OFFICIAL SCORE: 41 / 125 RESOLVED (32.80%, +46.43% RELATIVE LIFT OVER WAVE 1) | Non-Regression Verdict Safety: 122 / 125 (97.60%) ===
