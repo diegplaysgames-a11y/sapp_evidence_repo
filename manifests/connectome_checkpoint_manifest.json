@@ -1,6 +1,6 @@
 {
-  "schema_version": "2.0",
-  "architecture_version": "SAPP v0.1.2.9 (SWE-bench Lite) -> v0.1.4.1..v0.1.4.4 (SWE-bench Verified & Experience Wheel)",
+  "schema_version": "2.1",
+  "architecture_version": "SAPP v0.1.2.9 (SWE-bench Lite) -> v0.1.4.1..v0.1.4.4 (SWE-bench Verified & 3-Wave Experience Wheel)",
   "frozen_llm_backbone": "Qwen3.5-9B-Q4_K_M (GGUF, 0 weight gradients)",
   "hardware_envelope": "1x AMD Radeon RX 9060 XT (16 GiB VRAM, Consumer Local Workstation, $0.00 Cloud/API Spend)",
   "ip_protection_note": "Binary .sappneuro connectome payloads are withheld as proprietary IP; SHA-256 digests and byte sizes are published below for cryptographic state-progression provenance.",
@@ -59,7 +59,7 @@
       "checkpoint_id": "sapp_cortical_ring_v0_1_4_1_after_verified_sweep1",
       "byte_size": 852116,
       "sha256": "46c088150ebc705ca21a59d14322969addbe92ddc92f60cfffa54b4787bca0df",
-      "description": "End of SWE-bench Verified Sweep 1 (125/500, 35/125 = 28.00% RESOLVED, 98.40% P2P Safety, 91 Engrams)"
+      "description": "End of SWE-bench Verified Sweep 1 (125/500, 35/125 = 28.00% RESOLVED, 98.40% Non-Regression Safety, 91 Engrams)"
     },
     {
       "stage": "verified_after_sweep2_wave1_250",
@@ -74,6 +74,13 @@
       "byte_size": 974557,
       "sha256": "78ba70ec3385d7a08620afc1545df6035504e7814d78432ab5955dc295ada63f",
       "description": "End of Sweep 2 Generative Wheel Wave 2 (76 endogenous SCRAMs recycled -> +11 verified patches, +6 new official RESOLVED = 34/125 [27.20%, +21.43% relative lift], 116 Engrams, 1,555,164 STDP Updates, CRC 0x48eb68ea)"
+    },
+    {
+      "stage": "verified_after_sweep2_wave3_wheel",
+      "checkpoint_id": "sapp_cortical_ring_after_wave3_129engrams",
+      "byte_size": 994644,
+      "sha256": "1834513abf42ad5a55b209360180caaf88b9a81bd174fd0fd79c9a9b5c4fe1d8",
+      "description": "End of Sweep 2 Generative Wheel Wave 3 (65 endogenous SCRAMs recycled -> +13 verified patches, +7 new official RESOLVED = 41/125 [32.80%, +46.43% relative lift over Wave 1], +0 new regression verdicts, 129 Engrams, 29 Cold-Vault, 1,829,336 STDP Updates, CRC 0xcbcf389f)"
     }
   ]
 }
