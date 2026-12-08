@@ -3,7 +3,7 @@
 **Copyright (c) 2026 SAPP Architecture Research. All Rights Reserved.**
 
 ## Scope of This Repository
-This repository contains **independent empirical verification artifacts** for the **SAPP (Subcortical Autonomic Plasticity & Percolation)** cognitive architecture evaluated on public **SWE-bench Verified** (`250 / 500` instances across `astropy`, `scikit-learn`, `matplotlib`, `seaborn`, `xarray`, `django`, and `pytest`) and **SWE-bench Lite** (`118` instances across `django` and `sympy`):
+This repository contains **independent empirical verification artifacts** for the **SAPP (Subcortical Autonomic Plasticity & Percolation)** cognitive architecture evaluated on public **SWE-bench Verified** (`375 / 500` officially graded instances + `Sweep 4` live Wave-1 interim predictions spanning all `12 / 12` repositories: `django`, `pytest`, `sympy`, `sphinx`, `pylint`, `requests`, `flask`, `xarray`, `seaborn`, `matplotlib`, `scikit-learn`, and `astropy`) and **SWE-bench Lite** (`118` instances across `django` and `sympy`):
 
 1. **Standard SWE-bench Unified Diff Predictions (`predictions/`)**: Blind git diffs emitted at inference time (`0.0%` test-oracle access; `test_patch`, `FAIL_TO_PASS`, and `PASS_TO_PASS` physically withheld).
 2. **Official Grading Reports (`grading_reports/`)**: Per-instance `FAIL_TO_PASS` (`F2P`) and `PASS_TO_PASS` (`P2P`) verification results.
