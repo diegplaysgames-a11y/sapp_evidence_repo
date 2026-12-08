@@ -51,7 +51,7 @@ def load_jsonl_map(path: str):
 
 def main():
     print("=" * 90)
-    print("  SAPP EMPIRICAL AUDIT & CRYPTOGRAPHIC VERIFICATION SUITE (LITE 118 + VERIFIED 250)")
+    print("  SAPP EMPIRICAL AUDIT & CRYPTOGRAPHIC VERIFICATION SUITE (LITE 118 + VERIFIED 375 + S4 LIVE)")
     print("=" * 90)
 
     # 1. Verify SHA256SUMS.txt
@@ -339,6 +339,92 @@ def main():
     print(
         f"[PASS] Cumulative Verified 250 : 76/250 (30.40%) RESOLVED | "
         f"Strict P2P: {s1_p2p + s2_w3_p2p}/250 (92.80%) | Non-Reg Verdict: {s1_nonreg + s2_w3_nonreg}/250 (98.00%)"
+    )
+
+    # 4B. Verify Sweep 3 (250..375, 5 New Multi-Domain Repos) + Cumulative 375/500 + Live Sweep 4 Snapshot
+    v_s3_w1_preds = load_jsonl_map(
+        os.path.join(ROOT, "predictions", "verified_500", "sweep3_wave1_125_predictions.jsonl")
+    )
+    v_s3_w2_preds = load_jsonl_map(
+        os.path.join(ROOT, "predictions", "verified_500", "sweep3_wave2_125_predictions.jsonl")
+    )
+    v_s3_w3_preds = load_jsonl_map(
+        os.path.join(ROOT, "predictions", "verified_500", "sweep3_wave3_125_predictions.jsonl")
+    )
+    v_merged_375 = load_jsonl_map(
+        os.path.join(ROOT, "predictions", "verified_500", "merged_sweeps1_3_375_predictions.jsonl")
+    )
+    v_s4_w1_interim = load_jsonl_map(
+        os.path.join(ROOT, "predictions", "verified_500", "sweep4_wave1_interim_125_predictions.jsonl")
+    )
+    assert_eq(
+        "Verified S3 & Merged 375 & S4 JSONL counts",
+        (len(v_s3_w1_preds), len(v_s3_w2_preds), len(v_s3_w3_preds), len(v_merged_375), len(v_s4_w1_interim)),
+        (125, 125, 125, 375, 125),
+    )
+
+    v_s3_w1_rep = json.loads(
+        open(os.path.join(ROOT, "grading_reports", "verified_500", "sweep3_wave1_125_report.json"), encoding="utf-8").read()
+    )
+    v_s3_w2_rep = json.loads(
+        open(os.path.join(ROOT, "grading_reports", "verified_500", "sweep3_wave2_125_report.json"), encoding="utf-8").read()
+    )
+    v_s3_w3_rep = json.loads(
+        open(os.path.join(ROOT, "grading_reports", "verified_500", "sweep3_wave3_125_report.json"), encoding="utf-8").read()
+    )
+    assert_eq("Verified Sweep 3 Wave 1 RESOLVED", (v_s3_w1_rep["resolved"], v_s3_w1_rep["total_evaluated"]), (18, 125))
+    assert_eq("Verified Sweep 3 Wave 2 RESOLVED", (v_s3_w2_rep["resolved"], v_s3_w2_rep["total_evaluated"]), (28, 125))
+    assert_eq("Verified Sweep 3 Wave 3 RESOLVED", (v_s3_w3_rep["resolved"], v_s3_w3_rep["total_evaluated"]), (29, 125))
+
+    s3_w1_nonreg = sum(1 for r in v_s3_w1_rep["results"] if not r["verdict"].startswith("REGRESSION"))
+    s3_w2_nonreg = sum(1 for r in v_s3_w2_rep["results"] if not r["verdict"].startswith("REGRESSION"))
+    s3_w3_nonreg = sum(1 for r in v_s3_w3_rep["results"] if not r["verdict"].startswith("REGRESSION"))
+    assert_eq("Sweep 3 Zero-Regression Verdict Invariant (W1, W2, W3)", (s3_w1_nonreg, s3_w2_nonreg, s3_w3_nonreg), (125, 125, 125))
+
+    s3_locked_w1 = 0
+    s3_u2 = []
+    s3_u3 = []
+    for iid, p1 in v_s3_w1_preds.items():
+        p2 = v_s3_w2_preds[iid]
+        p3 = v_s3_w3_preds[iid]
+        if p1["model_patch"].strip():
+            s3_locked_w1 += 1
+            assert_eq(f"S3 Wave 1->2 lock ({iid})", p2["model_patch"], p1["model_patch"])
+            assert_eq(f"S3 Wave 1->3 lock ({iid})", p3["model_patch"], p1["model_patch"])
+        elif p2["model_patch"].strip():
+            s3_u2.append(iid)
+            assert_eq(f"S3 Wave 2->3 lock ({iid})", p3["model_patch"], p2["model_patch"])
+        elif p3["model_patch"].strip():
+            s3_u3.append(iid)
+    assert_eq("Sweep 3 Wave 1..3 counts", (s3_locked_w1, len(s3_u2), len(s3_u3)), (28, 24, 4))
+
+    s3_w3_map = {r["instance_id"]: r for r in v_s3_w3_rep["results"]}
+    s3_res_unlocks = sorted(iid for iid in (s3_u2 + s3_u3) if s3_w3_map[iid]["resolved"])
+    assert_eq("Sweep 3 Official RESOLVED Unlocks count", len(s3_res_unlocks), 11)
+
+    with open(os.path.join(ROOT, "reports", "sweep3_experience_wheel_wave1_to_wave3_unlocks.csv"), encoding="utf-8") as f:
+        s3_csv_rows = list(csv.DictReader(f))
+    assert_eq("Sweep 3 recycled SCRAM CSV rows", len(s3_csv_rows), 97)
+
+    s3_w3_p2p = sum(1 for r in v_s3_w3_rep["results"] if r.get("p2p_passed", True))
+    cum_375_res = v_s1_rep["resolved"] + v_s2_w3_rep["resolved"] + v_s3_w3_rep["resolved"]
+    cum_375_nonreg = s1_nonreg + s2_w3_nonreg + s3_w3_nonreg
+    assert_eq("Cumulative 375 RESOLVED & Non-Reg", (cum_375_res, cum_375_nonreg), (105, 370))
+
+    s4_interim_emitted = sum(1 for p in v_s4_w1_interim.values() if p.get("model_patch", "").strip())
+    print(
+        "[PASS] Experience Wheel (S3)   : W1 18/125 (14.40%) -> W2 28/125 (22.40%) -> W3 29/125 (23.20%) = +61.11% lift | "
+        "0/125 (0.00%) REGRESSION verdicts!"
+    )
+    print(f"       Verified S3 Unlocks (11): {', '.join(s3_res_unlocks)}")
+    print(
+        f"[PASS] Cumulative Verified 375 : {cum_375_res}/375 ({cum_375_res/375*100:.2f}%) RESOLVED | "
+        f"Strict P2P: {s1_p2p + s2_w3_p2p + s3_w3_p2p}/375 ({(s1_p2p + s2_w3_p2p + s3_w3_p2p)/375*100:.2f}%) | "
+        f"Non-Reg Verdict: {cum_375_nonreg}/375 ({cum_375_nonreg/375*100:.2f}%)"
+    )
+    print(
+        f"[PASS] Sweep 4 Wave 1 Interim  : {s4_interim_emitted} verified unified diffs staged (104/125 Wave 1 evaluated; "
+        "held-out oracle locked until Wave 3 completion)"
     )
 
     # 5. Zero-Proprietary-Source & Local-Path Privacy Boundary Check

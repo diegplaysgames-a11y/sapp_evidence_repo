@@ -1,6 +1,6 @@
 {
-  "schema_version": "2.1",
-  "architecture_version": "SAPP v0.1.2.9 (SWE-bench Lite) -> v0.1.4.1..v0.1.4.4 (SWE-bench Verified & 3-Wave Experience Wheel)",
+  "schema_version": "2.2",
+  "architecture_version": "SAPP v0.1.2.9 (SWE-bench Lite) -> v0.1.4.1..v0.1.5.5 (SWE-bench Verified 12-Repo Gauntlet & 3-Wave Experience Wheel)",
   "frozen_llm_backbone": "Qwen3.5-9B-Q4_K_M (GGUF, 0 weight gradients)",
   "hardware_envelope": "1x AMD Radeon RX 9060 XT (16 GiB VRAM, Consumer Local Workstation, $0.00 Cloud/API Spend)",
   "ip_protection_note": "Binary .sappneuro connectome payloads are withheld as proprietary IP; SHA-256 digests and byte sizes are published below for cryptographic state-progression provenance.",
@@ -81,6 +81,34 @@
       "byte_size": 994644,
       "sha256": "1834513abf42ad5a55b209360180caaf88b9a81bd174fd0fd79c9a9b5c4fe1d8",
       "description": "End of Sweep 2 Generative Wheel Wave 3 (65 endogenous SCRAMs recycled -> +13 verified patches, +7 new official RESOLVED = 41/125 [32.80%, +46.43% relative lift over Wave 1], +0 new regression verdicts, 129 Engrams, 29 Cold-Vault, 1,829,336 STDP Updates, CRC 0xcbcf389f)"
+    },
+    {
+      "stage": "verified_after_sweep3_wave1_375",
+      "checkpoint_id": "sapp_cortical_ring_v0_1_5_0_after_sweep3_wave1",
+      "byte_size": 1041251,
+      "sha256": "2ef19f0ad4652117be5e07086fbe619afb851d79f83621e85cb4ded3ff29ce12",
+      "description": "End of SWE-bench Verified Sweep 3 Wave 1 (375/500 across 7 repos, 18/125 = 14.40% RESOLVED, 0/125 = 0.00% REGRESSION verdicts [100.00% Non-Regression Safety])"
+    },
+    {
+      "stage": "verified_after_sweep3_wave2_wheel",
+      "checkpoint_id": "sapp_cortical_ring_v0_1_5_1_after_sweep3_wave2",
+      "byte_size": 1076266,
+      "sha256": "328f39e0ffa5d05f6c512ec3f5fc45c3e90b4cd34d8d0febc28424d3a2e2d18b",
+      "description": "End of Sweep 3 Generative Wheel Wave 2 (97 endogenous SCRAMs recycled -> +24 verified patches, +10 new official RESOLVED = 28/125 [22.40%, +55.56% relative lift], 0 REGRESSION verdicts)"
+    },
+    {
+      "stage": "verified_after_sweep3_wave3_wheel",
+      "checkpoint_id": "sapp_cortical_ring_v0_1_5_1_after_sweep3_wave3_185engrams",
+      "byte_size": 1081214,
+      "sha256": "926ce32682a9ca9ea2302e275e26bd26bd42b9c12beb2f4d05bf2c860b3b2a5c",
+      "description": "End of Sweep 3 Generative Wheel Wave 3 (73 endogenous SCRAMs recycled -> 56 total verified patches, 29/125 = 23.20% RESOLVED [+61.11% relative lift over Wave 1], 0/125 = 0.00% REGRESSION verdicts, 185 Engrams, 27 Cold-Vault, 3.91M STDP Updates, CRC 0x7530034b)"
+    },
+    {
+      "stage": "verified_sweep4_wave1_interim_live",
+      "checkpoint_id": "sapp_cortical_ring_v0_1_5_5_sweep4_wave1_interim",
+      "byte_size": 1156468,
+      "sha256": "29f95e6808d3c84098c8214efbe33151d3b1ea15b279a73de6b56c8a0938c1da",
+      "description": "Live In-Flight Sweep 4 Wave 1 Snapshot (104/125 evaluated across sphinx, xarray, seaborn, matplotlib, scikit-learn; 49 verified patches emitted, 232+ Engrams, 2 merged DeepSleepArchetype neurons, <80 us Shared-KV VRAM sequence forking)"
     }
   ]
 }
