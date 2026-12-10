@@ -4,16 +4,17 @@
 > **Hardware Envelope**: `1x AMD Radeon RX 9060 XT` (`16 GiB` Consumer GPU · `~7.4–8.7 GiB` Peak VRAM · `~330 MB` Host RAM · `644 KB` CPU L3 Subcortical State)  
 > **Frozen Backbone**: `Qwen3.5-9B-Q4_K_M` (`5.6 GiB` GGUF · **`0` Gradient Updates**) · **Cloud/API Spend**: **`$0.00`**
 
-This repository provides **cryptographically verifiable empirical artifacts** for the **SAPP (Subcortical Autonomic Plasticity & Percolation)** edge control and execution runtime across:
-1. **Official `SWE-bench Verified` (`375 / 500` Officially Graded Across `7` Repositories + `104 / 125` Live `Sweep 4` Wave 1 Across Final `5` Scientific C-Extension Repositories = `479 / 500` Evaluated Across All `12 / 12` Repositories)**:
-   - **Cumulative Graded (`Sweeps 1 + 2 + 3` = `375 / 500`)**: **`105 / 375` (`28.00%`) official `RESOLVED`**, **`370 / 375` (`98.67%`) free of `REGRESSION (P2P Fail)` verdicts** (**`0 / 125` = `100.00%` Non-Regression Verdict Safety across all 3 waves of multi-domain Sweep 3**), **`185` crystallized `.sappneuro` engrams**, and **`3.91M` lateral `STDP` updates**.
-   - **Repeatable Zero-Oracle 3-Wave Generative Wheel Lift (`0.0%` Oracle Signal)**:
-     - **Sweep 2 (`django` + `pytest`)**: **`22.40% -> 27.20% -> 32.80%` `RESOLVED`** (**`+46.43%` relative lift**, `+0` Wave-3 regression verdicts, `2.33x` Pytest scaling).
-     - **Sweep 3 (`sympy`, `sphinx`, `pylint`, `requests`, `flask`)**: **`14.40% -> 22.40% -> 23.20%` `RESOLVED`** (**`+61.11%` relative lift**, **`0 / 125` regression verdicts**, `sympy` `14.67% -> 26.67%` [`+81.82%`]).
-   - **Live `Sweep 4` (`375..500`, `v0.1.5.5` — Scientific C/Cython Quartile: `sphinx`, `xarray`, `seaborn`, `matplotlib`, `scikit-learn`, `astropy`)**: **`104 / 125` Wave 1 completed** (`38h+` uninterrupted bare-metal uptime, `0` panics), **`49 / 104` (`47.12%`) verified patches emitted in Wave 1 alone** (including `8 / 13 = 61.54%` on `sphinx`, `12 / 22 = 54.55%` on `xarray`, and `16 / 34 = 47.06%` on `matplotlib`), **`< 80 µs` zero-copy VRAM KV/GDN sequence forking** (`17.7+ min` prefill saved), **`234+` engrams**, and **`2` autonomously merged `DeepSleepArchetype` nodes** (`42 µs` CPU L3 step). *(Official Sweep 4 `F2P`/`P2P` grading executes strictly after Wave 3 completes to preserve `0.0%` oracle signal.)*
-2. **Official `SWE-bench Lite` (`118`-Instance Multi-Repo Gauntlet + Hermetic `Slice 3` `A/B` Proof)** — **`29.66%` overall (`35.90%` post-percolation, `38.89%` peak)** and **`15.00% -> 30.00%` (`2.00x`)** causal seeded `A/B` doubling.
+This repository provides **cryptographically verifiable empirical artifacts** for the **SAPP (Subcortical Autonomic Plasticity & Percolation)** deterministic edge control and execution runtime across:
+1. **Official `SWE-bench Verified` — Complete `500 / 500` Officially Graded Benchmark Across All `12 / 12` Repositories (`Sweeps 1 – 4`)**:
+   - **Full `500 / 500` Official Score**: **`143 / 500` (`28.60%`) official `RESOLVED`** (`256` emitted patches = **`55.86%` emitted precision**, `244` zero-diff `SCRAM` abstentions) and **`495 / 500` (`99.00%`) free of `REGRESSION (P2P Fail)` verdicts** — including **`250 / 250` (`100.00%`, `0` `REGRESSION` verdicts) across all `10` multi-domain symbolic and compiled C/Cython scientific repositories in `Sweeps 3 + 4`**.
+   - **Top Repository Solve Rates on Frozen 4-Bit `9B` Weights (`0` Gradients)**: `flask` **`100.00%`** (`1/1`), `astropy` **`40.91%`** (`9/22`), `requests` **`37.50%`** (`3/8`), `pytest` **`36.84%`** (`7/19`, `70.00%` precision), `xarray` **`36.36%`** (`8/22`), `django` **`29.87%`** (`69/231`), `scikit-learn` **`28.12%`** (`9/32`), `sympy` **`26.67%`** (`20/75`), and `matplotlib` **`26.47%`** (`9/34`).
+   - **Three Independent Multi-Wave Zero-Oracle Plasticity Replications (`0.0%` Oracle Signal)**:
+     - **Sweep 2 (`django` + `pytest`, 3 Waves)**: **`22.40% -> 27.20% -> 32.80%` `RESOLVED`** (**`+46.43%` relative lift**, `+0` Wave-3 regression verdicts).
+     - **Sweep 3 (`sympy`, `sphinx`, `pylint`, `requests`, `flask`, 3 Waves)**: **`14.40% -> 22.40% -> 23.20%` `RESOLVED`** (**`+61.11%` relative lift**, **`0 / 125` regression verdicts**).
+     - **Sweep 4 (`sphinx`, `xarray`, `seaborn`, `matplotlib`, `scikit-learn`, `astropy`, 2 Waves)**: **`27.20% -> 30.40%` `RESOLVED`** (`34 -> 38 / 125`, **`+11.76%` single-recycle lift**, **`0 / 125` regression verdicts**, `< 80 µs` zero-copy VRAM KV/GDN sequence forking, **`256` crystallized `.sappneuro` engrams**, `2` `DeepSleepArchetype` merges, and **`4.98M` lateral `STDP` updates** across `~75.5h` uninterrupted `70°C` single-GPU operation).
+2. **Official `SWE-bench Lite` (`118`-Instance Multi-Repo Gauntlet + Hermetic `Slice 3` `A/B` Proof)** — **`29.66%` overall (`35.90%` post-percolation, `38.89%` peak)** and **`15.00% -> 30.00%` (`2.00x`)** causal seeded `A/B` doubling (`0` regressions).
 
-To protect core intellectual property (`NOTICE_PROPRIETARY_IP.md`), proprietary SAPP Rust source code and binary `.sappneuro` connectome payloads are withheld. Everything a technical reviewer needs to independently verify SAPP's empirical claims—**raw unified `git diff` predictions (`375` graded + `125`-slot live Sweep 4 Wave 1 interim file), official `F2P`/`P2P` grading reports, episode-by-episode telemetry & unlock ledgers, checkpoint `SHA-256` chains, and a zero-dependency verification suite**—is included in full.
+To protect core intellectual property (`NOTICE_PROPRIETARY_IP.md`), proprietary SAPP Rust source code and binary `.sappneuro` connectome payloads are withheld. Everything a technical reviewer needs to independently verify SAPP's empirical claims—**all `500` unified `git diff` predictions (`merged_sweeps1_4_500_predictions.jsonl`), all official per-instance `F2P`/`P2P` grading reports, episode-by-episode telemetry & multi-wave unlock ledgers, checkpoint `SHA-256` chains, and a zero-dependency verification suite**—is included in full.
 
 ---
 
@@ -25,17 +26,17 @@ Requires only standard **Python 3.8+** (`0` third-party packages):
 python scripts/verify_audit_bundle.py
 ```
 
-To independently re-grade SAPP's unified diffs using the official open-source `SWE-bench` Docker harness:
+To independently re-grade SAPP's complete `500 / 500` unified diffs using the official open-source `SWE-bench` Docker harness:
 
 ```bash
-# Official SWE-bench Verified (First 375 / 500 Graded Instances: Sweeps 1 + 2 + 3 = 105 / 375 RESOLVED)
+# Official SWE-bench Verified — Complete 500 / 500 Benchmark (143 / 500 = 28.60% RESOLVED, 12 Repositories)
 python -m swebench.harness.run_evaluation \
   --dataset_name princeton-nlp/SWE-bench_Verified \
-  --predictions_path predictions/verified_500/merged_sweeps1_3_375_predictions.jsonl \
+  --predictions_path predictions/verified_500/merged_sweeps1_4_500_predictions.jsonl \
   --max_workers 4 \
-  --run_id sapp_verified_sweeps1_3_375
+  --run_id sapp_verified_full_500
 
-# Official SWE-bench Lite (118-Instance Multi-Repo Gauntlet)
+# Official SWE-bench Lite — 118-Instance Multi-Repo Gauntlet (35 / 118 = 29.66% RESOLVED)
 python -m swebench.harness.run_evaluation \
   --dataset_name princeton-nlp/SWE-bench_Lite \
   --predictions_path predictions/gauntlet_118/sapp_v0_1_2_9_merged_118_predictions.jsonl \
@@ -45,9 +46,9 @@ python -m swebench.harness.run_evaluation \
 
 ---
 
-## Part I — Official `SWE-bench Verified` (`375 / 500` Graded + `Sweep 4` Live `104 / 125`)
+## Part I — Official `SWE-bench Verified` (`500 / 500` Graded Across All `12` Repositories)
 
-### A. `Sweeps 1 – 4` Progression Across All `12` `SWE-bench Verified` Repositories (`0` Gradient Updates)
+### A. `Sweeps 1 – 4` Complete Scoreboard (`0` Gradient Updates, `$0.00` Cloud Spend)
 
 | Benchmark Stage | Repositories (`N`) | Emitted | `SCRAM`s | Official `RESOLVED` | Precision | Strict `P2P` · `Non-Regression Verdicts` | Connectome |
 |---|---|---:|---:|---:|---:|---:|---|
@@ -58,14 +59,14 @@ python -m swebench.harness.run_evaluation \
 | **Sweep 3 — Wave 1 (`v0.1.5.0`)** | `sympy` (75), `sphinx` (31), `pylint` (10), `requests` (8), `flask` (1) (`125`) | `28` | `97` | **`18 / 125` (`14.40%`)** | **`64.29%`** | `122 / 125` (`97.60%`) · **`125 / 125` (`100.00%`)** | `153` Engrams |
 | **Sweep 3 — Wave 2 (`v0.1.5.1` Wheel)** | Recycle `97` `SCRAM`s (`0.0%` Oracle) (`125`) | `52` (`+24`) | `73` | **`28 / 125` (`22.40%`, `+55.6%`)** | `53.85%` | `116 / 125` (`92.80%`) · **`125 / 125` (`100.00%`)** | `181` Engrams |
 | **Sweep 3 — Wave 3 (`v0.1.5.1` Wheel)** | Recycle `73` `SCRAM`s (`0.0%` Oracle) (`125`) | **`56` (`+4`)** | **`69`** | **`29 / 125` (`23.20%`, `+61.1%`)** | **`51.79%`** | `115 / 125` (`92.00%`) · **`125 / 125` (`100.00%`)** | `185` Engrams |
-| **Cumulative Graded (`375 / 500`)** | **`7` Repositories (`375` Verified Instances)** | **`185`** | **`190`** | **`105 / 375` (`28.00%`)** | **`56.76%`** | **`347 / 375` (`92.53%`)** · **`370 / 375` (`98.67%`)** | `3.91M` STDP |
-| **Sweep 4 — Wave 1 (`v0.1.5.5`, *Live*)** | `sphinx` (13), `xarray` (22), `seaborn` (2), `matplotlib` (34), `scikit-learn` (32), `astropy` (22) — **`104 / 125` done** | **`49`** *(W1)* | `55` *(to W2)* | *Post-Wave-3 Oracle Lock* | — | *`0` Panics / `38h+` Bare-Metal Run* | **`234+` Engrams (`2` Merged)** |
+| **Sweep 4 — Wave 1 (`v0.1.5.5`)** | `sphinx` (13), `xarray` (22), `seaborn` (2), `matplotlib` (34), `scikit-learn` (32), `astropy` (22) (`125`) | `60` | `65` | **`34 / 125` (`27.20%`)** | **`56.67%`** | `107 / 125` (`85.60%`) · **`125 / 125` (`100.00%`)** | `245` Engrams |
+| **Sweep 4 — Wave 2 (`v0.1.5.5` Wheel)** | Recycle `65` `SCRAM`s (`0.0%` Oracle) (`125`) | **`71` (`+11`)** | **`54`** | **`38 / 125` (`30.40%`, `+11.8%`)** | **`53.52%`** | `101 / 125` (`80.80%`) · **`125 / 125` (`100.00%`)** | **`256` Engrams (`2` Merged)** |
+| **Full `500 / 500` Benchmark** | **All `12 / 12` Repositories (`500` Verified Instances)** | **`256`** | **`244`** | **`143 / 500` (`28.60%`)** | **`55.86%`** | **`448 / 500` (`89.60%`)** · **`495 / 500` (`99.00%`)** | **`4.98M` STDP** |
 
-### B. Multi-Domain 3-Wave Generative Wheel Replication (`+46.43%` in Sweep 2, `+61.11%` in Sweep 3)
-- **Sweep 2 (`django` + `pytest`)**: Climbed **`28 -> 34 -> 41` `RESOLVED` (`+46.43%` relative lift)** with `+0` Wave-3 regression verdicts (`pytest`: `15.79% -> 36.84%`, `4/4` unlock precision).
-- **Sweep 3 (`sympy`, `sphinx`, `pylint`, `requests`, `flask`)**: Climbed **`18 -> 28 -> 29` `RESOLVED` (`+61.11%` relative lift)** with **`0 / 125` `REGRESSION (P2P Fail)` verdicts across all 3 waves (`100.00%` Non-Regression Verdict Safety)**, scaling `sympy` from `14.67% -> 26.67%` (`11 -> 20`) and doubling `sphinx` (`2 -> 4`).
-- **Sweep 4 (`v0.1.5.5` Live Upgrade Signal)**: Adding `< 80 µs` zero-copy VRAM KV/GDN sequence forking (`SharedKVReflex`), a 6-slot typed working-register lattice (`< 500 ns` `256`-bit receptor masks), and Tier-1 AST/revert interlocks lifted **same-repository `sphinx-doc/sphinx` Wave-1 verified patch emission `4.77x`** (`12.90%` in Sweep 3 Wave 1 $\rightarrow$ **`61.54%` [`8 / 13`]** in Sweep 4 Wave 1) while emitting **`16 / 34` (`47.06%`)** on `matplotlib` and **`12 / 22` (`54.55%`)** on `xarray` in Wave 1 alone.
-- Full technical audit: `reports/SAPP_VERIFIED_375_AND_SWEEP4_LIVE_AUDIT.md` and `reports/SAPP_VERIFIED_250_EXPERIENCE_WHEEL_AUDIT.md`.
+### B. Deterministic Non-Regression & Multi-Domain Zero-Oracle Plasticity Highlights
+- **`100.00%` Non-Regression Verdict Safety Across `Sweeps 3 + 4` (`250 / 250` Multi-Domain Scientific & Symbolic Instances)**: Across `10` distinct open-source Python/C/Cython codebases (`sympy`, `sphinx`, `pylint`, `requests`, `flask`, `xarray`, `seaborn`, `matplotlib`, `scikit-learn`, `astropy`), SAPP recorded **`0` `REGRESSION (P2P Fail)` verdicts** across every single wave (`495 / 500` = `99.00%` across the entire `500`-instance benchmark).
+- **Strong Scientific C-Extension Performance (`Sweep 4`, `30.40%` `RESOLVED`)**: Resolved **`9 / 22` (`40.91%`)** on `astropy`, **`8 / 22` (`36.36%`)** on `xarray`, **`9 / 32` (`28.12%`)** on `scikit-learn`, **`9 / 34` (`26.47%`)** on `matplotlib`, and **`3 / 13` (`23.08%`)** on `sphinx` (`1.79x` official solve-rate lift over Sweep 3 `sphinx`), unlocking `4` new verified solves in Wave 2 (`astropy-14096`, `matplotlib-25122`, `xarray-3095`, `scikit-learn-26323`) with `0.0%` oracle signal.
+- Full technical audit: `reports/SAPP_VERIFIED_500_FULL_GAUNTLET_AUDIT.md`, `reports/SAPP_VERIFIED_375_AND_SWEEP4_LIVE_AUDIT.md`, and `reports/SAPP_VERIFIED_250_EXPERIENCE_WHEEL_AUDIT.md`.
 
 ---
 
@@ -113,13 +114,13 @@ flowchart LR
 
 ## Repository Directory Map
 
-- `reports/SAPP_VERIFIED_375_AND_SWEEP4_LIVE_AUDIT.md` — `SWE-bench Verified` (`375 / 500` graded across `7` repos + live `v0.1.5.5` `Sweep 4` `104 / 125` across scientific C-stack) audit & hardware state-forking report.
-- `reports/sweep3_experience_wheel_wave1_to_wave3_unlocks.csv` — `97`-row Sweep 3 `Wave 1 SCRAM -> Wave 2/3` zero-oracle unlock & official verdict ledger (`+61.11%` lift, `0` regressions).
-- `reports/SAPP_VERIFIED_250_EXPERIENCE_WHEEL_AUDIT.md` — `Sweeps 1 + 2` (`250 / 500`) & 3-Wave Generative Wheel forensic audit.
-- `reports/sapp_verified_250_connectome_provenance.csv`, `reports/sweep2_experience_wheel_wave1_to_wave2_unlocks.csv`, `reports/sweep2_experience_wheel_wave2_to_wave3_unlocks.csv` — Episode provenance & paired unlock ledgers for Sweeps 1–2.
+- `reports/SAPP_VERIFIED_500_FULL_GAUNTLET_AUDIT.md` — Complete `500 / 500` (`12`-repository) `SWE-bench Verified` official empirical & deterministic safety audit (`143 / 500` = `28.60%` `RESOLVED`, `495 / 500` = `99.00%` Non-Regression Verdict Safety).
+- `reports/sweep4_experience_wheel_wave1_to_wave2_unlocks.csv` — `65`-row Sweep 4 `Wave 1 SCRAM -> Wave 2` zero-oracle unlock & official verdict ledger (`34 -> 38` `RESOLVED`, `0` regressions).
+- `reports/SAPP_VERIFIED_375_AND_SWEEP4_LIVE_AUDIT.md` & `reports/sweep3_experience_wheel_wave1_to_wave3_unlocks.csv` — `Sweeps 1–3` (`375 / 500`) multi-domain audit & `97`-row Sweep 3 unlock ledger (`+61.11%` lift, `0` regressions).
+- `reports/SAPP_VERIFIED_250_EXPERIENCE_WHEEL_AUDIT.md`, `reports/sapp_verified_250_connectome_provenance.csv`, `reports/sweep2_experience_wheel_wave1_to_wave2_unlocks.csv`, `reports/sweep2_experience_wheel_wave2_to_wave3_unlocks.csv` — `Sweeps 1–2` (`250 / 500`) audit & unlock ledgers (`+46.43%` lift).
 - `reports/SAPP_V0_1_2_9_118GAUNTLET_FORENSIC_AUDIT.md` & `reports/SAPP_V0_1_3_0_ALPHA_VERIFICATION_BRIEF.md` — `118`-episode `SWE-bench Lite` forensic audit & `Slice 3` `A/B` analysis.
-- `predictions/verified_500/` — Official `SWE-bench Verified` unified diffs (`sweep1`, `sweep2_wave1..3`, `sweep3_wave1..3`, `merged_sweeps1_2_250`, `merged_sweeps1_3_375`, and live `sweep4_wave1_interim_125`).
+- `predictions/verified_500/` — Official `SWE-bench Verified` unified diffs (`sweep1`, `sweep2_wave1..3`, `sweep3_wave1..3`, `sweep4_wave1..2`, `merged_sweeps1_2_250`, `merged_sweeps1_3_375`, and **`merged_sweeps1_4_500_predictions.jsonl`**).
 - `predictions/gauntlet_118/` & `predictions/slice3_hermetic_ab/` — Official `SWE-bench Lite` unified diffs.
-- `grading_reports/verified_500/`, `grading_reports/gauntlet_118/`, & `grading_reports/slice3_hermetic_ab/` — Official per-instance `F2P` / `P2P` JSON grading reports (`Sweeps 1, 2, 3` + `Lite`).
-- `manifests/connectome_checkpoint_manifest.json` — `SHA-256` and byte-size progression of withheld `.sappneuro` connectome checkpoints (`9 -> 234+` engrams).
-- `scripts/verify_audit_bundle.py` — Zero-dependency Python 3 audit & cryptographic checksum verifier (`100%` automated reconciliation).
+- `grading_reports/verified_500/`, `grading_reports/gauntlet_118/`, & `grading_reports/slice3_hermetic_ab/` — Official per-instance `F2P` / `P2P` JSON grading reports (`Sweeps 1, 2, 3, 4` + `Lite`).
+- `manifests/connectome_checkpoint_manifest.json` — `SHA-256` and byte-size progression of withheld `.sappneuro` connectome checkpoints (`9 -> 256` engrams, `4.98M` STDP updates).
+- `scripts/verify_audit_bundle.py` — Zero-dependency Python 3 audit & cryptographic checksum verifier (`100%` automated reconciliation across all `500` `Verified` + `118` `Lite` + `20` `A/B` instances).
