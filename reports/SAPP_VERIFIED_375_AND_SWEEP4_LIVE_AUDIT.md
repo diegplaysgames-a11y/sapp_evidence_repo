@@ -1,5 +1,8 @@
 # SAPP `SWE-bench Verified` (`375 / 500` Graded + `Sweep 4` Live `104 / 125`) Multi-Domain & Hardware State-Forking Audit (`v0.1.4.1` – `v0.1.5.5`)
 
+> [!NOTE]
+> **Archival Milestone Snapshot (mid-Sweep-4, `479 / 500` evaluated).** This report is kept unchanged as the interim record written while Sweep 4 Wave 1 was still running. Present-tense "live" / "in-flight" statements and the planned "Wave 3" oracle lock describe the plan at that time. Sweep 4 later concluded intentionally after Wave 2. Its held-out oracle stayed untouched through every inference wave and was used only for official grading afterwards. For the final graded `500 / 500` results (`143 / 500` = `28.60%` `RESOLVED`; Sweep 4 `34 -> 38 / 125`; `0` `REGRESSION (P2P Fail)` verdicts in Sweeps 3–4), see `reports/SAPP_VERIFIED_500_FULL_GAUNTLET_AUDIT.md`. Interim Sweep 4 counts below (e.g. `49` emitted, `234+` engrams) are superseded by the final figures there (`60` W1 emitted, `245 -> 256` engrams).
+
 > **Benchmark**: `princeton-nlp/SWE-bench_Verified` (`375 / 500` Officially Graded Across `7` Repositories + `104 / 125` Live Wave-1 Evaluation Across Final `5` Scientific C-Extension Repositories = **`479 / 500` Instances Evaluated Across All `12 / 12` Repositories**)  
 > **Hardware Envelope**: `1x AMD Radeon RX 9060 XT` (`16 GiB` Consumer GPU · `~7.4–8.7 GiB` Peak VRAM · `~330 MB` Host RAM · `644 KB` CPU L3 Subcortical State)  
 > **Frozen Backbone**: `Qwen3.5-9B-Q4_K_M` (`5.6 GiB` GGUF · **`0` Gradient Updates** · **`$0.00` Cloud/API Spend**)  
@@ -13,9 +16,9 @@ Expanding evaluation from web/testing frameworks (`Sweeps 1–2`: `django`, `pyt
 
 | Evaluation Stage | Repositories (`N`) | Emitted Patches | Zero-Diff `SCRAM`s | Official `RESOLVED` (`F2P` + `P2P`) | Emitted Precision | Strict `P2P` Pass · `Non-Regression Verdicts` | Connectome State |
 |---|---|---:|---:|---:|---:|---:|---|
-| **Sweep 1 (`v0.1.4.1`)** | `django/django [0..124]` (`125`) | `56` | `69` | **`35 / 125` (`28.00%`)** | **`62.50%`** | `120 / 125` (`96.00%`) · **`123 / 125` (`98.40%`)** | `91` Engrams |
+| **Sweep 1 (`v0.1.4.1`)** | `django/django [0..124]` (`125`) | `56` | `69` | **`35 / 125` (`28.00%`)** | **`62.50%`** | `120 / 125` (`96.00%`) · **`123 / 125` (`98.40%`)** | `56` Engrams |
 | **Sweep 2 — Final Wave 3 (`v0.1.4.4`)** | `django` (106), `pytest` (19) (`125`) | `73` | `52` | **`41 / 125` (`32.80%`)** *(`+46.4%` lift)* | **`56.16%`** | `112 / 125` (`89.60%`) · **`122 / 125` (`97.60%`)** | `129` Engrams (`1.83M` STDP) |
-| **Sweep 3 — Wave 1 (`v0.1.5.0`)** | `sympy` (75), `sphinx` (31), `pylint` (10), `requests` (8), `flask` (1) (`125`) | `28` | `97` | **`18 / 125` (`14.40%`)** | **`64.29%`** | `122 / 125` (`97.60%`) · **`125 / 125` (`100.00%`)** | `153` Engrams |
+| **Sweep 3 — Wave 1 (`v0.1.5.0`)** | `sympy` (75), `sphinx` (31), `pylint` (10), `requests` (8), `flask` (1) (`125`) | `28` | `97` | **`18 / 125` (`14.40%`)** | **`64.29%`** | `122 / 125` (`97.60%`) · **`125 / 125` (`100.00%`)** | `157` Engrams |
 | **Sweep 3 — Wave 2 (`v0.1.5.1` Wheel)** | Recycle `97` Endogenous `SCRAM`s (`0.0%` Oracle Signal) (`125`) | `52` (`+24`) | `73` | **`28 / 125` (`22.40%`)** *(`+55.6%` lift)* | **`53.85%`** | `116 / 125` (`92.80%`) · **`125 / 125` (`100.00%`)** | `181` Engrams |
 | **Sweep 3 — Wave 3 (`v0.1.5.1` Wheel)** | Recycle `73` Endogenous `SCRAM`s (`0.0%` Oracle Signal) (`125`) | **`56` (`+4`)** | **`69`** | **`29 / 125` (`23.20%`)** *(`+61.1%` lift)* | **`51.79%`** | `115 / 125` (`92.00%`) · **`125 / 125` (`100.00%`)** | **`185` Engrams (`3.91M` STDP)** |
 | **Cumulative Graded (`375 / 500`)** | **`7` Repositories (`375` Verified Instances)** | **`185`** | **`190`** | **`105 / 375` (`28.00%`)** | **`56.76%`** | **`347 / 375` (`92.53%`)** · **`370 / 375` (`98.67%`)** | **`185` Engrams (`27` Cold-Vault)** |

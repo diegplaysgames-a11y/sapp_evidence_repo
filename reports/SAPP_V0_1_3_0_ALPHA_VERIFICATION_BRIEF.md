@@ -1,5 +1,8 @@
 # SAPP `v0.1.3.0-alpha.0` (`alpha-13.0`) — Architecture Hardening & Pre-Benchmark Verification Brief
 
+> [!NOTE]
+> **Archival Milestone Snapshot (pre-`SWE-bench Verified`).** This brief records the `v0.1.3.0-alpha.0` hardening release that came between the `v0.1.2.9` `SWE-bench Lite` gauntlet and the `v0.1.4.1 -> v0.1.5.5` `SWE-bench Verified` sweeps. For the final graded `500 / 500` Verified results, see `reports/SAPP_VERIFIED_500_FULL_GAUNTLET_AUDIT.md`.
+
 > **Release Tag**: `v0.1.3.0-alpha.0` · **Verification Suite**: **`175 / 175` Automated Tests Passing (`147` Core Library + `28` Runner Integration, `0` Warnings)** · **Subcortical Step Latency**: **`49 µs` on CPU (`0 B` Additional GPU VRAM)**
 
 ## 1. Purpose of `v0.1.3.0-alpha.0`

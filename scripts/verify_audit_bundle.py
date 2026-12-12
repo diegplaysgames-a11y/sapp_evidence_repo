@@ -16,7 +16,8 @@ Recomputes and cryptographically verifies every headline claim in < 1 second:
        34/125 (27.20%) -> 38/125 (30.40%, +11.76% rel., 0/125 REGRESSION verdicts)
      - Complete 500/500 Benchmark: 143/500 (28.60%) RESOLVED, 495/500 (99.00%) Non-Regression Verdict Safety
        (250/250 = 100.00% Non-Regression Verdict Safety across all 10 multi-domain repos in Sweeps 3 + 4)
-  5. Strict IP & local-path privacy boundary check (0 source/binary/weight files, 0 local user paths)
+  5. Strict IP, local-path privacy & framing boundary check (0 source/binary/weight files, 0 local user paths,
+     0 prohibited framing phrases, 0 files unlisted in SHA256SUMS.txt)
 """
 
 import csv
@@ -65,17 +66,29 @@ def main():
         sys.exit(1)
 
     verified_files = 0
+    listed_paths = set()
     with open(sums_path, encoding="utf-8") as f:
         for line in f:
             line = line.strip()
             if not line:
                 continue
             expected_hash, rel_path = line.split("  ", 1)
+            listed_paths.add(rel_path)
             abs_path = os.path.join(ROOT, rel_path.replace("/", os.sep))
             actual_hash = sha256_file(abs_path)
             assert_eq(f"SHA-256 ({rel_path})", actual_hash, expected_hash)
             verified_files += 1
-    print(f"[PASS] Cryptographic Integrity : {verified_files}/{verified_files} tracked files match SHA256SUMS.txt")
+    on_disk = set()
+    for dirpath, dirnames, filenames in os.walk(ROOT):
+        if ".git" in dirnames:
+            dirnames.remove(".git")
+        for fn in filenames:
+            rel = os.path.relpath(os.path.join(dirpath, fn), ROOT).replace(os.sep, "/")
+            if rel != "SHA256SUMS.txt":
+                on_disk.add(rel)
+    assert_eq("Files on disk missing from SHA256SUMS.txt", sorted(on_disk - listed_paths), [])
+    assert_eq("SHA256SUMS.txt entries missing on disk", sorted(listed_paths - on_disk), [])
+    print(f"[PASS] Cryptographic Integrity : {verified_files}/{verified_files} tracked files match SHA256SUMS.txt (0 unlisted files)")
 
     # 2. Verify 118-Instance SWE-bench Lite Gauntlet
     csv_path = os.path.join(ROOT, "reports", "sapp_v0_1_2_9_118ep_connectome_provenance.csv")
@@ -469,8 +482,10 @@ def main():
 
     # 5. Zero-Proprietary-Source & Local-Path Privacy Boundary Check
     blocked_exts = {".rs", ".exe", ".dll", ".pdb", ".sappneuro", ".gguf"}
+    prohibited_phrases = ("faster-than-human", "superintelligence", "gaming pc")
     leaked_files = []
     privacy_leaks = []
+    rhetoric_hits = []
     for dirpath, dirnames, filenames in os.walk(ROOT):
         if ".git" in dirnames:
             dirnames.remove(".git")
@@ -483,9 +498,13 @@ def main():
                 txt = open(full_p, encoding="utf-8", errors="ignore").read()
                 if "C:\\Users\\" in txt or "C:/Users/" in txt or "AntiGravity_Workspace" in txt:
                     privacy_leaks.append(full_p)
+                low = txt.lower()
+                if any(p in low for p in prohibited_phrases):
+                    rhetoric_hits.append(full_p)
     assert_eq("Proprietary source/binary leakage count", leaked_files, [])
     assert_eq("Local machine path privacy leakage count", privacy_leaks, [])
-    print("[PASS] IP & Privacy Attestation: 0 proprietary source/binary/weight files | 0 local host path leaks")
+    assert_eq("Prohibited framing rhetoric count", rhetoric_hits, [])
+    print("[PASS] IP & Privacy Attestation: 0 proprietary source/binary/weight files | 0 local host path leaks | 0 prohibited framing phrases")
     print("=" * 94)
     print("  ALL AUDIT & CRYPTOGRAPHIC CHECKS PASSED (100% RECONCILED ACROSS 500/500 VERIFIED + 118 LITE)")
     print("=" * 94)

@@ -543,7 +543,7 @@ Forensic inspection of all `83` non-resolved episodes (§6.2) reveals that on **
 ## 7. Hermetic Slice 3 Seeded `A/B` Test-Time Learning Proof (execution telemetry log — Completed `2026-11-24`)
 
 ### 7.1 Experimental Controls & Zero-Contamination Provenance
-- **Binary & Model Identity**: Exact frozen frozen `SAPP v0.1.2.9` evaluation binary + frozen `Qwen3.5-9B-Q4_K_M.gguf` on local `ROCm0` (`AMD Radeon RX 9060 XT`, `16 GiB` VRAM, `$0.00` cloud spend).
+- **Binary & Model Identity**: Exact frozen `SAPP v0.1.2.9` evaluation binary + frozen `Qwen3.5-9B-Q4_K_M.gguf` on local `ROCm0` (`AMD Radeon RX 9060 XT`, `16 GiB` VRAM, `$0.00` cloud spend).
 - **Target Slice**: `swebench_lite_slice3_20.jsonl` (`20` blind `django/django` instances, `test_patch` physically withheld during inference).
 - **Arm A (Cold Blank Baseline)**: `0` prior engrams (`CRC 0xfe35efc9 -> 0x46d589ca`, execution telemetry log + execution telemetry log).
 - **Arm B (Slices 4–6 Structural Connectome Seed)**: Initialized from `sapp_cortical_ring_v0_1_2_9_after_slice6_multirepo.sappneuro` (`CRC 0x2a94916e -> 0x322e8c25`, execution telemetry log). Cryptographic provenance audit confirmed **100% zero Slice-3 contamination**: all active subcortical structural units in the seed checkpoint originated strictly from Slices 4–6 (`django` + `sympy` episodes disjoint from Slice 3), and **`0`** text or diff playbooks were injected into context.
@@ -558,9 +558,9 @@ Forensic inspection of all `83` non-resolved episodes (§6.2) reveals that on **
 | **False-Positive Emitted Patches (`UNRESOLVED`)** | `6 / 20` (`30.00%`) | **`4 / 20` (`20.00%`)** | **`-33.3%` defective emissions** |
 | **Pristine Constitutional SCRAMs (`0L` Rollback)** | `11 / 20` (`55.00%`) | `10 / 20` (`50.00%`) | `-1` net SCRAM |
 | **Official `PASS_TO_PASS` (`P2P`) Safety** | **`20 / 20` (`100.00%`)** | **`20 / 20` (`100.00%`)** | **`0.00%` regressions in both arms** |
-| **Arbiter Interventions (`Hot Rewinds / Cold Snapbacks`)** | `197 H / 12 C` (`209` total) | **`164 H / 6 C` (`170` total)** | **`-18.7%` rewinds / `-50.0%` snapbacks** |
-| **Total Slice Wall Time** | `23,194.55s` (`6.44h`) | **`22,351.90s` (`6.21h`)** | **`-842.65s` (`-14.0` min faster)** |
-| **Connectome Plasticity (`lat_stdp` / `engrams`)** | `0 -> 152,797` / `0 -> 9` | `492,431 -> 646,700` (`+154,269`) / `49 -> 56` | Continuous plastic adaptation |
+| **Arbiter Interventions (`Hot Rewinds / Cold Snapbacks`)** | `200 H / 12 C` (`212` total) | **`164 H / 6 C` (`170` total)** | **`-18.0%` rewinds / `-50.0%` snapbacks** |
+| **Total Slice Wall Time** | `23,154.55s` (`6.43h`) | **`22,351.90s` (`6.21h`)** | **`-802.65s` (`-13.4` min faster)** |
+| **Connectome Plasticity (`lat_stdp` / `engrams`)** | `0 -> 152,797` / `0 -> 9` | `505,051 -> 646,700` (`+141,649`) / `49 -> 56` | Continuous plastic adaptation |
 
 ### 7.3 Paired 20-Instance Trajectory & Verdict Matrix (`Arm A` vs. `Arm B`)
 

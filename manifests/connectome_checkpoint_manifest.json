@@ -1,16 +1,17 @@
 {
-  "schema_version": "2.3",
+  "schema_version": "2.4",
   "architecture_version": "SAPP v0.1.2.9 (SWE-bench Lite) -> v0.1.4.1..v0.1.5.5 (SWE-bench Verified Complete 500/500 12-Repo Gauntlet & Multi-Wave Experience Wheel)",
   "frozen_llm_backbone": "Qwen3.5-9B-Q4_K_M (GGUF, 0 weight gradients)",
   "hardware_envelope": "1x AMD Radeon RX 9060 XT (16 GiB VRAM, Consumer Local Workstation, $0.00 Cloud/API Spend)",
   "ip_protection_note": "Binary .sappneuro connectome payloads are withheld as proprietary IP; SHA-256 digests and byte sizes are published below for cryptographic state-progression provenance.",
+  "crc_note": "'Ring CRC' = telemetry.current_ring_crc of the live cortical ring at checkpoint time (matches episode-level crc_after values in reports/*.csv and runner startup banners). 'Header CRC' = CRC32 field stored in the SAPPNEU1 binary file header. Where both are listed, they describe the same checkpoint file.",
   "checkpoints": [
     {
       "stage": "after_slice3_multirepo",
       "checkpoint_id": "sapp_cortical_ring_v0_1_2_9_after_slice3_multirepo",
       "byte_size": 29215,
       "sha256": "9e947a8dc607b7e3ad7b83904f1fbcf78aaa8f6d8a69ecd684caa15dbc247d4d",
-      "description": "End of Slice 3 (20/118, Cold Start -> 9 Engrams, CRC 0x46d589ca)"
+      "description": "End of Slice 3 (20/118, Cold Start -> 9 Engrams, Ring CRC 0x46d589ca)"
     },
     {
       "stage": "after_slice4_multirepo",
@@ -45,77 +46,77 @@
       "checkpoint_id": "sapp_cortical_ring_v0_1_2_9_118gauntlet",
       "byte_size": 94898,
       "sha256": "aa654c72f92891cb09c1a630d7356d503589a952e9323f0978227d03b82bd66b",
-      "description": "End of Slice 1 / Complete 118-Instance Gauntlet (118/118, 72 Engrams, 907,219 STDP Updates, CRC 0x4adcd10a)"
+      "description": "End of Slice 1 / Complete 118-Instance Gauntlet (118/118, 72 Engrams, 907,219 STDP Updates, Ring CRC 0x4adcd10a)"
     },
     {
       "stage": "after_slice3_seeded_s456_ab",
       "checkpoint_id": "sapp_cortical_ring_v0_1_2_9_after_slice3_seeded_s456_ab",
       "byte_size": 77293,
       "sha256": "7b76e7e5980b249af7baee2739cb72fb0ba422b2d92ea44b740b7c30b523bcf0",
-      "description": "End of Hermetic Slice 3 Arm B Seeded Run (6/20 = 30.0% Pass Rate, 2.00x over Cold Arm A, CRC 0x322e8c25)"
+      "description": "End of Hermetic Slice 3 Arm B Seeded Run (6/20 = 30.0% Pass Rate, 2.00x over Cold Arm A, Ring CRC 0x322e8c25)"
     },
     {
       "stage": "verified_after_sweep1_125",
       "checkpoint_id": "sapp_cortical_ring_v0_1_4_1_after_verified_sweep1",
       "byte_size": 852116,
       "sha256": "46c088150ebc705ca21a59d14322969addbe92ddc92f60cfffa54b4787bca0df",
-      "description": "End of SWE-bench Verified Sweep 1 (125/500, 35/125 = 28.00% RESOLVED, 98.40% Non-Regression Safety, 91 Engrams)"
+      "description": "End of SWE-bench Verified Sweep 1 (125/500, 35/125 = 28.00% RESOLVED, 98.40% Non-Regression Verdict Safety, 56 Engrams, 545,327 STDP Updates, 5 Cold-Vault, Ring CRC 0x25d31eb8)"
     },
     {
       "stage": "verified_after_sweep2_wave1_250",
       "checkpoint_id": "sapp_cortical_ring_v0_1_4_1_after_verified_sweep2",
       "byte_size": 955066,
       "sha256": "dbfbb84c85ae3b507be4784c5695281404749044aa0786f6cf60339e4ddc4ddc",
-      "description": "End of SWE-bench Verified Sweep 2 Wave 1 (250/500, 28/125 = 22.40% RESOLVED, 105 Engrams, 1,078,342 STDP Updates, CRC 0x5be6fe01)"
+      "description": "End of SWE-bench Verified Sweep 2 Wave 1 (250/500, 28/125 = 22.40% RESOLVED, 105 Engrams, 24 Cold-Vault, 1,087,848 STDP Updates, Ring CRC 0xdf2c9759, Header CRC 0x9d74db7a)"
     },
     {
       "stage": "verified_after_sweep2_wave2_wheel",
       "checkpoint_id": "sapp_cortical_ring_after_wave2_116engrams",
       "byte_size": 974557,
       "sha256": "78ba70ec3385d7a08620afc1545df6035504e7814d78432ab5955dc295ada63f",
-      "description": "End of Sweep 2 Generative Wheel Wave 2 (76 endogenous SCRAMs recycled -> +11 verified patches, +6 new official RESOLVED = 34/125 [27.20%, +21.43% relative lift], 116 Engrams, 1,555,164 STDP Updates, CRC 0x48eb68ea)"
+      "description": "End of Sweep 2 Generative Wheel Wave 2 (76 endogenous SCRAMs recycled -> +11 verified patches, +6 new official RESOLVED = 34/125 [27.20%, +21.43% relative lift], 116 Engrams, 25 Cold-Vault, 1,556,299 STDP Updates, Ring CRC 0x9283625c, Header CRC 0x12cce183)"
     },
     {
       "stage": "verified_after_sweep2_wave3_wheel",
       "checkpoint_id": "sapp_cortical_ring_after_wave3_129engrams",
       "byte_size": 994644,
       "sha256": "1834513abf42ad5a55b209360180caaf88b9a81bd174fd0fd79c9a9b5c4fe1d8",
-      "description": "End of Sweep 2 Generative Wheel Wave 3 (65 endogenous SCRAMs recycled -> +13 verified patches, +7 new official RESOLVED = 41/125 [32.80%, +46.43% relative lift over Wave 1], +0 new regression verdicts, 129 Engrams, 29 Cold-Vault, 1,829,336 STDP Updates, CRC 0xcbcf389f)"
+      "description": "End of Sweep 2 Generative Wheel Wave 3 (65 endogenous SCRAMs recycled -> +13 verified patches, +7 new official RESOLVED = 41/125 [32.80%, +46.43% relative lift over Wave 1], +0 new REGRESSION (P2P Fail) verdicts, 129 Engrams, 29 Cold-Vault, 1,829,336 STDP Updates, Ring CRC 0xcbcf389f)"
     },
     {
       "stage": "verified_after_sweep3_wave1_375",
       "checkpoint_id": "sapp_cortical_ring_v0_1_5_0_after_sweep3_wave1",
       "byte_size": 1041251,
       "sha256": "2ef19f0ad4652117be5e07086fbe619afb851d79f83621e85cb4ded3ff29ce12",
-      "description": "End of SWE-bench Verified Sweep 3 Wave 1 (375/500 across 7 repos, 18/125 = 14.40% RESOLVED, 0/125 = 0.00% REGRESSION verdicts [100.00% Non-Regression Safety])"
+      "description": "End of SWE-bench Verified Sweep 3 Wave 1 (375/500 across 7 repos, 18/125 = 14.40% RESOLVED, 0/125 = 0.00% REGRESSION verdicts [100.00% Non-Regression Verdict Safety], 157 Engrams, 30 Cold-Vault, 2,586,950 STDP Updates, Ring CRC 0x10ba3fd7)"
     },
     {
       "stage": "verified_after_sweep3_wave2_wheel",
       "checkpoint_id": "sapp_cortical_ring_v0_1_5_1_after_sweep3_wave2",
       "byte_size": 1076266,
       "sha256": "328f39e0ffa5d05f6c512ec3f5fc45c3e90b4cd34d8d0febc28424d3a2e2d18b",
-      "description": "End of Sweep 3 Generative Wheel Wave 2 (97 endogenous SCRAMs recycled -> +24 verified patches, +10 new official RESOLVED = 28/125 [22.40%, +55.56% relative lift], 0 REGRESSION verdicts)"
+      "description": "End of Sweep 3 Generative Wheel Wave 2 (97 endogenous SCRAMs recycled -> +24 verified patches, +10 new official RESOLVED = 28/125 [22.40%, +55.56% relative lift], 0 REGRESSION verdicts, 181 Engrams, 27 Cold-Vault, 3,371,274 STDP Updates, Ring CRC 0x03f12ae7)"
     },
     {
       "stage": "verified_after_sweep3_wave3_wheel",
       "checkpoint_id": "sapp_cortical_ring_v0_1_5_1_after_sweep3_wave3_185engrams",
       "byte_size": 1081214,
       "sha256": "926ce32682a9ca9ea2302e275e26bd26bd42b9c12beb2f4d05bf2c860b3b2a5c",
-      "description": "End of Sweep 3 Generative Wheel Wave 3 (73 endogenous SCRAMs recycled -> 56 total verified patches, 29/125 = 23.20% RESOLVED [+61.11% relative lift over Wave 1], 0/125 = 0.00% REGRESSION verdicts, 185 Engrams, 27 Cold-Vault, 3.91M STDP Updates, CRC 0x7530034b)"
+      "description": "End of Sweep 3 Generative Wheel Wave 3 (73 endogenous SCRAMs recycled -> 56 total verified patches, 29/125 = 23.20% RESOLVED [+61.11% relative lift over Wave 1], 0/125 = 0.00% REGRESSION verdicts, 185 Engrams, 27 Cold-Vault, 3.91M STDP Updates, Ring CRC 0x7530034b, Header CRC 0x08a81a75)"
     },
     {
       "stage": "verified_after_sweep4_wave1_500",
       "checkpoint_id": "sapp_cortical_ring_v0_1_5_5_after_sweep4_wave1_245engrams",
       "byte_size": 1170370,
       "sha256": "c0a9fad65e4316de0a48d7f69b730b62611e125b0d4e219404f302d12ddbdbf2",
-      "description": "End of SWE-bench Verified Sweep 4 Wave 1 (500/500 across all 12 repos; 60 verified patches emitted -> 34/125 = 27.20% RESOLVED, 0/125 = 0.00% REGRESSION verdicts [100.00% Non-Regression Safety], 245 Engrams, 33 Cold-Vault, 2 DeepSleepArchetype merges, 4,605,836 STDP Updates, CRC 0xf5fad202)"
+      "description": "End of SWE-bench Verified Sweep 4 Wave 1 (500/500 across all 12 repos; 60 verified patches emitted -> 34/125 = 27.20% RESOLVED, 0/125 = 0.00% REGRESSION verdicts [100.00% Non-Regression Verdict Safety], 245 Engrams, 33 Cold-Vault, 2 DeepSleepArchetype merges, 4,605,836 STDP Updates, Ring CRC 0xdaef57b0, Header CRC 0xf5fad202)"
     },
     {
       "stage": "verified_after_sweep4_wave2_final_500",
       "checkpoint_id": "sapp_cortical_ring_v0_1_5_5_after_sweep4_wave2_256engrams",
       "byte_size": 1176869,
       "sha256": "e21e3de787b2ea3ada0f3d851afe74b429cd25bb91a9ae0fcd3b97d631b053ab",
-      "description": "Final 500/500 SWE-bench Verified Connectome After Sweep 4 Wave 2 (65 endogenous SCRAMs recycled -> 71 total verified patches, 38/125 = 30.40% RESOLVED [+11.76% lift over Wave 1], 0/125 = 0.00% REGRESSION verdicts; Cumulative 143/500 = 28.60% RESOLVED & 495/500 = 99.00% Non-Regression Verdict Safety; 256 Engrams, 32 Cold-Vault, 2 DeepSleepArchetype merges, 900 NREM consolidations, 4,976,931 STDP Updates, CRC 0x4e5beafc)"
+      "description": "Final 500/500 SWE-bench Verified Connectome After Sweep 4 Wave 2 (65 endogenous SCRAMs recycled -> 71 total verified patches, 38/125 = 30.40% RESOLVED [+11.76% lift over Wave 1], 0/125 = 0.00% REGRESSION verdicts; Cumulative 143/500 = 28.60% RESOLVED & 495/500 = 99.00% Non-Regression Verdict Safety; 256 Engrams, 32 Cold-Vault, 2 DeepSleepArchetype merges, 900 NREM consolidations, 4,976,931 STDP Updates, Ring CRC 0xbf6c4a4c, Header CRC 0x4e5beafc)"
     }
   ]
 }

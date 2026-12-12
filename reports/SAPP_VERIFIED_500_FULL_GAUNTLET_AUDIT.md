@@ -13,7 +13,7 @@ Across all `500` human-verified instances spanning all `12` repositories of `pri
 
 | Evaluation Quartile | Repositories (`N`) | Emitted Patches | Zero-Diff `SCRAM`s | Official `RESOLVED` (`F2P` + `P2P`) | Emitted Precision | Strict `P2P` Pass · `Non-Regression Verdicts` | Connectome State |
 |---|---|---:|---:|---:|---:|---:|---|
-| **Sweep 1 (`0..124`, `v0.1.4.1`)** | `django/django` (`125`) | `56` | `69` | **`35 / 125` (`28.00%`)** | **`62.50%`** | `120 / 125` (`96.00%`) · **`123 / 125` (`98.40%`)** | `91` Engrams |
+| **Sweep 1 (`0..124`, `v0.1.4.1`)** | `django/django` (`125`) | `56` | `69` | **`35 / 125` (`28.00%`)** | **`62.50%`** | `120 / 125` (`96.00%`) · **`123 / 125` (`98.40%`)** | `56` Engrams |
 | **Sweep 2 — Final Wave 3 (`125..249`, `v0.1.4.4`)** | `django` (106), `pytest` (19) (`125`) | `73` | `52` | **`41 / 125` (`32.80%`)** *(`+46.4%` lift)* | **`56.16%`** | `112 / 125` (`89.60%`) · **`122 / 125` (`97.60%`)** | `129` Engrams (`1.83M` STDP) |
 | **Sweep 3 — Final Wave 3 (`250..374`, `v0.1.5.1`)** | `sympy` (75), `sphinx` (31), `pylint` (10), `requests` (8), `flask` (1) (`125`) | `56` | `69` | **`29 / 125` (`23.20%`)** *(`+61.1%` lift)* | **`51.79%`** | `115 / 125` (`92.00%`) · **`125 / 125` (`100.00%`)** | `185` Engrams (`3.91M` STDP) |
 | **Sweep 4 — Wave 1 (`375..499`, `v0.1.5.5`)** | `sphinx` (13), `xarray` (22), `seaborn` (2), `matplotlib` (34), `scikit-learn` (32), `astropy` (22) (`125`) | `60` | `65` | **`34 / 125` (`27.20%`)** | **`56.67%`** | `107 / 125` (`85.60%`) · **`125 / 125` (`100.00%`)** | `245` Engrams (`4.61M` STDP) |
@@ -21,6 +21,12 @@ Across all `500` human-verified instances spanning all `12` repositories of `pri
 | **Full `SWE-bench Verified` (`500 / 500`)** | **All `12 / 12` Repositories (`500` Instances)** | **`256`** | **`244`** | **`143 / 500` (`28.60%`)** | **`55.86%`** | **`448 / 500` (`89.60%`)** · **`495 / 500` (`99.00%`)** | **`256` Engrams (`2` Merged Archetypes)** |
 
 *(Note: Sweep 4 concluded intentionally after Wave 2 [`65 / 65` recycled `SCRAM`s evaluated, `~75.5h` continuous uninterrupted single-GPU uptime, `0` crashes, steady `70°C` thermals] so engineering compute could advance directly to `v0.1.6.0`.)*
+
+**Metric definitions:**
+- **Strict `P2P` (`448 / 500` = `89.60%`)**: `p2p_passed != False` — `143` `RESOLVED` + `244` zero-diff `SCRAM`s + `61` `UNRESOLVED (F2P Fail)` patches whose `P2P` suite passed. It excludes `47` `UNRESOLVED (F2P Fail)` patches that failed both `F2P` and `P2P` (edit/import/type errors) and the `5` `REGRESSION (P2P Fail)` verdicts.
+- **Non-Regression Verdicts (`495 / 500` = `99.00%`; `250 / 250` = `100.00%` in Sweeps 3–4)**: official verdict is not `REGRESSION (P2P Fail)` (`F2P` passed but `P2P` regressed). "`0` regressions" in this report always means `0` `REGRESSION (P2P Fail)` verdicts.
+
+**`model_name_or_path` provenance**: `merged_sweeps1_4_500_predictions.jsonl` tags each instance with the SAPP runtime version of the wave whose byte-locked output was submitted. The backbone is the same frozen `Qwen3.5-9B-Q4_K_M` GGUF (`0` gradients) throughout: `sapp-0.1.4.1` (`174`), `sapp-0.1.4.3` (`11`), `sapp-0.1.4.4` (`65`), `sapp-0.1.5.0` (`28`), `sapp-0.1.5.1` (`97`), `sapp-0.1.5.5` (`125`) = `500`.
 
 ---
 

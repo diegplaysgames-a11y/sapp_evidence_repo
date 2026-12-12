@@ -1,5 +1,8 @@
 # SAPP `SWE-bench Verified` (`250 / 500`) & 3-Wave Generative Wheel of Experience Audit (`v0.1.4.1` – `v0.1.4.4`)
 
+> [!NOTE]
+> **Archival Milestone Snapshot (`250 / 500`, Sweeps 1–2).** This is the interim record written after Sweep 2 Wave 3. For the final graded `500 / 500` results across all `12` repositories, see `reports/SAPP_VERIFIED_500_FULL_GAUNTLET_AUDIT.md`.
+
 > **Benchmark**: `princeton-nlp/SWE-bench_Verified` (First `250 / 500` Instances: Complete `django/django` [231] + `pytest-dev/pytest` [19])  
 > **Hardware Envelope**: `1x AMD Radeon RX 9060 XT` (`16 GiB` Consumer GPU, `8.66 GiB` Peak VRAM, `~330 MB` Host RAM)  
 > **Frozen Backbone**: `Qwen3.5-9B-Q4_K_M` (`5.6 GiB` GGUF · **`0` Gradient Updates** · **`$0.00` Cloud/API Spend**)  
@@ -11,10 +14,10 @@
 
 Evaluating the first two chronological 125-instance sweeps (`250 / 500` total instances — all `231` `django/django` issues and all `19` `pytest-dev/pytest` issues in **SWE-bench Verified**), SAPP achieves **`76 / 250` (`30.40%`) official `RESOLVED` (`32.80%` on Sweep 2)**, **`245 / 250` (`98.00%`) Non-Regression Verdict Safety**, and **accelerating zero-gradient test-time learning across 3 consecutive waves (`+46.43%` relative solve-rate gain)**:
 
-| Evaluation Stage | Repositories (`N`) | Emitted Patches | Zero-Diff `SCRAM`s | Official `RESOLVED` (`F2P` + `P2P`) | Emitted Precision | Strict `P2P` Pass (`No P2P Verdict Regressions`) | Connectome State |
+| Evaluation Stage | Repositories (`N`) | Emitted Patches | Zero-Diff `SCRAM`s | Official `RESOLVED` (`F2P` + `P2P`) | Emitted Precision | Strict `P2P` Pass · `Non-Regression Verdicts` | Connectome State |
 |---|---|---:|---:|---:|---:|---:|---|
-| **Sweep 1 (`v0.1.4.1`)** | `django/django [0..124]` — **`125`** | `56` | `69` | **`35 / 125` (`28.00%`)** | **`62.50%`** (`35/56`) | **`120 / 125` (`96.00%`)** · `123/125` (`98.40%`) | `91` Engrams |
-| **Sweep 2 — Wave 1 (`v0.1.4.1`)** | `django/django [125..230]` (106), `pytest-dev/pytest` (19) — **`125`** | `49` | `76` | **`28 / 125` (`22.40%`)** | **`57.14%`** (`28/49`) | **`115 / 125` (`92.00%`)** · `123/125` (`98.40%`) | `105` Engrams (`1.08M` STDP) |
+| **Sweep 1 (`v0.1.4.1`)** | `django/django [0..124]` — **`125`** | `56` | `69` | **`35 / 125` (`28.00%`)** | **`62.50%`** (`35/56`) | **`120 / 125` (`96.00%`)** · `123/125` (`98.40%`) | `56` Engrams |
+| **Sweep 2 — Wave 1 (`v0.1.4.1`)** | `django/django [125..230]` (106), `pytest-dev/pytest` (19) — **`125`** | `49` | `76` | **`28 / 125` (`22.40%`)** | **`57.14%`** (`28/49`) | **`115 / 125` (`92.00%`)** · `123/125` (`98.40%`) | `105` Engrams (`1.09M` STDP) |
 | **Sweep 2 — Wave 2 (`v0.1.4.3` Wheel)** | Recycle `76` Wave-1 Endogenous `SCRAM`s (`0.0%` Oracle Signal) — **`125` merged** | `60` (`+11`) | `65` (`-11`) | **`34 / 125` (`27.20%`, `+21.43%` rel.)** | `56.67%` (`34/60`) | `114 / 125` (`91.20%`) · `122/125` (`97.60%`) | `116` Engrams (`1.56M` STDP) |
 | **Sweep 2 — Wave 3 (`v0.1.4.4` Wheel)** | Recycle `65` Wave-2 Endogenous `SCRAM`s (`0.0%` Oracle Signal) — **`125` merged** | **`73` (`+13`)** | **`52` (`-13`)** | **`41 / 125` (`32.80%`, `+46.43%` rel.)** | **`56.16%`** (`41/73`) | **`112 / 125` (`89.60%`)** · **`122/125` (`97.60%`)** | `129` Engrams (`1.83M` STDP) |
 | **Cumulative (`Sweeps 1 + 2`, Post-Wave 3)** | **`django/django` (231) + `pytest-dev/pytest` (19) — `250 / 500` Instances** | **`129`** | **`121`** | **`76 / 250` (`30.40%`)** | **`58.91%`** (`76/129`) | **`232 / 250` (`92.80%`)** · **`245/250` (`98.00%`)** | `129` Engrams (`29` Cold-Vault) |
@@ -25,7 +28,7 @@ Evaluating the first two chronological 125-instance sweeps (`250 / 500` total in
 
 ### Experimental Protocol (Strict Zero Oracle Leakage)
 1. **Endogenous Partitioning Only**: At the end of Wave 1 (`49` emitted) and Wave 2 (`60` emitted), all non-empty patches emitted by SAPP were **permanently byte-locked** without consulting any held-out grading verdict (`0.0%` oracle signal). Only episodes where SAPP itself abstained via `CONSTITUTIONAL SCRAM` (`model_patch == ""`) entered the subsequent wave (`76` into Wave 2; `65` into Wave 3).
-2. **Frozen Weights, Evolving Silicon Connectome**: Every wave ran the exact same frozen `Qwen3.5-9B-Q4_K_M` GGUF weights (`0` gradient updates, `0` prompt/diff playbooks), inheriting the evolving `.sappneuro` connectome (`105 -> 116 -> 129` consolidated engrams, `24 -> 25 -> 29` Cold-Vault specialists, `1,078,342 -> 1,555,164 -> 1,829,336` lateral `STDP` updates).
+2. **Frozen Weights, Evolving Silicon Connectome**: Every wave ran the exact same frozen `Qwen3.5-9B-Q4_K_M` GGUF weights (`0` gradient updates, `0` prompt/diff playbooks), inheriting the evolving `.sappneuro` connectome (`105 -> 116 -> 129` consolidated engrams, `24 -> 25 -> 29` Cold-Vault specialists, `1,087,848 -> 1,556,299 -> 1,829,336` lateral `STDP` updates).
 3. **Zero Added Regression Verdicts Across Wave 3**: Across all `+13` Wave-3 unlocks (`60 -> 73` locked patches), `REGRESSION (P2P Fail)` remained completely flat at **`3`** (`+0` new regression verdicts).
 
 ### A. Wave 2 Unlocks (`+11` Emitted, `6 / 11 = 54.55%` Official `RESOLVED`)
@@ -44,7 +47,7 @@ Evaluating the first two chronological 125-instance sweeps (`250 / 500` total in
 | `pytest-dev__pytest-5840` | `pytest-dev/pytest` | `SCRAM` (`agentic-tes` · 92t) | `VERIFIED [W2]` (`agentic-tes` · **59t**) | No | `4L` | **PASS** | **PASS** | **`RESOLVED (Official Pass)`** |
 | `pytest-dev__pytest-6202` | `pytest-dev/pytest` | `SCRAM` (`test-fixing` · 101t) | `VERIFIED [W2]` (`python-line` · **14t**) | **Yes** | `2L` | **PASS** | **PASS** | **`RESOLVED (Official Pass)`** |
 
-### B. Wave 3 Unlocks (`+13` Emitted, `7 / 13 = 53.85%` Official `RESOLVED`, `+0` New Regressions)
+### B. Wave 3 Unlocks (`+13` Emitted, `7 / 13 = 53.85%` Official `RESOLVED`, `+0` New `REGRESSION (P2P Fail)` Verdicts)
 
 | Instance ID | Repo | Wave 2 (`Skill` · Turns) | Wave 3 (`Skill` · Turns) | Skill Shift? | Patch | Held-Out `F2P` | Held-Out `P2P` | Official SWE-bench Verdict |
 |---|---|---|---|---|---:|---|---|---|
@@ -63,7 +66,7 @@ Evaluating the first two chronological 125-instance sweeps (`250 / 500` total in
 | `pytest-dev__pytest-7982` | `pytest-dev/pytest` | `SCRAM` (`python-test` · 102t) | `VERIFIED [W3]` (`python-test` · 76t) | No | `2L` | **PASS** | **PASS** | **`RESOLVED (Official Pass)`** |
 
 ### Mechanistic Proof Against Stochastic Temperature Luck
-- **Causal Skill Re-Routing**: `31 / 76` (`40.79%`) of recycled Wave-2 episodes and **`34 / 65` (`52.31%`) of recycled Wave-3 episodes** physically shifted their routed specialist skill as negative fitness damped failed distractors.
+- **Causal Skill Re-Routing**: **`34 / 76` (`44.74%`)** of recycled Wave-2 episodes and **`34 / 65` (`52.31%`) of recycled Wave-3 episodes** physically shifted their routed specialist skill as negative fitness damped failed distractors.
 - **REM-Wake & Turn Compression**: In Wave 3, `pytest-7571`, `pytest-7982`, and `django-15380` all solved directly on **`REM-Wake`** following sleep consolidation, while `django-14672` compressed from `90` turns (`SCRAM`) to **`21` turns (`RESOLVED` in `271.6s`)**. Across Waves 2 and 3 combined, **`pytest-dev/pytest` went `4 / 4` (`100.0%`) on official `RESOLVED` unlocks**, scaling repo solve rate **`2.33x`** (`15.79% -> 36.84%`).
 
 ---
