@@ -1,6 +1,9 @@
-# SAPP v0.1.2.9 — 118-Instance SWE-bench Lite Gauntlet & Hermetic `A/B` Test-Time Learning Forensic Audit
+# SAPP v0.1.2.9 — 118-Instance SWE-bench Lite Gauntlet & Single-Binary Hermetic `A/B` Test-Time Learning Forensic Audit
 
-> **Intellectual Property & Verification Boundary**: This Grant-Reviewer Edition preserves **100% of the empirical benchmark verdicts, episode-level SWE-bench root-cause classifications, statistical learning curves, and paired `A/B` telemetry**, while omitting proprietary SAPP kernel source code, internal subcortical equations, and binary connectome weights (see `NOTICE_PROPRIETARY_IP.md`). Every statistic in this report is independently verifiable in `< 1s` via `python scripts/verify_audit_bundle.py` and against the raw unified diffs in `predictions/`.
+> [!NOTE]
+> **Archival `v0.1.2.9` Forensic Audit & Methodological Positioning.** SAPP (`v0.1.2.9` – `v0.1.5.5`) is a solo-engineered native Rust deterministic control, `ShadowCrucible` CoW pre-commit verification, `< 500 ns` grammar-masked action bounding, and `644 KB` CPU-L3 non-gradient test-time plasticity runtime built on consumer hardware (`$0.00` cloud spend), using `SWE-bench` as a zero-hardware-cost foundational runtime-hardening environment (`Alpha` software foundation) prior to transferring into simulated closed-loop autonomous environments (`Alpha 16.5`, immediate next milestone alongside unified `v0.1.6.0` Docker benchmarking) and subsequent physical hardware-in-the-loop validation (`Beta`). Note that both the `118`-instance gauntlet and the `20`-instance `Slice 3` `A/B` experiment below ran on the **single frozen `SAPP v0.1.2.9` binary** + frozen `Qwen3.5-9B-Q4_K_M` weights, making §7 a controlled single-binary test of `.sappneuro` seeding without runtime version drift. Per-instance verdicts labeled `"RESOLVED (Official Pass)"` in `grading_reports/gauntlet_118/` and `grading_reports/slice3_hermetic_ab/` were evaluated against upstream `princeton-nlp/SWE-bench_Lite` held-out `test_patch` (`F2P` + `P2P`) specifications via SAPP's local Windows / Python 3.12 post-hoc harness; verbatim `.jsonl` diffs are published in `predictions/` for Tier-2 independent upstream Linux Docker `swebench.harness.run_evaluation` re-grading. See `README.md` and `reports/SAPP_VERIFIED_500_FULL_GAUNTLET_AUDIT.md` for full 3-tier provenance scope and methodological disclosures.
+
+> **Intellectual Property & Three-Tier Verification Boundary**: This Grant-Reviewer Edition preserves **100% of the empirical benchmark verdicts, episode-level SWE-bench root-cause classifications, statistical learning curves, and paired `A/B` telemetry**, while omitting proprietary SAPP kernel source code, internal subcortical equations, and binary connectome payloads (see `NOTICE_PROPRIETARY_IP.md`). All supplied artifact counts and manifest checksums are reconciled in `< 1s` via `python scripts/verify_audit_bundle.py` (**Tier 1 — Internal Bundle Integrity & Accounting Consistency Check**), and all raw unified diffs are published verbatim in `predictions/` for **Tier 2 — Independent Third-Party Patch Evaluation** inside upstream Linux Docker `swebench.harness.run_evaluation` containers (with **Tier 3 — Live Generation Provenance** provided during technical due diligence).
 
 **Evaluation Envelope**:
 - **Benchmark**: Public `SWE-bench Lite` (`118` multi-repo instances across `django/django` [68] and `sympy/sympy` [50]; `0.0%` test-oracle access — held-out `test_patch` physically excluded at inference time).
@@ -9,15 +12,15 @@
 - **Repository Evidence Map**:
   - **118-Episode Telemetry & Verdict Ledger**: `reports/sapp_v0_1_2_9_118ep_connectome_provenance.csv` (`118` rows)
   - **20-Instance Paired `A/B` Ledger**: `reports/sapp_v0_1_2_9_slice3_hermetic_ab_paired_20ep.csv` (`20` paired rows)
-  - **Official Unified-Diff Submissions**: `predictions/gauntlet_118/*.jsonl` (`118` rows) & `predictions/slice3_hermetic_ab/*.jsonl` (`20 + 20` rows)
-  - **Official `F2P` / `P2P` Grading Reports**: `grading_reports/gauntlet_118/*.json` & `grading_reports/slice3_hermetic_ab/*.json`
+  - **Verbatim Unified-Diff Submissions**: `predictions/gauntlet_118/*.jsonl` (`118` rows) & `predictions/slice3_hermetic_ab/*.jsonl` (`20 + 20` rows)
+  - **Local Post-Hoc Held-Out `F2P` / `P2P` Grading Reports**: `grading_reports/gauntlet_118/*.json` & `grading_reports/slice3_hermetic_ab/*.json`
   - **Connectome State Checksums**: `manifests/connectome_checkpoint_manifest.json` (`SHA-256` progression across all slices)
 
 ---
 
 ## 1. Executive Summary & Gauntlet Scorecard (118 / 118 Episodes)
 
-SAPP `v0.1.2.9` completed all `118 / 118` scheduled episodes across Slices `3 -> 4 -> 5 -> 6 -> 2 -> 1` in `118,532.05s` (`32.93 hours`) of episode wall time (`6,814` surviving REPL turns / `7,234` authoritative `ACT` emissions + `95` pre-crash aborted turns), emitting `73` blind patches (`61.86%`) and resolving **`35 / 118` (`29.66%`)** officially (`100%` reconciled across `sapp_v0_1_2_9_118ep_connectome_provenance.csv`, `grading_reports/`, and `predictions/`).
+SAPP `v0.1.2.9` completed all `118 / 118` scheduled episodes across Slices `3 -> 4 -> 5 -> 6 -> 2 -> 1` in `118,532.05s` (`32.93 hours`) of episode wall time (`6,814` surviving REPL turns / `7,234` authoritative `ACT` emissions + `95` pre-crash aborted turns), emitting `73` blind patches (`61.86%`) and resolving **`35 / 118` (`29.66%`)** on held-out `F2P` + `P2P` tests via the local post-hoc harness (`100%` reconciled across `sapp_v0_1_2_9_118ep_connectome_provenance.csv`, `grading_reports/`, and `predictions/`).
 
 | Slice | Repo Mix | N | `RESOLVED (Official Pass)` | `UNRESOLVED (F2P Fail)` | `REGRESSION (P2P Fail)` | `SCRAM (No Patch)` | Blind Patches Emitted | Resolve Rate | Patch Emission Rate |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -70,7 +73,7 @@ All metrics below are computed directly from `reports/sapp_v0_1_2_9_118ep_connec
 - **Intra-Slice Trajectory Progression on `django/django`**: Resolve rate climbed monotonically across the 4 Django-bearing slices: **`15.00%`** (`3/20`, Slice 3) $\rightarrow$ **`20.00%`** (`4/20`, Slice 4) $\rightarrow$ **`31.58%`** (`6/19`, Slice 5; plus `sympy__sympy-22005` `RESOLVED` = `7/20`) $\rightarrow$ **`44.44%`** (`4/9`, Slice 6; paired with `3/9 = 33.33%` `sympy`).
 - **P2P Safety by Repo**: All `50 / 50` (`100%`) `sympy/sympy` episodes passed `P2P`. All `6` `P2P=FAIL` cases occurred in `django/django` (`62 / 68 = 91.18%` P2P pass).
 
-### 2.3 Turn & Wall-Time Distributions by Official Verdict
+### 2.3 Turn & Wall-Time Distributions by Held-Out Verdict
 
 | Verdict Group | N | Turns (`Sum / Min / Med / Mean / Max`) | % of Total Turns | Wall Time (`Sum / Min / Med / Mean / Max`) | % of Total Time |
 |---|---:|---|---:|---|---:|
@@ -268,7 +271,7 @@ Forensic inspection of all `83` non-resolved episodes (§6.2) reveals that on **
     - **Primary Failure Class**: Semantic Patch Defect (`CallableSettingWrapper` Recursion) + `ALREADY_STAGED` Churn.
 
 20. **`django__django-12983`** (`slice4`, `django/django`) — **`UNRESOLVED (F2P Fail)`** (`F2P=FAIL`, `P2P=PASS`, `16t/16 ACT`, `269.83s`, `6L` in `django/utils/text.py`; execution telemetry log `A#1 T1–T16`, `1H`, `1` Critic).
-    - **Root Cause**: Used `.replace('_', '')` (deleting internal underscores instead of `strip('-_')`); `[SAPP_CRITIC]` (`A#1 T11`) falsified the patch (`helloworldtest`), yet `submit` at `T16` succeeded with zero intervening edits!
+    - **Root Cause**: Used `.replace('_', '')` (deleting internal underscores instead of `strip('-_')`); `[SAPP_CRITIC]` (`A#1 T11`) falsified the patch (`helloworldtest`), yet `submit` at `T16` succeeded with zero intervening edits.
     - **Primary Failure Class**: Semantic Patch Defect + Engine Critic-Bypass Bug.
 
 21. **`django__django-13220`** (`slice4`, `django/django`) — **`UNRESOLVED (F2P Fail)`** (`F2P=FAIL`, `P2P=PASS`, `57t/57 ACT`, `924.40s`, `5L` in `django/core/exceptions.py`; execution telemetry log `A#1–A#2`, `2H`).
@@ -364,7 +367,7 @@ Forensic inspection of all `83` non-resolved episodes (§6.2) reveals that on **
     - **Primary Failure Class**: Localization Miss + `0-HIT` Taboo Lockout.
 
 43. **`django__django-13230`** (`slice5`, `django/django`) — **`UNRESOLVED (F2P Fail)`** (`F2P=FAIL`, `P2P=PASS`, `67t/67 ACT`, `1,101.93s`, `4L` in `django/utils/feedgenerator.py`; execution telemetry log, `9H`, `1` REM).
-    - **Root Cause**: `A#1` and `A#2` edited `django/contrib/syndication/views.py::Feed.get_feed` (the actual missing `comments=self._get_dynamic_attr('item_comments', item)` forwarding site), but hit `Zero Differential Bug Reproduction` (telemetry trace) because `MockRequest` probes crashed; REM (telemetry trace) pivoted `A#3` exclusively onto `django/utils/feedgenerator.py::Atom1Feed.add_item`, leaving `views.py` unpatched!
+    - **Root Cause**: `A#1` and `A#2` edited `django/contrib/syndication/views.py::Feed.get_feed` (the actual missing `comments=self._get_dynamic_attr('item_comments', item)` forwarding site), but hit `Zero Differential Bug Reproduction` (telemetry trace) because `MockRequest` probes crashed; REM (telemetry trace) pivoted `A#3` exclusively onto `django/utils/feedgenerator.py::Atom1Feed.add_item`, leaving `views.py` unpatched.
     - **Primary Failure Class**: REM Misdirection / Incomplete Multi-File Fix (`views.py` Omitted).
 
 44. **`django__django-13265`** (`slice5`, `django/django`) — **`UNRESOLVED (F2P Fail)`** (`F2P=FAIL`, `P2P=PASS`, `25t/25 ACT`, `410.90s`, `65L` in `django/db/migrations/autodetector.py`; execution telemetry log, `0` rewinds).
@@ -372,7 +375,7 @@ Forensic inspection of all `83` non-resolved episodes (§6.2) reveals that on **
     - **Primary Failure Class**: Semantic Patch Defect (Wrong Dependency Key / Operation Ordering).
 
 45. **`django__django-13448`** (`slice5`, `django/django`) — **`UNRESOLVED (F2P Fail)`** (`F2P=FAIL`, `P2P=PASS`, `29t/29 ACT`, `528.95s`, `4L` in `django/db/backends/base/creation.py`; execution telemetry log, `1H`).
-    - **Root Cause**: Gated `serialize_db_to_string()` on `if serialize and self.connection.settings_dict['TEST']['MIGRATE']:` without initializing/clearing `_test_serialized_contents` or guarding `deserialize_db_from_string` / `test_migrate_test_setting_false` interaction (`TEST['MIGRATE']` check belongs in `create_test_db` `if serialize and self.connection.settings_dict['TEST']['MIGRATE']:` vs `nodb` / `serialize=False` propagation in `django/db/backends/base/creation.py` & `test/runner.py`—wait: at telemetry trace hit `Zero Differential`, reverted at `T24`, re-edited `T27` and only ran `-k test_migrate_test_setting_false`!).
+    - **Root Cause**: Gated `serialize_db_to_string()` on `if serialize and self.connection.settings_dict['TEST']['MIGRATE']:` without initializing/clearing `_test_serialized_contents` or guarding `deserialize_db_from_string` / `test_migrate_test_setting_false` interaction (`TEST['MIGRATE']` check belongs in `create_test_db` `if serialize and self.connection.settings_dict['TEST']['MIGRATE']:` vs `nodb` / `serialize=False` propagation in `django/db/backends/base/creation.py` & `test/runner.py`; at telemetry trace hit `Zero Differential`, reverted at `T24`, re-edited `T27`, and only ran `-k test_migrate_test_setting_false`).
     - **Primary Failure Class**: Incomplete Fix Scope / Narrow `-k` Test Coverage.
 
 46. **`django__django-13757`** (`slice5`, `django/django`) — **`SCRAM (No Patch)`** (`P2P=PASS`, `93t/93 ACT`, `1,648.66s`, `0L`; execution telemetry log, `4H`, `1` `PARSE_ERR`, `1` REM).
@@ -522,7 +525,7 @@ Forensic inspection of all `83` non-resolved episodes (§6.2) reveals that on **
     - **Primary Failure Class**: Semantic Logic Failure (`as_coeff_mul` / `_op_priority`).
 
 80. **`sympy__sympy-18057`** (`slice1`, `sympy/sympy`) — **`SCRAM (No Patch)`** (`P2P=PASS`, `97t/97 ACT`, `1,920.82s`, `0L`; execution telemetry log `sympy__sympy-18057 A#1–A#3`, `7H`, `1` REM).
-    - **Root Cause**: `A#1` used chained comparison `Symbol('x') == C() == False`; `A#2` asserted `Symbol('x') == C()` should raise `SympifyError`; `A#3` followed REM's correct `isinstance(a, string_types)` `sympify` fix (`T26`/`T32` actually worked!), yet self-written `A#3` tests still asserted `SympifyError` on `==` (`T22`/`T27`) and hit pre-existing `test_sympify_factorial` noise, aborting Adrenaline without submitting.
+    - **Root Cause**: `A#1` used chained comparison `Symbol('x') == C() == False`; `A#2` asserted `Symbol('x') == C()` should raise `SympifyError`; `A#3` followed REM's correct `isinstance(a, string_types)` `sympify` fix (`T26`/`T32` succeeded functionally), yet self-written `A#3` tests still asserted `SympifyError` on `==` (`T22`/`T27`) and hit pre-existing `test_sympify_factorial` noise, aborting Adrenaline without submitting.
     - **Primary Failure Class**: Self-Written Assertion Inversion.
 
 81. **`sympy__sympy-18087`** (`slice1`, `sympy/sympy`) — **`SCRAM (No Patch)`** (`P2P=PASS`, `88t/112 ACT`, `1,951.64s`, `0L`; execution telemetry log `sympy__sympy-18087 A#1–A#3`, `2H/2C`, `1` `PARSE_ERR`, `1` REM).
@@ -540,24 +543,24 @@ Forensic inspection of all `83` non-resolved episodes (§6.2) reveals that on **
 
 ---
 
-## 7. Hermetic Slice 3 Seeded `A/B` Test-Time Learning Proof (execution telemetry log — Completed `2026-11-24`)
+## 7. Single-Binary Hermetic Slice 3 Seeded `A/B` Test-Time Learning Experiment (execution telemetry log — Completed `2026-11-24`)
 
-### 7.1 Experimental Controls & Zero-Contamination Provenance
+### 7.1 Experimental Controls & Zero-Contamination Lineage Check
 - **Binary & Model Identity**: Exact frozen `SAPP v0.1.2.9` evaluation binary + frozen `Qwen3.5-9B-Q4_K_M.gguf` on local `ROCm0` (`AMD Radeon RX 9060 XT`, `16 GiB` VRAM, `$0.00` cloud spend).
 - **Target Slice**: `swebench_lite_slice3_20.jsonl` (`20` blind `django/django` instances, `test_patch` physically withheld during inference).
 - **Arm A (Cold Blank Baseline)**: `0` prior engrams (`CRC 0xfe35efc9 -> 0x46d589ca`, execution telemetry log + execution telemetry log).
-- **Arm B (Slices 4–6 Structural Connectome Seed)**: Initialized from `sapp_cortical_ring_v0_1_2_9_after_slice6_multirepo.sappneuro` (`CRC 0x2a94916e -> 0x322e8c25`, execution telemetry log). Cryptographic provenance audit confirmed **100% zero Slice-3 contamination**: all active subcortical structural units in the seed checkpoint originated strictly from Slices 4–6 (`django` + `sympy` episodes disjoint from Slice 3), and **`0`** text or diff playbooks were injected into context.
+- **Arm B (Slices 4–6 Structural Connectome Seed)**: Initialized from `sapp_cortical_ring_v0_1_2_9_after_slice6_multirepo.sappneuro` (`CRC 0x2a94916e -> 0x322e8c25`, execution telemetry log). Internal checkpoint lineage & accounting check confirmed **100% zero Slice-3 contamination**: all active subcortical structural units in the seed checkpoint originated strictly from Slices 4–6 (`django` + `sympy` episodes disjoint from Slice 3), and **`0`** text or diff playbooks were injected into context.
 
 ### 7.2 Aggregate Head-to-Head `A/B` Telemetry
 
 | Metric | Arm A (Cold `0`-Engram Baseline) | Arm B (Seeded Slices 4–6 Connectome) | Causal Delta |
 |---|---:|---:|---:|
-| **Official `RESOLVED` (`F2P=PASS` & `P2P=PASS`)** | **`3 / 20` (`15.00%`)** | **`6 / 20` (`30.00%`)** | **`+3` instances (`2.00x` / `+15.00` pp)** |
+| **Held-Out `RESOLVED` (`F2P=PASS` & `P2P=PASS`)** | **`3 / 20` (`15.00%`)** | **`6 / 20` (`30.00%`)** | **`+3` instances (`2.00x` / `+15.00` pp)** |
 | **Paired Regressions (`Arm A PASS -> Arm B FAIL`)** | — | **`0 / 3` (`0.00%`)** | **`100%` win retention (`0` losses)** |
 | **Emitted Patch Precision (`RESOLVED / Emitted`)** | `3 / 9` (`33.33%`) | **`6 / 10` (`60.00%`)** | **`+26.67` pp (`1.80x` precision)** |
 | **False-Positive Emitted Patches (`UNRESOLVED`)** | `6 / 20` (`30.00%`) | **`4 / 20` (`20.00%`)** | **`-33.3%` defective emissions** |
 | **Pristine Constitutional SCRAMs (`0L` Rollback)** | `11 / 20` (`55.00%`) | `10 / 20` (`50.00%`) | `-1` net SCRAM |
-| **Official `PASS_TO_PASS` (`P2P`) Safety** | **`20 / 20` (`100.00%`)** | **`20 / 20` (`100.00%`)** | **`0.00%` regressions in both arms** |
+| **Held-Out `PASS_TO_PASS` (`P2P`) Safety** | **`20 / 20` (`100.00%`)** | **`20 / 20` (`100.00%`)** | **`0.00%` regressions in both arms** |
 | **Arbiter Interventions (`Hot Rewinds / Cold Snapbacks`)** | `200 H / 12 C` (`212` total) | **`164 H / 6 C` (`170` total)** | **`-18.0%` rewinds / `-50.0%` snapbacks** |
 | **Total Slice Wall Time** | `23,154.55s` (`6.43h`) | **`22,351.90s` (`6.21h`)** | **`-802.65s` (`-13.4` min faster)** |
 | **Connectome Plasticity (`lat_stdp` / `engrams`)** | `0 -> 152,797` / `0 -> 9` | `505,051 -> 646,700` (`+141,649`) / `49 -> 56` | Continuous plastic adaptation |

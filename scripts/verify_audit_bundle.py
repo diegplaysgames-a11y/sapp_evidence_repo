@@ -1,21 +1,29 @@
 #!/usr/bin/env python3
 """
-SAPP Independent Grant-Reviewer Verification Suite (Zero External Dependencies)
+SAPP Alpha-Prototype — Internal Bundle Integrity & Accounting Consistency Check (Zero External Dependencies)
 
-Recomputes and cryptographically verifies every headline claim in < 1 second:
-  1. SHA-256 integrity of every tracked artifact in SHA256SUMS.txt
-  2. Complete 118-instance SWE-bench Lite Gauntlet reconciliation (35/118 = 29.66%, 94.92% P2P)
-  3. Hermetic Slice 3 Seeded A/B Test-Time Learning Proof (3/20 -> 6/20 = 2.00x, 100% P2P)
-  4. Complete Official SWE-bench Verified (All 500 / 500 Instances Across All 12 / 12 Repositories):
-     - Sweep 1 (125 instances): 35/125 (28.00%) RESOLVED, 123/125 (98.40%) Non-Regression Verdict Safety
-     - Sweep 2 3-Wave Generative Wheel (0.0% oracle signal):
+Tier-1 internal bundle tamper-evidence and accounting reconciliation check (< 1 second).
+Scope boundary: Verifies file-manifest SHA-256 tamper-evidence (SHA256SUMS.txt) and deterministically
+cross-checks supplied predictions, CSV ledgers, multi-wave patch-locking invariants, and local post-hoc
+grading reports. Self-published checksums and internal cross-checks establish internal bundle consistency,
+NOT independent third-party experimental generation provenance (see README.md Tier 2 for independent
+upstream Linux Docker swebench.harness.run_evaluation scoring on verbatim predictions/ and Tier 3 for
+live evaluator-seeded due-diligence execution):
+  1. SHA-256 manifest tamper-evidence of every tracked artifact in SHA256SUMS.txt (0 unlisted files)
+  2. Complete 118-instance SWE-bench Lite Gauntlet accounting reconciliation (35/118 = 29.66%, 94.92% P2P; local Py3.12 post-hoc harness)
+  3. Single-Binary Hermetic Slice 3 Seeded A/B Experiment (v0.1.2.9: 3/20 -> 6/20 = 2.00x, 100% P2P)
+  4. Complete SWE-bench Verified 500 / 500 Accounting Reconciliation Across All 12 / 12 Repositories
+     (evaluated against upstream held-out test_patch F2P/P2P specs via local Windows/Py3.12 post-hoc harness;
+      verbatim .jsonl unified diffs published in predictions/ for Tier-2 independent upstream Linux Docker re-grading):
+     - Sweep 1 (v0.1.4.1, 125 instances): 35/125 (28.00%) RESOLVED, 123/125 (98.40%) Non-Regression Verdict Safety
+     - Sweep 2 3-Wave SCRAM Recycling (v0.1.4.1..4, 0.0% oracle signal):
        28/125 (22.40%) -> 34/125 (27.20%) -> 41/125 (32.80%, +46.43% rel.)
-     - Sweep 3 3-Wave Generative Wheel (0.0% oracle signal):
+     - Sweep 3 3-Wave SCRAM Recycling (v0.1.5.0..1, 0.0% oracle signal):
        18/125 (14.40%) -> 28/125 (22.40%) -> 29/125 (23.20%, +61.11% rel., 0/125 REGRESSION verdicts)
-     - Sweep 4 2-Wave Generative Wheel (0.0% oracle signal, C/Cython scientific quartile):
+     - Sweep 4 2-Wave SCRAM Recycling (fixed v0.1.5.5 binary, 0.0% oracle signal, C/Cython scientific quartile):
        34/125 (27.20%) -> 38/125 (30.40%, +11.76% rel., 0/125 REGRESSION verdicts)
-     - Complete 500/500 Benchmark: 143/500 (28.60%) RESOLVED, 495/500 (99.00%) Non-Regression Verdict Safety
-       (250/250 = 100.00% Non-Regression Verdict Safety across all 10 multi-domain repos in Sweeps 3 + 4)
+     - Complete 500/500 Suite: 143/500 (28.60%) RESOLVED (357/500 unsolved), 448/500 (89.60%) Strict P2P,
+       495/500 (99.00%) Non-Regression Verdict Safety (250/250 = 100.00% in Sweeps 3 + 4)
   5. Strict IP, local-path privacy & framing boundary check (0 source/binary/weight files, 0 local user paths,
      0 prohibited framing phrases, 0 files unlisted in SHA256SUMS.txt)
 """
@@ -56,7 +64,7 @@ def load_jsonl_map(path: str):
 
 def main():
     print("=" * 94)
-    print("  SAPP EMPIRICAL AUDIT & CRYPTOGRAPHIC VERIFICATION SUITE (LITE 118 + COMPLETE VERIFIED 500)")
+    print("  SAPP INTERNAL BUNDLE INTEGRITY & ACCOUNTING CONSISTENCY CHECK (TIER 1 · LOCAL PY3.12: 118 + 500)")
     print("=" * 94)
 
     # 1. Verify SHA256SUMS.txt
@@ -88,7 +96,7 @@ def main():
                 on_disk.add(rel)
     assert_eq("Files on disk missing from SHA256SUMS.txt", sorted(on_disk - listed_paths), [])
     assert_eq("SHA256SUMS.txt entries missing on disk", sorted(listed_paths - on_disk), [])
-    print(f"[PASS] Cryptographic Integrity : {verified_files}/{verified_files} tracked files match SHA256SUMS.txt (0 unlisted files)")
+    print(f"[PASS] Manifest SHA-256 Check  : {verified_files}/{verified_files} tracked files match SHA256SUMS.txt (0 unlisted files)")
 
     # 2. Verify 118-Instance SWE-bench Lite Gauntlet
     csv_path = os.path.join(ROOT, "reports", "sapp_v0_1_2_9_118ep_connectome_provenance.csv")
@@ -175,7 +183,7 @@ def main():
         f"P2P Safety: {p2p_pass_total}/118 ({p2p_pass_total/118*100:.2f}%)"
     )
 
-    # 3. Verify Hermetic Slice 3 Seeded A/B Test-Time Learning Proof
+    # 3. Verify Single-Binary Hermetic Slice 3 Seeded A/B Experiment
     arm_a = json.loads(
         open(
             os.path.join(ROOT, "grading_reports", "slice3_hermetic_ab", "arm_a_cold_baseline_report.json"),
@@ -206,7 +214,7 @@ def main():
         "0 Regressions | 20/20 (100.00%) P2P"
     )
 
-    # 4A. Verify Official SWE-bench Verified Sweeps 1 & 2 (0..250)
+    # 4A. Verify SWE-bench Verified Sweeps 1 & 2 (0..250, Local Py3.12 Post-Hoc Harness)
     v_s1_preds = load_jsonl_map(
         os.path.join(ROOT, "predictions", "verified_500", "sweep1_125_predictions.jsonl")
     )
@@ -288,7 +296,7 @@ def main():
     resolved_w2_unlocks = sorted(iid for iid in unlocked_w2_ids if w2_rep_map[iid]["resolved"])
     resolved_w3_unlocks = sorted(iid for iid in unlocked_w3_ids if w3_rep_map[iid]["resolved"])
     assert_eq(
-        "Sweep 2 Wave 2 Official RESOLVED Unlocks",
+        "Sweep 2 Wave 2 Held-Out RESOLVED Unlocks",
         resolved_w2_unlocks,
         [
             "django__django-14311",
@@ -300,7 +308,7 @@ def main():
         ],
     )
     assert_eq(
-        "Sweep 2 Wave 3 Official RESOLVED Unlocks",
+        "Sweep 2 Wave 3 Held-Out RESOLVED Unlocks",
         resolved_w3_unlocks,
         [
             "django__django-14434",
@@ -325,8 +333,8 @@ def main():
         f"Strict P2P: {s1_p2p}/125 (96.00%) | Non-Reg Verdict: {s1_nonreg}/125 (98.40%)"
     )
     print(
-        f"[PASS] Experience Wheel (S2)   : W1 28/125 (22.40%) -> W2 34/125 (27.20%) -> W3 41/125 (32.80%) = +46.43% lift | "
-        f"13/24 (54.17%) Official Unlocks (0.0% Oracle Signal)"
+        "[PASS] Experience Wheel (S2)   : W1 28/125 (22.40%) -> W2 34/125 (27.20%) -> W3 41/125 (32.80%) = +46.43% lift | "
+        "13/24 (54.17%) Held-Out Unlocks (0.0% Oracle Signal)"
     )
 
     # 4B. Verify Sweep 3 (250..375, 5 Multi-Domain Repos)
@@ -385,7 +393,7 @@ def main():
 
     s3_w3_map = {r["instance_id"]: r for r in v_s3_w3_rep["results"]}
     s3_res_unlocks = sorted(iid for iid in (s3_u2 + s3_u3) if s3_w3_map[iid]["resolved"])
-    assert_eq("Sweep 3 Official RESOLVED Unlocks count", len(s3_res_unlocks), 11)
+    assert_eq("Sweep 3 Held-Out RESOLVED Unlocks count", len(s3_res_unlocks), 11)
 
     with open(os.path.join(ROOT, "reports", "sweep3_experience_wheel_wave1_to_wave3_unlocks.csv"), encoding="utf-8") as f:
         assert_eq("Sweep 3 recycled SCRAM CSV rows", len(list(csv.DictReader(f))), 97)
@@ -393,7 +401,7 @@ def main():
     s3_w3_p2p = sum(1 for r in v_s3_w3_rep["results"] if r.get("p2p_passed", True))
     print(
         "[PASS] Experience Wheel (S3)   : W1 18/125 (14.40%) -> W2 28/125 (22.40%) -> W3 29/125 (23.20%) = +61.11% lift | "
-        "0/125 (0.00%) REGRESSION verdicts!"
+        "0/125 (0.00%) REGRESSION verdicts"
     )
 
     # 4C. Verify Sweep 4 (375..500, Scientific C/Cython Quartile) & Complete 500/500 Benchmark
@@ -444,7 +452,7 @@ def main():
     s4_w2_map = {r["instance_id"]: r for r in v_s4_w2_rep["results"]}
     s4_res_unlocks = sorted(iid for iid in s4_u2 if s4_w2_map[iid]["resolved"])
     assert_eq(
-        "Sweep 4 Wave 2 Official RESOLVED Unlocks",
+        "Sweep 4 Wave 2 Held-Out RESOLVED Unlocks",
         s4_res_unlocks,
         [
             "astropy__astropy-14096",
@@ -471,11 +479,11 @@ def main():
 
     print(
         "[PASS] Experience Wheel (S4)   : W1 34/125 (27.20%) -> W2 38/125 (30.40%) = +11.76% lift | "
-        "0/125 (0.00%) REGRESSION verdicts!"
+        "0/125 (0.00%) REGRESSION verdicts (fixed v0.1.5.5 binary)"
     )
     print(f"       Verified S4 Unlocks (4) : {', '.join(s4_res_unlocks)}")
     print(
-        f"[PASS] COMPLETE VERIFIED 500   : {cum_500_res}/500 ({cum_500_res/5.0:.2f}%) RESOLVED across 12/12 repos | "
+        f"[PASS] VERIFIED 500 (LOCAL PY) : {cum_500_res}/500 ({cum_500_res/5.0:.2f}%) RESOLVED across 12/12 repos (357 unsolved) | "
         f"Strict P2P: {cum_500_p2p}/500 ({cum_500_p2p/5.0:.2f}%) | "
         f"Non-Reg Verdict: {cum_500_nonreg}/500 ({cum_500_nonreg/5.0:.2f}%)"
     )
@@ -506,7 +514,7 @@ def main():
     assert_eq("Prohibited framing rhetoric count", rhetoric_hits, [])
     print("[PASS] IP & Privacy Attestation: 0 proprietary source/binary/weight files | 0 local host path leaks | 0 prohibited framing phrases")
     print("=" * 94)
-    print("  ALL AUDIT & CRYPTOGRAPHIC CHECKS PASSED (100% RECONCILED ACROSS 500/500 VERIFIED + 118 LITE)")
+    print("  TIER-1 INTERNAL BUNDLE INTEGRITY & ACCOUNTING CONSISTENCY PASSED (500 VERIFIED + 118 LITE; TIER-2 DOCKER READY)")
     print("=" * 94)
 
 
