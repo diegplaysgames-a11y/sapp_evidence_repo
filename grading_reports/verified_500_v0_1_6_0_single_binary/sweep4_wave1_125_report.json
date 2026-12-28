@@ -1,0 +1,1004 @@
+{
+  "dataset": "princeton-nlp/SWE-bench_Verified",
+  "total_evaluated": 125,
+  "resolved": 33,
+  "pass_rate_pct": 26.4,
+  "scrammed": 64,
+  "failed_attempts": 28,
+  "results": [
+    {
+      "instance_id": "sphinx-doc__sphinx-9602",
+      "repo": "sphinx-doc/sphinx",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9658",
+      "repo": "sphinx-doc/sphinx",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 11,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "\"PASSED\", \"test_stringify_Annotated\": \"PASSED\", \"test_stringify_type_hints_string\": \"PASSED\", \"test_stringify_type_hints_Callable\": \"PASSED\", \"test_stringify_type_hints_Union\": \"PASSED\", \"test_stringify_type_hints_typevars\": \"PASSED\", \"test_stringify_type_hints_custom_class\": \"PASSED\", \"test_stringify_type_hints_alias\": \"PASSED\", \"test_stringify_type_Literal\": \"PASSED\", \"test_stringify_type_union_operator\": \"PASSED\", \"test_stringify_broken_type_hints\": \"PASSED\", \"test_stringify_mock\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9673",
+      "repo": "sphinx-doc/sphinx",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 7,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "doc_typehints_description_no_undoc\": \"FAILED\", \"test_autodoc_typehints_description_with_documented_init\": \"PASSED\", \"test_autodoc_typehints_description_with_documented_init_no_undoc\": \"FAILED\", \"test_autodoc_typehints_description_for_invalid_node\": \"PASSED\", \"test_autodoc_typehints_both\": \"PASSED\", \"test_autodoc_type_aliases\": \"PASSED\", \"test_autodoc_typehints_description_and_type_aliases\": \"PASSED\", \"test_autodoc_default_options\": \"FAILED\", \"test_autodoc_default_options_with_values\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9698",
+      "repo": "sphinx-doc/sphinx",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9711",
+      "repo": "sphinx-doc/sphinx",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 15,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "timestamp, datetime.UTC).\n    datetime.utcfromtimestamp(timestamp)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED tests/test_extension.py::test_needs_extensions - Failed: DID NOT RAISE...\n1 failed, 5 warnings in 2.31s\n\n<<<SAPP_PYTEST_OUTCOMES_JSON>>>{\"rc\": 1, \"outcomes\": {\"tests/test_extension.py::test_needs_extensions\": \"FAILED\"}, \"func_outcomes\": {\"test_needs_extensions\": \"FAILED\"}}"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10323",
+      "repo": "sphinx-doc/sphinx",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 8,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10435",
+      "repo": "sphinx-doc/sphinx",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10449",
+      "repo": "sphinx-doc/sphinx",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10466",
+      "repo": "sphinx-doc/sphinx",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 5,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10614",
+      "repo": "sphinx-doc/sphinx",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10673",
+      "repo": "sphinx-doc/sphinx",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-11445",
+      "repo": "sphinx-doc/sphinx",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-11510",
+      "repo": "sphinx-doc/sphinx",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pydata__xarray-2905",
+      "repo": "pydata/xarray",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 4,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "pydata__xarray-3095",
+      "repo": "pydata/xarray",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pydata__xarray-3151",
+      "repo": "pydata/xarray",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pydata__xarray-3305",
+      "repo": "pydata/xarray",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 12,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "pydata__xarray-3677",
+      "repo": "pydata/xarray",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 5,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "pydata__xarray-3993",
+      "repo": "pydata/xarray",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 8,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": " \"test_ndrolling_construct\": \"PASSED\", \"test_raise_no_warning_for_nan_in_binary_ops\": \"PASSED\", \"test_raise_no_warning_assert_close\": \"PASSED\", \"test_raise_no_warning_dask_rolling_assert_close\": \"PASSED\", \"test_differentiate\": \"PASSED\", \"test_differentiate_datetime\": \"PASSED\", \"test_differentiate_cftime\": \"PASSED\", \"test_integrate\": \"FAILED\", \"test_trapz_datetime\": \"PASSED\", \"test_no_dict\": \"PASSED\", \"test_subclass_slots\": \"PASSED\", \"test_weakref\": \"PASSED\", \"test_deepcopy_obj_array\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "pydata__xarray-4075",
+      "repo": "pydata/xarray",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 6,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "pydata__xarray-4094",
+      "repo": "pydata/xarray",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pydata__xarray-4356",
+      "repo": "pydata/xarray",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pydata__xarray-4629",
+      "repo": "pydata/xarray",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "pydata__xarray-4687",
+      "repo": "pydata/xarray",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pydata__xarray-4695",
+      "repo": "pydata/xarray",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pydata__xarray-4966",
+      "repo": "pydata/xarray",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 22,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "pydata__xarray-6461",
+      "repo": "pydata/xarray",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 3,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "D\", \"test_corr\": \"PASSED\", \"test_covcorr_consistency\": \"PASSED\", \"test_corr_lazycorr_consistency\": \"SKIPPED\", \"test_corr_dtype_error\": \"SKIPPED\", \"test_autocov\": \"PASSED\", \"test_vectorize_dask_new_output_dims\": \"SKIPPED\", \"test_output_wrong_number\": \"PASSED\", \"test_output_wrong_dims\": \"PASSED\", \"test_output_wrong_dim_size\": \"PASSED\", \"test_dot\": \"SKIPPED\", \"test_dot_align_coords\": \"SKIPPED\", \"test_where\": \"PASSED\", \"test_where_attrs\": \"FAILED\", \"test_polyval\": \"SKIPPED\", \"test_cross\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "pydata__xarray-6599",
+      "repo": "pydata/xarray",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 1,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "nsistency\": \"PASSED\", \"test_corr_lazycorr_consistency\": \"SKIPPED\", \"test_corr_dtype_error\": \"SKIPPED\", \"test_autocov\": \"PASSED\", \"test_vectorize_dask_new_output_dims\": \"SKIPPED\", \"test_output_wrong_number\": \"PASSED\", \"test_output_wrong_dims\": \"PASSED\", \"test_output_wrong_dim_size\": \"PASSED\", \"test_dot\": \"SKIPPED\", \"test_dot_align_coords\": \"SKIPPED\", \"test_where\": \"PASSED\", \"test_where_attrs\": \"PASSED\", \"test_polyval\": \"FAILED\", \"test_polyval_degree_dim_checks\": \"PASSED\", \"test_cross\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "pydata__xarray-6721",
+      "repo": "pydata/xarray",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pydata__xarray-6744",
+      "repo": "pydata/xarray",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pydata__xarray-6938",
+      "repo": "pydata/xarray",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pydata__xarray-6992",
+      "repo": "pydata/xarray",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 2,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "te_regression_1605\": \"FAILED\", \"test_upsample_interpolate_dask\": \"SKIPPED\", \"test_resample_and_first\": \"FAILED\", \"test_resample_min_count\": \"FAILED\", \"test_resample_by_mean_with_keep_attrs\": \"FAILED\", \"test_resample_loffset\": \"FAILED\", \"test_resample_by_mean_discarding_attrs\": \"FAILED\", \"test_resample_by_last_discarding_attrs\": \"FAILED\", \"test_resample_old_api\": \"PASSED\", \"test_resample_ds_da_are_the_same\": \"FAILED\", \"test_ds_resample_apply_func_args\": \"FAILED\", \"test_groupby_cumsum\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "pydata__xarray-7229",
+      "repo": "pydata/xarray",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pydata__xarray-7233",
+      "repo": "pydata/xarray",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "pydata__xarray-7393",
+      "repo": "pydata/xarray",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "mwaskom__seaborn-3069",
+      "repo": "mwaskom/seaborn",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 6,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "est_single_layer_common_variable\": \"FAILED\", \"test_single_layer_common_unnamed_variable\": \"FAILED\", \"test_single_layer_multi_variable\": \"FAILED\", \"test_multi_layer_single_variable\": \"FAILED\", \"test_multi_layer_multi_variable\": \"FAILED\", \"test_multi_layer_different_artists\": \"FAILED\", \"test_three_layers\": \"FAILED\", \"test_identity_scale_ignored\": \"FAILED\", \"test_suppression_in_add_method\": \"FAILED\", \"test_anonymous_title\": \"FAILED\", \"test_legendless_mark\": \"FAILED\", \"test_default_repr\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "mwaskom__seaborn-3187",
+      "repo": "mwaskom/seaborn",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 4,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "axes\": \"PASSED\", \"test_lineplot_vs_relplot\": \"PASSED\", \"test_lineplot_smoke\": \"PASSED\", \"test_ci_deprecation\": \"PASSED\", \"test_scatterplot_axes\": \"PASSED\", \"test_literal_attribute_vectors\": \"PASSED\", \"test_supplied_color_array\": \"PASSED\", \"test_hue_order\": \"PASSED\", \"test_linewidths\": \"PASSED\", \"test_size_norm_extrapolation\": \"PASSED\", \"test_datetime_scale\": \"PASSED\", \"test_unfilled_marker_edgecolor_warning\": \"FAILED\", \"test_scatterplot_vs_relplot\": \"PASSED\", \"test_scatterplot_smoke\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-13989",
+      "repo": "matplotlib/matplotlib",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 5,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-14623",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-20488",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-20676",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-20826",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-20859",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-21568",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 6,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "D\", \"test_date2num_dst_pandas\": \"FAILED\", \"test_rrulewrapper\": \"PASSED\", \"test_rrulewrapper_pytz\": \"PASSED\", \"test_yearlocator_pytz\": \"PASSED\", \"test_YearLocator\": \"PASSED\", \"test_DayLocator\": \"PASSED\", \"test_tz_utc\": \"PASSED\", \"test_num2timedelta\": \"PASSED\", \"test_datetime64_in_list\": \"PASSED\", \"test_change_epoch\": \"PASSED\", \"test_warn_notintervals\": \"PASSED\", \"test_change_converter\": \"PASSED\", \"test_change_interval_multiples\": \"PASSED\", \"test_epoch2num\": \"PASSED\", \"test_julian2num\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-22719",
+      "repo": "matplotlib/matplotlib",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 6,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-22865",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-22871",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23299",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23314",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23412",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23476",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24026",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 22,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "ydata\": \"PASSED\", \"test_bar_label_nan_ydata_inverted\": \"PASSED\", \"test_nan_barlabels\": \"PASSED\", \"test_patch_bounds\": \"PASSED\", \"test_warn_ignored_scatter_kwargs\": \"PASSED\", \"test_artist_sublists\": \"PASSED\", \"test_empty_line_plots\": \"PASSED\", \"test_plot_format_errors\": \"PASSED\", \"test_plot_format\": \"PASSED\", \"test_automatic_legend\": \"PASSED\", \"test_plot_errors\": \"PASSED\", \"test_clim\": \"PASSED\", \"test_bezier_autoscale\": \"PASSED\", \"test_get_xticklabel\": \"PASSED\", \"test_bar_leading_nan\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24149",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 54,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "bel_nan_ydata_inverted\": \"PASSED\", \"test_nan_barlabels\": \"PASSED\", \"test_patch_bounds\": \"PASSED\", \"test_warn_ignored_scatter_kwargs\": \"PASSED\", \"test_artist_sublists\": \"PASSED\", \"test_empty_line_plots\": \"PASSED\", \"test_plot_format_errors\": \"PASSED\", \"test_plot_format\": \"FAILED\", \"test_automatic_legend\": \"FAILED\", \"test_plot_errors\": \"PASSED\", \"test_clim\": \"PASSED\", \"test_bezier_autoscale\": \"PASSED\", \"test_get_xticklabel\": \"PASSED\", \"test_bar_leading_nan\": \"PASSED\", \"test_bar_all_nan\": \"FAILED\"}}"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24177",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24570",
+      "repo": "matplotlib/matplotlib",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 4,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24627",
+      "repo": "matplotlib/matplotlib",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 92,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24637",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24870",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24970",
+      "repo": "matplotlib/matplotlib",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 11,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25122",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25287",
+      "repo": "matplotlib/matplotlib",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 4,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25311",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 5,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "func_outcomes\": {\"test_simple\": \"PASSED\", \"test_complete\": \"FAILED\", \"test_gcf\": \"PASSED\", \"test_no_pyplot\": \"PASSED\", \"test_renderer\": \"PASSED\", \"test_image\": \"PASSED\", \"test_polar\": \"PASSED\", \"test_transform\": \"PASSED\", \"test_rrulewrapper\": \"PASSED\", \"test_shared\": \"PASSED\", \"test_inset_and_secondary\": \"PASSED\", \"test_cmap\": \"PASSED\", \"test_unpickle_canvas\": \"PASSED\", \"test_mpl_toolkits\": \"PASSED\", \"test_standard_norm\": \"PASSED\", \"test_dynamic_norm\": \"PASSED\", \"test_vertexselector\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25332",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 2,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "func_outcomes\": {\"test_simple\": \"PASSED\", \"test_complete\": \"FAILED\", \"test_gcf\": \"PASSED\", \"test_no_pyplot\": \"PASSED\", \"test_renderer\": \"PASSED\", \"test_image\": \"PASSED\", \"test_polar\": \"FAILED\", \"test_transform\": \"PASSED\", \"test_rrulewrapper\": \"PASSED\", \"test_shared\": \"PASSED\", \"test_inset_and_secondary\": \"PASSED\", \"test_cmap\": \"PASSED\", \"test_unpickle_canvas\": \"PASSED\", \"test_mpl_toolkits\": \"PASSED\", \"test_standard_norm\": \"PASSED\", \"test_dynamic_norm\": \"PASSED\", \"test_vertexselector\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25479",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25775",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25960",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-26113",
+      "repo": "matplotlib/matplotlib",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-26208",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-26291",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-26342",
+      "repo": "matplotlib/matplotlib",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 4,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-26466",
+      "repo": "matplotlib/matplotlib",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-9288",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 3,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-10297",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 7,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-10844",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": " \"PASSED\", \"test_adjustment_for_chance\": \"PASSED\", \"test_adjusted_mutual_info_score\": \"PASSED\", \"test_expected_mutual_info_overflow\": \"PASSED\", \"test_int_overflow_mutual_info_fowlkes_mallows_score\": \"FAILED\", \"test_entropy\": \"PASSED\", \"test_contingency_matrix\": \"PASSED\", \"test_contingency_matrix_sparse\": \"PASSED\", \"test_exactly_zero_info_score\": \"PASSED\", \"test_v_measure_and_mutual_information\": \"PASSED\", \"test_fowlkes_mallows_score\": \"PASSED\", \"test_fowlkes_mallows_score_properties\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-10908",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 1,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-11310",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-11578",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 3,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-12585",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-12682",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 9,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "test_dict_learning_online_readonly_initialization\": \"PASSED\", \"test_dict_learning_online_partial_fit\": \"PASSED\", \"test_sparse_encode_shapes\": \"PASSED\", \"test_sparse_encode_positivity\": \"PASSED\", \"test_sparse_encode_unavailable_positivity\": \"PASSED\", \"test_sparse_encode_input\": \"PASSED\", \"test_sparse_encode_error\": \"PASSED\", \"test_sparse_encode_error_default_sparsity\": \"PASSED\", \"test_unknown_method\": \"PASSED\", \"test_sparse_coder_estimator\": \"PASSED\", \"test_sparse_coder_parallel_mmap\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-12973",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13124",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13135",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13142",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 7,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13328",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13439",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 25,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13496",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 39,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "classes are deprecated. Use packaging.version instead.\n    if LooseVersion(np.__version__) < LooseVersion('1.14'):\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR sklearn/ensemble/tests/test_iforest.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n6 warnings, 1 error in 2.76s\n\n<<<SAPP_PYTEST_OUTCOMES_JSON>>>{\"rc\": 2, \"outcomes\": {}, \"func_outcomes\": {}}"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13779",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14053",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14087",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14141",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 1,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14496",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 3,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14629",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14710",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14894",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14983",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-15100",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 6,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-25102",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-25232",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-25747",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 12,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "FAILED\"}}\n\n<WORKSPACE_ROOT>\\benchmarks\\swe_bench_verified\\.envs\\venv_sci\\Lib\\site-packages\\matplotlib\\_fontconfig_pattern.py:88: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'\n  parse = parser.parseString(pattern)\n<WORKSPACE_ROOT>\\benchmarks\\swe_bench_verified\\.envs\\venv_sci\\Lib\\site-packages\\matplotlib\\_fontconfig_pattern.py:92: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'\n  parser.resetCache()"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-25931",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-25973",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-26194",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-26323",
+      "repo": "scikit-learn/scikit-learn",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 4,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "astropy__astropy-7166",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "astropy__astropy-7336",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "astropy__astropy-7606",
+      "repo": "astropy/astropy",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 7,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "astropy__astropy-7671",
+      "repo": "astropy/astropy",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 16,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "astropy__astropy-8707",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "astropy__astropy-8872",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 7,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "\", \"test_unit_class_override\": \"PASSED\", \"test_mimic_input\": \"PASSED\", \"test_mimic_setting\": \"PASSED\"}}\n\nIn <WORKSPACE_ROOT>\\benchmarks\\swe_bench_verified\\.envs\\venv_sci\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\classic.mplstyle: 'parseString' deprecated - use 'parse_string'\nIn <WORKSPACE_ROOT>\\benchmarks\\swe_bench_verified\\.envs\\venv_sci\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'"
+    },
+    {
+      "instance_id": "astropy__astropy-12907",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "astropy__astropy-13033",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 30,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "_start\": \"PASSED\", \"test_initialization_invalid_time_delta\": \"PASSED\", \"test_initialization_with_time_in_data\": \"PASSED\", \"test_initialization_n_samples\": \"PASSED\", \"test_initialization_length_mismatch\": \"PASSED\", \"test_initialization_invalid_both_time_and_time_delta\": \"PASSED\", \"test_fold\": \"PASSED\", \"test_fold_invalid_options\": \"PASSED\", \"test_read_time_missing\": \"PASSED\", \"test_read_time_wrong\": \"PASSED\", \"test_read\": \"PASSED\", \"test_required_columns\": \"FAILED\", \"test_periodogram\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "astropy__astropy-13236",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 8,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "\"test_data_to_col_convert_strategy\": \"PASSED\", \"test_structured_masked_column\": \"FAILED\", \"test_rows_with_mixins\": \"PASSED\", \"test_iterrows\": \"PASSED\", \"test_values_and_types\": \"PASSED\", \"test_items\": \"PASSED\", \"test_read_write_not_replaceable\": \"PASSED\", \"test_keep_columns_with_generator\": \"PASSED\", \"test_remove_columns_with_generator\": \"PASSED\", \"test_keep_columns_invalid_names_messages\": \"PASSED\", \"test_remove_columns_invalid_names_messages\": \"PASSED\", \"test_read_write_tilde_path\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "astropy__astropy-13398",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 84,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "icrs_moonish\": \"PASSED\", \"test_icrs_gcrscirs_sunish\": \"PASSED\", \"test_icrs_altaz_moonish\": \"PASSED\", \"test_gcrs_self_transform_closeby\": \"PASSED\", \"test_teme_itrf\": \"PASSED\", \"test_precessedgeocentric_loopback\": \"PASSED\", \"test_teme_loopback\": \"PASSED\", \"test_tete_transforms\": \"PASSED\", \"test_straight_overhead\": \"PASSED\", \"test_itrs_straight_overhead\": \"FAILED\", \"test_aa_high_precision_nodata\": \"PASSED\", \"test_get_gcrs_posvel\": \"PASSED\", \"test_tete_quick\": \"PASSED\", \"test_cirs_quick\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "astropy__astropy-13453",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "astropy__astropy-13579",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "astropy__astropy-13977",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 6,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "D\", \"test_quantity_from_table\": \"PASSED\", \"test_assign_slice_with_quantity_like\": \"PASSED\", \"test_insert\": \"PASSED\", \"test_repr_array_of_quantity\": \"PASSED\", \"test_creation\": \"PASSED\", \"test_view\": \"PASSED\", \"test_operation_precedence_and_fallback\": \"PASSED\", \"test_unit_class_override\": \"PASSED\", \"test_mimic_input\": \"PASSED\", \"test_mimic_setting\": \"PASSED\", \"test_mimic_function_unit\": \"PASSED\", \"test_masked_quantity_str_repr\": \"PASSED\", \"test_setup\": \"PASSED\", \"test_attr_propagation\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "astropy__astropy-14096",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "astropy__astropy-14182",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 4,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "y/io/ascii/tests/test_rst.py::test_rst_with_header_rows\": \"FAILED\"}, \"func_outcomes\": {\"test_read_normal\": \"PASSED\", \"test_read_normal_names\": \"PASSED\", \"test_read_normal_names_include\": \"PASSED\", \"test_read_normal_exclude\": \"PASSED\", \"test_read_unbounded_right_column\": \"PASSED\", \"test_read_unbounded_right_column_header\": \"PASSED\", \"test_read_right_indented_table\": \"PASSED\", \"test_trailing_spaces_in_row_definition\": \"PASSED\", \"test_write_normal\": \"PASSED\", \"test_rst_with_header_rows\": \"FAILED\"}}"
+    },
+    {
+      "instance_id": "astropy__astropy-14309",
+      "repo": "astropy/astropy",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "astropy__astropy-14365",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "e_simple\": \"PASSED\", \"astropy/io/ascii/tests/test_qdp.py::test_read_write_simple_specify_name\": \"PASSED\", \"astropy/io/ascii/tests/test_qdp.py::test_get_lines_from_qdp\": \"PASSED\"}, \"func_outcomes\": {\"test_get_tables_from_qdp_file\": \"PASSED\", \"test_roundtrip\": \"FAILED\", \"test_read_example\": \"PASSED\", \"test_roundtrip_example\": \"PASSED\", \"test_roundtrip_example_comma\": \"PASSED\", \"test_read_write_simple\": \"PASSED\", \"test_read_write_simple_specify_name\": \"PASSED\", \"test_get_lines_from_qdp\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "astropy__astropy-14369",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 12,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "t_vounit_unknown\": \"PASSED\", \"test_vounit_details\": \"PASSED\", \"test_vounit_scale_factor\": \"PASSED\", \"test_vounit_custom\": \"PASSED\", \"test_vounit_implicit_custom\": \"PASSED\", \"test_fits_scale_factor\": \"PASSED\", \"test_fits_scale_factor_errors\": \"PASSED\", \"test_double_superscript\": \"PASSED\", \"test_powers\": \"PASSED\", \"test_unicode\": \"PASSED\", \"test_unicode_failures\": \"PASSED\", \"test_parse_error_message_for_output_only_format\": \"PASSED\", \"test_unknown_parser\": \"PASSED\", \"test_celsius_fits\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "astropy__astropy-14508",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "f2p_passed": true,
+      "p2p_passed": false,
+      "diff_lines": 14,
+      "verdict": "REGRESSION (P2P Fail)",
+      "failure_excerpt": "rn_matching_key_deletion\": \"PASSED\", \"test_successive_pattern_matching\": \"PASSED\", \"test_rvkc_in_cardlist_keys\": \"PASSED\", \"test_rvkc_in_cardlist_values\": \"PASSED\", \"test_rvkc_value_attribute\": \"PASSED\", \"test_overly_permissive_parsing\": \"PASSED\", \"test_overly_aggressive_rvkc_lookup\": \"PASSED\", \"test_fitsheader_script\": \"PASSED\", \"test_fitsheader_compressed_from_primary_image_ext\": \"PASSED\", \"test_fitsheader_table_feature\": \"PASSED\", \"test_hdu_writeto_mode\": \"PASSED\", \"test_subclass\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "astropy__astropy-14539",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "astropy__astropy-14598",
+      "repo": "astropy/astropy",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "rn_matching_key_deletion\": \"PASSED\", \"test_successive_pattern_matching\": \"PASSED\", \"test_rvkc_in_cardlist_keys\": \"PASSED\", \"test_rvkc_in_cardlist_values\": \"PASSED\", \"test_rvkc_value_attribute\": \"PASSED\", \"test_overly_permissive_parsing\": \"PASSED\", \"test_overly_aggressive_rvkc_lookup\": \"PASSED\", \"test_fitsheader_script\": \"PASSED\", \"test_fitsheader_compressed_from_primary_image_ext\": \"PASSED\", \"test_fitsheader_table_feature\": \"PASSED\", \"test_hdu_writeto_mode\": \"PASSED\", \"test_subclass\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "astropy__astropy-14995",
+      "repo": "astropy/astropy",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 4,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    }
+  ]
+}

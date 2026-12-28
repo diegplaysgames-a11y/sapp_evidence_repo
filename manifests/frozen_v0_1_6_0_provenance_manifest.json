@@ -1,0 +1,18 @@
+{
+  "protocol": "SAPP v0.1.6.0 Single-Binary Zero-Engram 500 SWE-bench Verified Validation",
+  "created_utc": "2026-12-14T20:30:48.1767330Z",
+  "kernel_version_output": "SAPP Sovereign Kernel v0.1.6.0 (alpha-16.0 / cargo 0.1.4-alpha.0)",
+  "binary_path": "<WORKSPACE_ROOT>\\benchmarks\\swe_bench_verified\\bin\\swe_bench_0_1_6_0.exe",
+  "binary_sha256": "49b38d5161686d6b99e3b7d8f41264e3b8ff49ba265e14977cd9120bee08886b",
+  "gguf_path": "<LOCAL_USER_HOME>'s PC\\.lmstudio\\models\\lmstudio-community\\Qwen3.5-9B-GGUF\\Qwen3.5-9B-Q4_K_M.gguf",
+  "gguf_sha256": "cd76ec205963b3b33350093e6904d9de16c4e666fd104e1f632d25c7f15f2a13",
+  "cold_zero_engram_start": true,
+  "headless_bench": true,
+  "waves_per_sweep": 2,
+  "blind_split_sha256": {
+    "blind_swe_bench_verified_sweep1.jsonl": "d544c766eb7b0ccd747aab2b134450c41a3d6d1432f61f2ef9312a979475ea6c",
+    "blind_swe_bench_verified_sweep2.jsonl": "060254e64ba1d225fd20fda81847c6048c708be2f76e0ddad6161e0f8f48fb4b",
+    "blind_swe_bench_verified_sweep3.jsonl": "97d192e3a4f3351d730b0261f8b714580d258671760f11b2729ef330bb32c498",
+    "blind_swe_bench_verified_sweep4.jsonl": "0941c01454dfc228cb8ea26a912185e77244df35325d82e3106fbfb97e5fd6e9"
+  }
+}

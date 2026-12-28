@@ -1,0 +1,18 @@
+{
+  "dataset": "princeton-nlp/SWE-bench_Verified",
+  "kernel_version": "0.1.6.0 (alpha-16.0)",
+  "single_frozen_binary_sha256": "49b38d5161686d6b99e3b7d8f41264e3b8ff49ba265e14977cd9120bee08886b",
+  "cold_zero_engram_start": true,
+  "waves_per_sweep": 2,
+  "completed_utc": "2026-12-28T20:29:26.1232192Z",
+  "total_evaluated": 500,
+  "wave1_resolved": 129,
+  "wave1_pass_rate_pct": 25.8,
+  "final_resolved": 147,
+  "final_pass_rate_pct": 29.4,
+  "endogenous_wheel_lift": 18,
+  "final_scrams": 193,
+  "final_failed_attempts": 160,
+  "predictions_500_wave1_sha": "7c2b1420c5c68b0bd98ccf030eabecd54b8a5c1dcb3c3a14819178cb0c846360",
+  "predictions_500_final_sha": "cf4aa5c7f608cfded7635dec98024845989d09924e8af6d6244674e7460f367f"
+}
