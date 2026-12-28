@@ -483,9 +483,82 @@ def main():
     )
     print(f"       Verified S4 Unlocks (4) : {', '.join(s4_res_unlocks)}")
     print(
-        f"[PASS] VERIFIED 500 (LOCAL PY) : {cum_500_res}/500 ({cum_500_res/5.0:.2f}%) RESOLVED across 12/12 repos (357 unsolved) | "
+        f"[PASS] VERIFIED 500 (ARCHIVAL) : {cum_500_res}/500 ({cum_500_res/5.0:.2f}%) RESOLVED across 12/12 repos (357 unsolved) | "
         f"Strict P2P: {cum_500_p2p}/500 ({cum_500_p2p/5.0:.2f}%) | "
         f"Non-Reg Verdict: {cum_500_nonreg}/500 ({cum_500_nonreg/5.0:.2f}%)"
+    )
+
+    # 4D. Verify Unconfounded Single-Binary v0.1.6.0 0-Engram 500/500 Control Run (2 Waves Max, 0 Mid-Run Edits)
+    sb_pred_dir = os.path.join(ROOT, "predictions", "verified_500_v0_1_6_0_single_binary")
+    sb_rep_dir = os.path.join(ROOT, "grading_reports", "verified_500_v0_1_6_0_single_binary")
+    sb_prov = json.loads(
+        open(os.path.join(ROOT, "manifests", "frozen_v0_1_6_0_provenance_manifest.json"), encoding="utf-8").read()
+    )
+    sb_rollup = json.loads(
+        open(os.path.join(sb_rep_dir, "rollup_sapp_0_1_6_0_verified_500.json"), encoding="utf-8").read()
+    )
+    assert_eq(
+        "v0.1.6.0 Frozen Binary SHA-256 Match",
+        sb_rollup["single_frozen_binary_sha256"],
+        sb_prov["binary_sha256"],
+    )
+    assert_eq("v0.1.6.0 Cold Zero-Engram & 2-Wave Invariants", (sb_rollup["cold_zero_engram_start"], sb_rollup["waves_per_sweep"]), (True, 2))
+
+    sb_500_w1 = load_jsonl_map(os.path.join(sb_pred_dir, "predictions_sapp_0_1_6_0_verified_500_wave1.jsonl"))
+    sb_500_fn = load_jsonl_map(os.path.join(sb_pred_dir, "predictions_sapp_0_1_6_0_verified_500_final.jsonl"))
+    assert_eq("v0.1.6.0 Merged 500 Wave-1 & Final Counts", (len(sb_500_w1), len(sb_500_fn)), (500, 500))
+
+    expected_sb_sweeps = {
+        1: (71, 33, 84, 35, 6),
+        2: (65, 36, 83, 43, 2),
+        3: (55, 27, 68, 31, 0),
+        4: (61, 33, 72, 38, 1),
+    }
+    sb_w1_res_sum = sb_fn_res_sum = sb_w1_emit_sum = sb_fn_emit_sum = sb_reg_sum = 0
+    sb_w2_unlocks_total = 0
+    for s_idx, (exp_w1_e, exp_w1_r, exp_fn_e, exp_fn_r, exp_reg) in expected_sb_sweeps.items():
+        sw_w1_p = load_jsonl_map(os.path.join(sb_pred_dir, f"sweep{s_idx}_wave1_125_predictions.jsonl"))
+        sw_fn_p = load_jsonl_map(os.path.join(sb_pred_dir, f"sweep{s_idx}_final_125_predictions.jsonl"))
+        sw_w1_r = json.loads(open(os.path.join(sb_rep_dir, f"sweep{s_idx}_wave1_125_report.json"), encoding="utf-8").read())
+        sw_fn_r = json.loads(open(os.path.join(sb_rep_dir, f"sweep{s_idx}_final_125_report.json"), encoding="utf-8").read())
+        assert_eq(f"v0.1.6.0 S{s_idx} counts", (len(sw_w1_p), len(sw_fn_p), sw_w1_r["total_evaluated"], sw_fn_r["total_evaluated"]), (125, 125, 125, 125))
+        assert_eq(f"v0.1.6.0 S{s_idx} W1 & Final RESOLVED", (sw_w1_r["resolved"], sw_fn_r["resolved"]), (exp_w1_r, exp_fn_r))
+
+        w1_e = fn_e = 0
+        for iid, obj1 in sw_w1_p.items():
+            objf = sw_fn_p[iid]
+            p1 = (obj1.get("model_patch") or "")
+            pf = (objf.get("model_patch") or "")
+            assert_eq(f"v0.1.6.0 S{s_idx} merged W1 match ({iid})", sb_500_w1[iid]["model_patch"], p1)
+            assert_eq(f"v0.1.6.0 S{s_idx} merged Final match ({iid})", sb_500_fn[iid]["model_patch"], pf)
+            if p1.strip():
+                w1_e += 1
+                assert_eq(f"v0.1.6.0 S{s_idx} W1->Final byte-lock ({iid})", pf, p1)
+            if pf.strip():
+                fn_e += 1
+                if not p1.strip():
+                    sb_w2_unlocks_total += 1
+        assert_eq(f"v0.1.6.0 S{s_idx} emitted counts", (w1_e, fn_e), (exp_w1_e, exp_fn_e))
+        reg_cnt = sum(1 for r in sw_fn_r["results"] if str(r.get("verdict", "")).startswith("REGRESSION"))
+        assert_eq(f"v0.1.6.0 S{s_idx} REGRESSION count", reg_cnt, exp_reg)
+        sb_w1_res_sum += sw_w1_r["resolved"]
+        sb_fn_res_sum += sw_fn_r["resolved"]
+        sb_w1_emit_sum += w1_e
+        sb_fn_emit_sum += fn_e
+        sb_reg_sum += reg_cnt
+
+    assert_eq("v0.1.6.0 Full 500 W1 & Final RESOLVED", (sb_w1_res_sum, sb_fn_res_sum), (129, 147))
+    assert_eq("v0.1.6.0 Full 500 W1, W2-Unlocks & Final Emitted", (sb_w1_emit_sum, sb_w2_unlocks_total, sb_fn_emit_sum), (252, 55, 307))
+    assert_eq("v0.1.6.0 Full 500 Non-Regression Verdicts", 500 - sb_reg_sum, 491)
+
+    with open(os.path.join(ROOT, "reports", "v0_1_6_0_single_binary_wave1_to_wave2_unlocks.csv"), encoding="utf-8") as f:
+        u_rows = list(csv.DictReader(f))
+    assert_eq("v0.1.6.0 W1 SCRAM unlock CSV rows", len(u_rows), 248)
+    assert_eq("v0.1.6.0 W2 CSV unlocked & resolved counts", (sum(1 for r in u_rows if r["wave2_unlocked"] == "YES"), sum(1 for r in u_rows if r["held_out_resolved"] == "TRUE")), (55, 18))
+
+    print(
+        f"[PASS] SINGLE-BINARY v0.1.6.0  : W1 {sb_w1_res_sum}/500 ({sb_w1_res_sum/5.0:.2f}%) -> Final {sb_fn_res_sum}/500 ({sb_fn_res_sum/5.0:.2f}%) "
+        f"[+18 Zero-Oracle W2 Lift, 2 Waves, 0-Engram Start] | Non-Reg: {500-sb_reg_sum}/500 ({(500-sb_reg_sum)/5.0:.2f}%)"
     )
 
     # 5. Zero-Proprietary-Source & Local-Path Privacy Boundary Check

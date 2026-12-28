@@ -1,0 +1,1020 @@
+{
+  "dataset": "princeton-nlp/SWE-bench_Verified",
+  "total_evaluated": 125,
+  "resolved": 36,
+  "pass_rate_pct": 28.8,
+  "scrammed": 60,
+  "failed_attempts": 29,
+  "results": [
+    {
+      "instance_id": "django__django-14155",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 4,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "ial_wrapped, app_names=[], namespaces=[], route=partial_wrapped/)\n+ ResolverMatch(func=functools.partial(<function empty_view at 0x000002A8CA19D6C0>, template_name='template.html'), args=(), kwargs={}, url_name='partial_wrapped', app_names=[], namespaces=[], route='partial_wrapped/')\n\n\n----------------------------------------------------------------------\nRan 95 tests in 6.985s\n\nFAILED (failures=4)\nDestroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')..."
+    },
+    {
+      "instance_id": "django__django-14170",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-14238",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 4,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-14311",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-14315",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 16,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<LOCAL_USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\unittest\\mock.py\", line 944, in assert_called_with\n    raise AssertionError(_error_message()) from cause\nAssertionError: expected call not found.\nExpected: run([], env=None, check=True)\n  Actual: run([], env={}, check=True)\n\n----------------------------------------------------------------------\nRan 12 tests in 0.501s\n\nFAILED (failures=1, errors=3, skipped=1)"
+    },
+    {
+      "instance_id": "django__django-14349",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 45,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "aaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaa')\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<WORKSPACE_ROOT>\\benchmarks\\swe_bench_verified\\repo_cache\\django__django\\tests\\validators\\tests.py\", line 333, in test_validators\n    with self.assertRaises(expected):\nAssertionError: ValidationError not raised\n\n----------------------------------------------------------------------\nRan 19 tests in 0.315s\n\nFAILED (failures=5)"
+    },
+    {
+      "instance_id": "django__django-14351",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-14373",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-14376",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 44,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "onpassword'})\n\nFirst differing element 0:\n['mys[14 chars]ptionuser', '--host=optionhost', '--port=555', 'settingdbname']\n['mys[14 chars]ptionuser', '--host=optionhost', '--port=555', 'optiondbname']\n\n  (['mysql',\n    '--user=optionuser',\n    '--host=optionhost',\n    '--port=555',\n-   'settingdbname'],\n?    ^^^   -\n\n+   'optiondbname'],\n?    ^^  +\n\n   {'MYSQL_PWD': 'optionpassword'})\n\n----------------------------------------------------------------------\nRan 9 tests in 0.454s\n\nFAILED (failures=2)"
+    },
+    {
+      "instance_id": "django__django-14404",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 3,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "iGravity_Workspace\\SAPP_Workspace\\benchmarks\\swe_bench_verified\\repo_cache\\django__django\\django\\test\\testcases.py\", line 359, in assertRedirects\n    self.assertEqual(\nAssertionError: 404 != 301 : Response didn't redirect as expected: Response code was 404 (expected 301)\n\n----------------------------------------------------------------------\nRan 344 tests in 18.511s\n\nFAILED (failures=2, skipped=15)\nDestroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')..."
+    },
+    {
+      "instance_id": "django__django-14434",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-14493",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 1,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-14500",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-14534",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 3,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "line 723, in test_iterable_boundfield_select\n    self.assertEqual(fields[0].id_for_label, None)\n                     ^^^^^^^^^^^^^^^^^^^^^^\n  File \"<WORKSPACE_ROOT>\\benchmarks\\swe_bench_verified\\repo_cache\\django__django\\django\\forms\\boundfield.py\", line 280, in id_for_label\n    return self.data['attrs']['id']\n           ~~~~~~~~~~~~~~~~~~^^^^^^\nKeyError: 'id'\n\n----------------------------------------------------------------------\nRan 121 tests in 0.324s\n\nFAILED (errors=1)"
+    },
+    {
+      "instance_id": "django__django-14539",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-14559",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 3,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "---\nTraceback (most recent call last):\n  File \"<WORKSPACE_ROOT>\\benchmarks\\swe_bench_verified\\repo_cache\\django__django\\tests\\queries\\test_bulk_update.py\", line 129, in test_empty_objects\n    self.assertEqual(rows_updated, 0)\nAssertionError: None != 0\n\n----------------------------------------------------------------------\nRan 26 tests in 0.213s\n\nFAILED (failures=1, errors=19)\nDestroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')..."
+    },
+    {
+      "instance_id": "django__django-14580",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-14608",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-14631",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-14672",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-14725",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-14752",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 19,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-14765",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 3,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-14771",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "\n\nFirst differing element 2:\n'-Xa'\n'-Xa=b'\n\n  ['C:\\\\WORKSPACE_ROOT\\\\SAPP_workspace\\\\benchmarks\\\\swe_bench_verified\\\\.envs\\\\venv_pure\\\\Scripts\\\\python.exe',\n   '-Xutf8',\n-  '-Xa',\n+  '-Xa=b',\n?      ++\n\n   'C:\\\\WORKSPACE_ROOT\\\\SAPP_Workspace\\\\benchmarks\\\\swe_bench_verified\\\\repo_cache\\\\django__django\\\\tests\\\\utils_tests\\\\test_autoreload.py',\n   'runserver']\n\n----------------------------------------------------------------------\nRan 81 tests in 1.644s\n\nFAILED (failures=1, skipped=20)"
+    },
+    {
+      "instance_id": "django__django-14787",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-14792",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 13,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "--------------------------------------------------\nTraceback (most recent call last):\n  File \"<WORKSPACE_ROOT>\\benchmarks\\swe_bench_verified\\repo_cache\\django__django\\tests\\utils_tests\\test_timezone.py\", line 286, in test_get_timezone_name\n    self.assertEqual(timezone._get_timezone_name(tz), expected)\nAssertionError: 'Etc/GMT-10' != '+10'\n- Etc/GMT-10\n+ +10\n\n\n----------------------------------------------------------------------\nRan 25 tests in 0.142s\n\nFAILED (failures=2)"
+    },
+    {
+      "instance_id": "django__django-14855",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 6,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-14915",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-14999",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 59,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": " FieldDoesNotExist(\"%s has no field named '%s'\" % (self.object_name, field_name))\ndjango.core.exceptions.FieldDoesNotExist: ShetlandPony has no field named 'test_rmwsc.Rider.pony'\n\n----------------------------------------------------------------------\nRan 120 tests in 0.931s\n\nFAILED (errors=8, skipped=1)\nDestroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...\n\nDestroying test database for alias 'other' ('file:memorydb_other?mode=memory&cache=shared')..."
+    },
+    {
+      "instance_id": "django__django-15022",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15037",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15098",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 5,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "--\nTraceback (most recent call last):\n  File \"<WORKSPACE_ROOT>\\benchmarks\\swe_bench_verified\\repo_cache\\django__django\\tests\\i18n\\tests.py\", line 1630, in test_get_language_from_path_real\n    self.assertEqual(g(path), language)\nAssertionError: None != 'i-mingo'\n\n----------------------------------------------------------------------\nRan 91 tests in 12.863s\n\nFAILED (failures=3)\nDestroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')..."
+    },
+    {
+      "instance_id": "django__django-15103",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 11,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "88, in __init__\n    self.args_check(filter_name, filter_func, args)\n  File \"<WORKSPACE_ROOT>\\benchmarks\\swe_bench_verified\\repo_cache\\django__django\\django\\template\\base.py\", line 747, in args_check\n    raise TemplateSyntaxError(\"%s requires %d arguments, %d provided\" %\ndjango.template.exceptions.TemplateSyntaxError: json_script requires 2 arguments, 1 provided\n\n----------------------------------------------------------------------\nRan 19 tests in 0.233s\n\nFAILED (errors=1)"
+    },
+    {
+      "instance_id": "django__django-15104",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-15127",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15128",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15161",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15252",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15268",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15277",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 4,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-15278",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "we_bench_verified\\repo_cache\\django__django\\django\\db\\backends\\sqlite3\\base.py\", line 334, in execute\n    return Database.Cursor.execute(self, query, params)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ndjango.db.utils.OperationalError: Cannot add a UNIQUE column\n\n----------------------------------------------------------------------\nRan 173 tests in 1.065s\n\nFAILED (errors=1, skipped=28)\nDestroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')..."
+    },
+    {
+      "instance_id": "django__django-15280",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15315",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 6,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-15368",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-15375",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15380",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15382",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15467",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-15499",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15503",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15525",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 18,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-15554",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 43,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "next(self.gen)\n  File \"<WORKSPACE_ROOT>\\benchmarks\\swe_bench_verified\\repo_cache\\django__django\\django\\test\\testcases.py\", line 798, in _assert_raises_or_warns_cm\n    with func(expected_exception) as cm:\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 43 tests in 0.043s\n\nFAILED (failures=4, errors=3, skipped=1)\nDestroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')..."
+    },
+    {
+      "instance_id": "django__django-15561",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15563",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15569",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-15572",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15629",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15695",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 37,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "ions\\state.py\", line 959, in get_index_by_name\n    raise ValueError(\"No index named %s on model %s\" % (name, self.name))\nValueError: No index named new_pony_test_idx on model Pony\n\n----------------------------------------------------------------------\nRan 130 tests in 1.255s\n\nFAILED (errors=2, skipped=1)\nDestroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...\n\nDestroying test database for alias 'other' ('file:memorydb_other?mode=memory&cache=shared')..."
+    },
+    {
+      "instance_id": "django__django-15731",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-15732",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15741",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-15814",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15851",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-15863",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 17,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-15916",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15930",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-15957",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 4,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "o\\db\\models\\query.py\", line 1442, in _filter_or_exclude\n    raise TypeError(\"Cannot filter a query once a slice has been taken.\")\nTypeError: Cannot filter a query once a slice has been taken.\n\n----------------------------------------------------------------------\nRan 93 tests in 0.319s\n\nFAILED (errors=4)\nDestroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...\n\nDestroying test database for alias 'other' ('file:memorydb_other?mode=memory&cache=shared')..."
+    },
+    {
+      "instance_id": "django__django-15973",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 7,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": ".db.models.base.Model'>,), managers=[]>\n  testapp:\n    auto_1\n      <CreateModel  name='Publisher', fields=[('id', <django.db.models.fields.AutoField: id>), ('name', <django.db.models.fields.CharField: name>)], options={}, bases=(<class 'django.db.models.base.Model'>,), managers=[]>\n\n\n----------------------------------------------------------------------\nRan 165 tests in 0.395s\n\nFAILED (failures=1)\nDestroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')..."
+    },
+    {
+      "instance_id": "django__django-15987",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 8,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-16032",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-16082",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 1,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-16100",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 43,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-16116",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-16136",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 8,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-16139",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-16145",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": true,
+      "p2p_passed": false,
+      "diff_lines": 22,
+      "verdict": "REGRESSION (P2P Fail)",
+      "failure_excerpt": "ace\\SAPP_Workspace\\benchmarks\\swe_bench_verified\\repo_cache\\django__django\\tests\\admin_scripts\\tests.py\", line 1690, in test_skip_checks\n    self.assertIn(\"Performing system checks...\", self.output.getvalue())\nAssertionError: 'Performing system checks...' not found in ''\n\n----------------------------------------------------------------------\nRan 209 tests in 195.052s\n\nFAILED (failures=5, skipped=1)\nDestroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')..."
+    },
+    {
+      "instance_id": "django__django-16255",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 4,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-16256",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-16263",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-16315",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-16333",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 1,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-16429",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 1,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "r_units)\nTest other units. ... ok\ntest_second_before_equal_first_humanize_time_strings (utils_tests.test_timesince.TimesinceTests.test_second_before_equal_first_humanize_time_strings) ... ok\ntest_thousand_years_ago (utils_tests.test_timesince.TimesinceTests.test_thousand_years_ago) ... ok\n\n----------------------------------------------------------------------\nRan 34 tests in 0.024s\n\nOK (skipped=18)\nDestroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')..."
+    },
+    {
+      "instance_id": "django__django-16454",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-16485",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-16493",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 6,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-16502",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-16527",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 1,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-16560",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-16569",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-16595",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 4,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-16612",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-16631",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-16642",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "ace\\SAPP_Workspace\\benchmarks\\swe_bench_verified\\repo_cache\\django__django\\tests\\responses\\test_fileresponse.py\", line 265, in test_compressed_response\n    self.assertEqual(response.headers[\"Content-Type\"], mimetype)\nAssertionError: 'application/x-gzip' != 'application/x-compress'\n- application/x-gzip\n?               ^^^\n+ application/x-compress\n?               ^^^ ++++\n\n\n----------------------------------------------------------------------\nRan 22 tests in 0.039s\n\nFAILED (failures=1, skipped=1)"
+    },
+    {
+      "instance_id": "django__django-16661",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": true,
+      "p2p_passed": false,
+      "diff_lines": 27,
+      "verdict": "REGRESSION (P2P Fail)",
+      "failure_excerpt": "ity_Workspace\\SAPP_Workspace\\benchmarks\\swe_bench_verified\\repo_cache\\django__django\\django\\contrib\\admin\\options.py\", line 487, in lookup_allowed\n    model = field.path_infos[-1].to_opts.model\n            ^^^^^^^^^^^^^^^^\nAttributeError: 'CharField' object has no attribute 'path_infos'\n\n----------------------------------------------------------------------\nRan 37 tests in 0.206s\n\nFAILED (errors=1)\nDestroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')..."
+    },
+    {
+      "instance_id": "django__django-16662",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-16667",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 3,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "-------------------------------------\nTraceback (most recent call last):\n  File \"<WORKSPACE_ROOT>\\benchmarks\\swe_bench_verified\\repo_cache\\django__django\\tests\\forms_tests\\widget_tests\\test_selectdatewidget.py\", line 622, in test_value_from_datadict\n    self.assertEqual(\nAssertionError: '9223372036854775808-12-1' != '0-0-0'\n- 9223372036854775808-12-1\n+ 0-0-0\n\n\n----------------------------------------------------------------------\nRan 26 tests in 0.236s\n\nFAILED (failures=8)"
+    },
+    {
+      "instance_id": "django__django-16801",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-16819",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 23,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "el_name='Pony',\\n    index=models.Index(fields=['weight', 'pink'], name='idx_pony_weight_pink'),\\n)\"\n\n- []\n+ ['migrations.AddIndex(\\n'\n+  \"    model_name='Pony',\\n\"\n+  \"    index=models.Index(fields=['weight', 'pink'], \"\n+  \"name='idx_pony_weight_pink'),\\n\"\n+  ')',\n+  'migrations.RemoveIndex(\\n'\n+  \"    model_name='Pony',\\n\"\n+  \"    name='idx_pony_weight_pink',\\n\"\n+  ')']\n\n----------------------------------------------------------------------\nRan 39 tests in 0.056s\n\nFAILED (failures=1, errors=1)"
+    },
+    {
+      "instance_id": "django__django-16877",
+      "repo": "django/django",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 9,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "ts\\utils.py\", line 58, in inner\n    func(self)\n  File \"<WORKSPACE_ROOT>\\benchmarks\\swe_bench_verified\\repo_cache\\django__django\\tests\\template_tests\\filter_tests\\test_escapeseq.py\", line 25, in test_basic\n    self.assertEqual(output, \"x&amp;y, &lt;p&gt; -- x&y, <p>\")\nAssertionError: 'x&amp;y, &lt;p&gt; -- x&amp;y, &lt;p&gt;' != 'x&amp;y, &lt;p&gt; -- x&y, <p>'\n\n----------------------------------------------------------------------\nRan 4 tests in 0.021s\n\nFAILED (failures=2)"
+    },
+    {
+      "instance_id": "django__django-16899",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-16901",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-16938",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-16950",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "django__django-17029",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-17084",
+      "repo": "django/django",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 11,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "django__django-17087",
+      "repo": "django/django",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-5262",
+      "repo": "pytest-dev/pytest",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 3,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "pytest-dev__pytest-5631",
+      "repo": "pytest-dev/pytest",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 16,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "SED\", \"test_funcarg_non_pycollectobj\": \"PASSED\", \"test_autouse_fixture\": \"PASSED\", \"test_unittest_mock\": \"PASSED\", \"test_unittest_mock_and_fixture\": \"FAILED\", \"test_unittest_mock_and_pypi_mock\": \"FAILED\", \"test_mock_sentinel_check_against_numpy_like\": \"FAILED\", \"test_rerun\": \"PASSED\", \"test_module_with_global_test\": \"PASSED\", \"test_class_and_method\": \"PASSED\", \"test_unittest_class\": \"PASSED\", \"test_class_with_nasty_getattr\": \"PASSED\", \"test_idfn_marker\": \"PASSED\", \"test_idfn_fixture\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-5787",
+      "repo": "pytest-dev/pytest",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-5809",
+      "repo": "pytest-dev/pytest",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-5840",
+      "repo": "pytest-dev/pytest",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-6197",
+      "repo": "pytest-dev/pytest",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-6202",
+      "repo": "pytest-dev/pytest",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 24,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "t_with_chdir_during_import\": \"FAILED\", \"test_collect_pyargs_with_testpaths\": \"FAILED\", \"test_collect_symlink_file_arg\": \"SKIPPED\", \"test_collect_symlink_out_of_tree\": \"SKIPPED\", \"test_collectignore_via_conftest\": \"PASSED\", \"test_collect_pkg_init_and_file_in_args\": \"PASSED\", \"test_collect_pkg_init_only\": \"PASSED\", \"test_collect_sub_with_symlinks\": \"SKIPPED\", \"test_collector_respects_tbstyle\": \"FAILED\", \"test_does_not_eagerly_collect_packages\": \"PASSED\", \"test_does_not_put_src_on_path\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7205",
+      "repo": "pytest-dev/pytest",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7236",
+      "repo": "pytest-dev/pytest",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7324",
+      "repo": "pytest-dev/pytest",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": true,
+      "diff_lines": 3,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "ED\", \"testing/test_mark_expression.py::test_invalid_idents[|]\": \"PASSED\", \"testing/test_mark_expression.py::test_invalid_idents[;]\": \"PASSED\", \"testing/test_mark_expression.py::test_invalid_idents[/u2190]\": \"PASSED\"}, \"func_outcomes\": {\"test_empty_is_false\": \"PASSED\", \"test_basic\": \"PASSED\", \"test_syntax_oddeties\": \"PASSED\", \"test_syntax_errors\": \"PASSED\", \"test_valid_idents\": \"FAILED\", \":]\": \"PASSED\", \":c]\": \"PASSED\", \"test_invalid_idents\": \"PASSED\"}}\n\nWARNING: Unknown config ini key: rsyncdirs"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7432",
+      "repo": "pytest-dev/pytest",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 1,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": "test_default_markers\": \"PASSED\", \"test_xfail_test_setup_exception\": \"PASSED\", \"test_imperativeskip_on_xfail_test\": \"PASSED\", \"test_skipif\": \"PASSED\", \"test_skipif_noreason\": \"PASSED\", \"test_xfail\": \"PASSED\", \"test_xfail_item\": \"PASSED\", \"test_module_level_skip_error\": \"PASSED\", \"test_module_level_skip_with_allow_module_level\": \"PASSED\", \"test_invalid_skip_keyword_parameter\": \"PASSED\", \"test_mark_xfail_item\": \"PASSED\", \"test_summary_list_after_errors\": \"PASSED\", \"test_relpath_rootdir\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7490",
+      "repo": "pytest-dev/pytest",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7521",
+      "repo": "pytest-dev/pytest",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7571",
+      "repo": "pytest-dev/pytest",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7982",
+      "repo": "pytest-dev/pytest",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "pytest-dev__pytest-8399",
+      "repo": "pytest-dev/pytest",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 2,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "pytest-dev__pytest-10051",
+      "repo": "pytest-dev/pytest",
+      "resolved": false,
+      "f2p_passed": false,
+      "p2p_passed": false,
+      "diff_lines": 1,
+      "verdict": "UNRESOLVED (F2P Fail)",
+      "failure_excerpt": " \"PASSED\", \"test_unicode\": \"PASSED\", \"test_clear\": \"PASSED\", \"test_caplog_captures_for_all_stages\": \"PASSED\", \"test_clear_for_call_stage\": \"FAILED\", \"test_fixture_help\": \"PASSED\", \"test_change_level_undo\": \"FAILED\", \"test_change_level_undos_handler_level\": \"PASSED\", \"test_ini_controls_global_log_level\": \"PASSED\", \"test_caplog_can_override_global_log_level\": \"PASSED\", \"test_caplog_captures_despite_exception\": \"PASSED\", \"test_log_report_captures_according_to_config_option_upon_failure\": \"PASSED\"}}"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-10081",
+      "repo": "pytest-dev/pytest",
+      "resolved": true,
+      "f2p_passed": true,
+      "p2p_passed": true,
+      "diff_lines": 15,
+      "verdict": "RESOLVED (Official Pass)",
+      "failure_excerpt": ""
+    },
+    {
+      "instance_id": "pytest-dev__pytest-10356",
+      "repo": "pytest-dev/pytest",
+      "resolved": false,
+      "verdict": "SCRAM (No Patch)"
+    }
+  ]
+}

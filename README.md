@@ -1,9 +1,11 @@
-# SAPP — Deterministic Control & CPU-Cache Test-Time Adaptation Evidence Bundle (`v0.1.2.9` – `v0.1.6.0` Pre-Final)
+# SAPP — Deterministic Control & CPU-Cache Test-Time Adaptation Evidence Bundle (`v0.1.2.9` – `v0.1.6.0`)
 
 > **Technical Due-Diligence & Reproducibility Repository (`Alpha` Systems-Engineering Prototype)**  
-> **Key Empirical Result**: **`2.00x` task solve lift (`15.00%` $\rightarrow$ `30.00%`)** on a single frozen binary & **`143 / 500` (`28.60%`) `RESOLVED`** across `SWE-bench Verified` (`99.00%` non-regression; `100.00%` across `Sweeps 3–4`), with the active **single-binary `0`-engram `v0.1.6.0` control run at `109 / 375` (`29.07%`) through `Sweep 3`** (monotonic regression collapse **`6` $\rightarrow$ `2` $\rightarrow$ `0`**; `Sweep 4` in final Wave 2 awaiting official upstream Princeton Linux Docker `swebench.harness.run_evaluation` scoring across all `500` instances).  
-> **Hardware & Cost Envelope**: **`1x AMD Radeon RX 9060 XT` (`16 GiB` Consumer GPU · `~7.4–8.7 GiB` Peak VRAM · `~330 MB` Host RAM · `644 KB`–`1.2 MB` CPU-L3 Adaptation State)**  
-> **Frozen Policy Backbone**: `Qwen3.5-9B-Q4_K_M` (`5.6 GiB` 4-bit GGUF · **`0` Gradient Updates**) · **Cloud/API Spend**: **`$0.00`**
+> **Headline Empirical Results**:  
+> - **Unconfounded Single-Binary `v0.1.6.0` `500 / 500` `SWE-bench Verified` Control (`0`-Engram Cold Boot, Max `2` Waves, `0` Mid-Run Edits)**: **`129 / 500` (`25.80%`) Wave-1 First Pass $\rightarrow$ `147 / 500` (`29.40%`) Final `RESOLVED` (`+18` Zero-Oracle Wave-2 Connectome Solves = `+13.95%` Lift)** across all `12` repositories (`491 / 500` = **`98.20%` Non-Regression Verdict Safety**; `249 / 250` = **`99.60%`** across `Sweeps 3–4`; `0` test-file edits in the final `375 / 375` episodes).  
+> - **Controlled Single-Binary `Slice 3` `A/B` (`SWE-bench Lite`)**: **`2.00x` task solve lift (`15.00%` $\rightarrow$ `30.00%`)** & **`33.33%` $\rightarrow$ `60.00%` precision** (`0` regressions).  
+> - **Hardware & Cost Envelope**: **`1x AMD Radeon RX 9060 XT` (`16 GiB` Consumer GPU · `~7.4–8.7 GiB` Peak VRAM · `~330 MB` Host RAM · `644 KB`–`1.22 MB` CPU-L3 Adaptation State)**  
+> - **Frozen Policy Backbone**: `Qwen3.5-9B-Q4_K_M` (`5.6 GiB` 4-bit GGUF · **`0` Gradient Updates**) · **Cloud/API Spend**: **`$0.00`**
 
 ---
 
@@ -24,7 +26,7 @@ SAPP borrows biological naming internally for cache-resident memory tiers and re
 
 ## Architectural Foundation, Inflection Point & Why `SWE-bench Verified`
 
-**SAPP is built as a bounded, sovereign local autonomy and closed-loop control runtime—not a cloud SaaS coding assistant competing on raw parameter IQ against `$500`-per-run frontier cloud LLMs.** Across `618+` completed benchmark episodes archived in this bundle (`500 / 500` `SWE-bench Verified` + `118` `SWE-bench Lite` + paired `20 + 20` single-binary `Slice 3` `A/B` controls) plus `375 / 500` newly completed episodes of the active single-binary `v0.1.6.0` run, SAPP wraps a frozen 4-bit **`9B` local model (`5.6 GiB` GGUF)** inside deterministic Copy-on-Write pre-commit verification, zero-copy VRAM branching, `< 500 ns` `256`-bit action masking, and a CPU-cache-resident non-gradient learning loop.
+**SAPP is built as a bounded, sovereign local autonomy and closed-loop control runtime—not a cloud SaaS coding assistant competing on raw parameter IQ against `$500`-per-run frontier cloud LLMs.** Across **`1,158` completed closed-loop benchmark episodes archived in this bundle** (`500 / 500` unconfounded single-binary `v0.1.6.0` `SWE-bench Verified` + `500 / 500` archival `v0.1.4.1–v0.1.5.5` `SWE-bench Verified` + `118` `SWE-bench Lite` + paired `20 + 20` single-binary `Slice 3` `A/B` controls), SAPP wraps a frozen 4-bit **`9B` local model (`5.6 GiB` GGUF)** inside deterministic Copy-on-Write pre-commit verification, zero-copy VRAM branching, `< 500 ns` `256`-bit action masking, and a CPU-cache-resident non-gradient learning loop.
 
 ### Why `SWE-bench Verified` — Deterministic Engine-Hardening Battleground (Software $\rightarrow$ Simulation $\rightarrow$ Physical Control)
 SAPP's target domain is **sovereign local OS agency and closed-loop cyber-physical/robotics control**, where cloud latency, unverified state mutations, silent regressions, and multi-day memory drift are unacceptable. **`SWE-bench Verified` is not presented as a robotics benchmark or a solved end-state**; it serves as a brutal, zero-hardware-cost **engine-hardening battleground** (`100k–650k+` LOC repositories with held-out `FAIL_TO_PASS` and `PASS_TO_PASS` invariants) to prove three control-theoretic properties before moving into simulated and physical actuators:
@@ -45,7 +47,7 @@ A reasonable reviewer question is how much of SAPP's performance comes from `Qwe
 2. **Controlled Single-Binary, Identical-Weights Ablations Inside This Repository**:
    - **Cold `0`-Engram vs. Seeded `.sappneuro` (`v0.1.2.9` Hermetic `Slice 3` `A/B`, Part II.A)**: Holding the **exact `v0.1.2.9` binary** and **exact `Qwen3.5-9B-Q4_K_M` weights** constant on `20` blind `django` issues (`0` prompt playbooks, `0%` overlap), seeding `.sappneuro` doubled solve rate from **`3 / 20` (`15.00%`) $\rightarrow$ `6 / 20` (`30.00%`, `2.00x`)** and lifted emitted precision from **`33.33%` $\rightarrow$ `60.00%`** with `0` regressions.
    - **Intra-Wave-1 Cold-Boot Ramp (`v0.1.6.0` Frozen Binary Sweep 1)**: Booting `swe_bench_0_1_6_0` from `0` engrams on `125` blind `django` issues, Wave-1 first-pass solve rate climbed across consecutive blind thirds from **`22.0%` (`1–41`) and `19.0%` (`42–83`) $\rightarrow$ `38.1%` (`84–125`)**.
-   - **Fixed-Binary Zero-Oracle Wave-2 `SCRAM` Unlocks (`0.0%` Held-Out Test Feedback)**: Across fixed-binary runs (`+4` unlocks in `v0.1.5.5` Sweep 4; `+2`, `+7`, and `+4` unlocks in `v0.1.6.0` Sweeps 1, 2, and 3), every Wave-2 solve is an instance where the **identical `9B` weights failed to produce a valid patch in Wave 1** and succeeded in Wave 2 solely via endogenous subcortical consolidation.
+   - **Fixed-Binary Zero-Oracle Wave-2 `SCRAM` Unlocks (`0.0%` Held-Out Test Feedback)**: On the single frozen `v0.1.6.0` binary across all `500` instances, Wave 2 recycled `248` zero-diff Wave-1 `SCRAM`s and unlocked **`+55` new verified patches and `+18` additional held-out `RESOLVED` solves (`129 / 500` $\rightarrow$ `147 / 500`, `+13.95%` lift: `+2` in Sweep 1, `+7` in Sweep 2, `+4` in Sweep 3, `+5` in Sweep 4)**—every one of which is an instance where the **identical `9B` weights failed to produce a valid patch in Wave 1** and succeeded in Wave 2 solely via endogenous subcortical consolidation (`reports/v0_1_6_0_single_binary_wave1_to_wave2_unlocks.csv`).
 3. **Structural Non-Regression Invariant (`98%–100%` Non-Regression)**:
    - An unconstrained 4-bit `9B` autoregressive sampler has no internal mechanism to abort safely when uncertain on `500k`-LOC repositories—when stumped, raw small models guess and break existing `PASS_TO_PASS` functionality. Converting policy uncertainty into `0`-line fail-closed `SCRAM`s (`0 / 125` `REGRESSION` verdicts in `v0.1.6.0` Sweep 3; `0 / 250` across `v0.1.5.1–v0.1.5.5` Sweeps 3–4) is strictly a property of `ShadowCrucible` + AST interlocks + `SharedKVReflex`.
 4. **Scheduled Direct Naked-`9B` Control Slice (`v0.1.6.1` Validation)**:
@@ -62,23 +64,25 @@ A reasonable reviewer question is how much of SAPP's performance comes from `Qwe
 
 ---
 
-## Live Status Preview: Unified Single-Binary `v0.1.6.0` `500 / 500` Control Run & Official Upstream Princeton Docker Grading
+## Primary Benchmark Record: Unconfounded Single-Binary `v0.1.6.0` `500 / 500` `SWE-bench Verified` Control Run (`0`-Engram Cold Boot, `2` Waves Max)
 
-To eliminate the two primary methodological caveats of the archival `v0.1.4.1–v0.1.5.5` series documented in Part I below (**cross-sweep binary version edits** and **local Windows / Python 3.12 post-hoc grading**), a **single frozen `v0.1.6.0` binary (`SHA-256: 49b38d5161686d6b99e3b7d8f41264e3b8ff49ba265e14977cd9120bee08886b`)** booted from **`0` engrams** (`max 2 waves` per sweep, `0` mid-run code changes) is currently completing its final Wave 2 of Sweep 4:
+To eliminate the cross-sweep binary-version edits (`v0.1.4.1 -> v0.1.5.5`) of the archival series in Part I below, **one frozen `v0.1.6.0` binary (`SHA-256: 49b38d5161686d6b99e3b7d8f41264e3b8ff49ba265e14977cd9120bee08886b`, `manifests/frozen_v0_1_6_0_provenance_manifest.json`)** was booted from **`0` engrams** (`max 2 waves` per sweep, `0.0%` oracle feedback, `0` mid-run code changes) across all `500 / 500` `SWE-bench Verified` instances (`12 / 12` repositories):
 
-| `v0.1.6.0` Single-Binary Sweep (`0`-Engram Cold Boot -> Continuous `.sappneuro`) | Repositories (`N=125` each) | Wave 1 `RESOLVED` | Final (2-Wave) `RESOLVED` | Prior Multi-Binary Series (`2–3` Waves) | `REGRESSION (P2P Fail)` | Unauthorized Test Edits |
-|---|---|---:|---:|---:|---:|---:|
-| **Sweep 1 (`COMPLETE`, Local Pre-Check)** | `django` [0..124] | `33 / 125` (`26.40%`) | **`35 / 125` (`28.00%`, `+2`)** | `35 / 125` (`v0.1.4.1`, 1W) | `6 / 125` (`95.20%` non-reg) | `1` (`django-12741` `TPC`) |
-| **Sweep 2 (`COMPLETE`, Local Pre-Check)** | `django` (106), `pytest` (19) | `36 / 125` (`28.80%`) | **`43 / 125` (`34.40%`, `+7`)** | `41 / 125` (`v0.1.4.1..4`, 3W) | `2 / 125` (`98.40%` non-reg) | **`0`** |
-| **Sweep 3 (`COMPLETE`, Local Pre-Check)** | `sympy` (75), `sphinx` (31), `pylint` (10), `requests` (8), `flask` (1) | **`27 / 125` (`21.60%`, `+50%` vs `15.0`)** | **`31 / 125` (`24.80%`, `+4`)** | `29 / 125` (`v0.1.5.0..1`, 3W) | **`0 / 125` (`100.00%` non-reg)** | **`0`** |
-| **Cumulative `375 / 500` (`Sweeps 1–3`)** | **7 Repositories (`375` Verified)** | **`96 / 375` (`25.60%`)** | **`109 / 375` (`29.07%`, `+4` ahead)** | `105 / 375` (`28.00%`, 3-Wave multi-binary) | **`8 / 375` (`6 -> 2 -> 0` decay)** | **`1 / 375` (`0` in last `250+`)** |
-| **Sweep 4 (`WAVE 1 DONE -> WAVE 2 ACTIVE`)** | `sphinx` (13), `xarray` (22), `seaborn` (2), `matplotlib` (34), `scikit-learn` (32), `astropy` (22) | `61 / 125` patches locked (ungraded during live GPU run) | *Wave 2 in progress (`64` `SCRAM`s queued)* | `38 / 125` (`v0.1.5.5`, 2W) | *Pending official Docker run* | **`0` across `125` W1 + live W2** |
+| `v0.1.6.0` Single-Binary Sweep (`0`-Engram Boot $\rightarrow$ `1.22 MB` `.sappneuro`) | Repositories (`N=125` each) | Wave 1 `RESOLVED` (`Emitted` · `Prec`) | Final 2-Wave `RESOLVED` (`Lift`) | Final `Emitted` (`SCRAM`s · `Prec`) | Archival Series (`2–3` Waves) | `REGRESSION (P2P Fail)` | Test-File Edits |
+|---|---|---:|---:|---:|---:|---:|---:|
+| **Sweep 1 (`COMPLETE`)** | `django` [0..124] | `33 / 125` (`71` · `46.5%`) | **`35 / 125` (`28.00%` · `+2`)** | `84` (`41` · `41.7%`) | `35 / 125` (`v0.1.4.1`, 1W) | `6 / 125` (`95.20%` safe) | `1` (`django-12741` `TPC`) |
+| **Sweep 2 (`COMPLETE`)** | `django` (106), `pytest` (19) | `36 / 125` (`65` · **`55.4%`**) | **`43 / 125` (`34.40%` · `+7`)** | `83` (`42` · `51.8%`) | `41 / 125` (`v0.1.4.1..4`, 3W) | `2 / 125` (`98.40%` safe) | **`0`** |
+| **Sweep 3 (`COMPLETE`)** | `sympy` (75), `sphinx` (31), `pylint` (10), `requests` (8), `flask` (1) | **`27 / 125` (`55` · `49.1%`, `+50%` vs `15.0`)** | **`31 / 125` (`24.80%` · `+4`)** | `68` (`57` · `45.6%`) | `29 / 125` (`v0.1.5.0..1`, 3W) | **`0 / 125` (`100.00%` safe)** | **`0`** |
+| **Sweep 4 (`COMPLETE`)** | `sphinx` (13), `xarray` (22), `seaborn` (2), `matplotlib` (34), `scikit-learn` (32), `astropy` (22) | `33 / 125` (`61` · `54.1%`) | **`38 / 125` (`30.40%` · `+5`)** | `72` (`53` · `52.8%`) | `38 / 125` (`v0.1.5.5`, 2W) | **`1 / 125` (`99.20%` safe)** | **`0`** |
+| **Full `500 / 500` Single-Binary Total** | **All `12 / 12` Repositories (`500` Verified)** | **`129 / 500` (`25.80%` · `252` · `51.2%`)** | **`147 / 500` (`29.40%` · `+18` W2 Lift)** | **`307` (`193` · `47.88%`)** | `143 / 500` (`28.60%`, 3W Multi-Binary) | **`9 / 500` (`98.20%` safe)** | **`1 / 500` (`0` in last `375`)** |
 
-- **Canonical Upstream Princeton Linux Docker Scoring Upon Sweep 4 Completion**: Immediately upon `Sweep 4` Wave 2 completion, the full `500 / 500` single-binary `v0.1.6.0` Wave-1 and Final `.jsonl` prediction files will be scored directly via **Princeton's official upstream Linux Docker harness (`python3 -m swebench.harness.run_evaluation --dataset_name princeton-nlp/SWE-bench_Verified`)**, and those official Docker evaluation JSONs and logs will be committed here as the **primary canonical benchmark record** (replacing local Windows/Py3.12 post-hoc grading as the headline metric).
-- **Candid `v0.1.6.0` Fault Accounting (Logged Live Before Grading Completes)**: While `v0.1.6.0` exceeds the multi-binary series by `+4` solves through `375` instances in fewer waves and collapsed regressions `6 -> 2 -> 0`, our live forensic ledger identified three concrete inefficiencies held frozen until all `500` episodes finish:
-  1. *Permissive Submit Gate & Uncalibrated `[A]/[B]` Decision Probes*: `v0.1.6.0` emitted more candidate patches (`84`, `83`, `68` in Sweeps 1–3), lowering emitted precision (`41.7%`, `51.8%`, `45.6%`) and causing `~8–12` solved-set swaps per sweep.
-  2. *Single Multi-File Test-Path Leak (`django-12741`)*: One multi-file emission in Sweep 1 included a hunk in `tests/`, triggering a `TEST_PATCH_CONFLICT` (`0` solve credit); `0` test-file edits occurred across the subsequent `375+` consecutive episodes.
-  3. *Under-Populated `256`-Bit Neuron Bitplanes (`~34.4%` active `req_mask` utilization)*: Static and live `.sappneuro` inspection showed `7.40` average active bits per `256`-bit neuron and `0` active inhibitory `anti_mask` vetoes—meaning current learning lift is achieved using roughly one-third of allocated subcortical bit capacity.
+- **Per-Repository Single-Binary Solve Rates (`v0.1.6.0`, Frozen 4-Bit `9B` Weights, `0` Gradients)**:
+  - `scikit-learn` **`37.50%`** (`12 / 32`, **`70.59%` precision**, `0` regressions; `+33.3%` over `9 / 32` archival), `requests` **`37.50%`** (`3 / 8`, `0` regressions), `xarray` **`36.36%`** (`8 / 22`, **`61.54%` precision**, `0` regressions), `astropy` **`31.82%`** (`7 / 22`, `1` regression), `pytest` **`31.58%`** (`6 / 19`, `50.00%` precision, `0` regressions), `django` **`31.17%`** (`72 / 231`, `+3` over `69 / 231` archival), `sympy` **`29.33%`** (`22 / 75`, **`59.46%` precision**, `0` regressions; `+2` over `20 / 75` archival), `matplotlib` **`23.53%`** (`8 / 34`, **`57.14%` precision**, `0` regressions), `pylint` **`20.00%`** (`2 / 10`, `0` regressions), `sphinx` **`15.91%`** (`7 / 44`, `0` regressions), `seaborn` `0.00%` (`0 / 2`), `flask` `0.00%` (`0 / 1`).
+- **Verbatim Single-Binary Diffs & Upstream Linux Docker Re-Evaluation**: All `500` Wave-1 and Final unified diffs are published verbatim in `predictions/verified_500_v0_1_6_0_single_binary/predictions_sapp_0_1_6_0_verified_500_wave1.jsonl` (`SHA-256: 7c2b1420...`) and `predictions_sapp_0_1_6_0_verified_500_final.jsonl` (`SHA-256: cf4aa5c7...`). The per-instance JSONs in `grading_reports/verified_500_v0_1_6_0_single_binary/` reflect SAPP's local Windows / Python 3.12 held-out `test_patch` harness, with the upstream Linux Docker (`swebench.harness.run_evaluation`) container evaluation pass staged next to append exact Linux container parity logs (`reports/SAPP_V0_1_6_0_SINGLE_BINARY_500_AUDIT.md`).
+- **Candid `v0.1.6.0` Fault Accounting**:
+  1. *Submit-Gate Calibration vs. Recall Trade-Off*: `v0.1.6.0` emitted `307` patches (`47.88%` Final precision; `51.19%` Wave-1 precision) vs. `256` (`55.86%`) in the archival series—gaining `+39` new solves while swapping `35` prior solves (`+4` net gain in `2` waves vs. `3` waves) due to uncalibrated single-token `lm_head` `[A]/[B]` decision probes.
+  2. *Single Multi-File Test-Path Leak (`django-12741`)*: One multi-file emission in Sweep 1 included a hunk in `tests/`, triggering a `TEST_PATCH_CONFLICT` (`0` solve credit); `0` test-file edits occurred across the subsequent `375` consecutive episodes (`Sweeps 2–4`).
+  3. *Under-Populated `256`-Bit Neuron Bitplanes (`~34.4%` active `req_mask` utilization)*: Static and live `.sappneuro` inspection showed `7.40` average active bits per `256`-bit neuron and `0` active inhibitory `anti_mask` vetoes—meaning the `29.40%` solve rate and `+18` Wave-2 lift were achieved using roughly one-third of allocated subcortical bit capacity.
 
 ---
 
@@ -156,16 +160,29 @@ python scripts/verify_audit_bundle.py
 To independently score SAPP's verbatim unified diffs inside Princeton's upstream Linux Docker evaluation containers without relying on our supplied `grading_reports/`:
 
 ```bash
-# SWE-bench Verified — Complete 500 / 500 Predictions (12 Repositories)
+# SWE-bench Verified — Unconfounded Single-Binary v0.1.6.0 Complete 500 / 500 Predictions (Final 2-Wave & Wave-1)
 python -m swebench.harness.run_evaluation \
-  --dataset_name princeton-nlp/SWE-bench_Verified \
+  --dataset_name SWE-bench/SWE-bench_Verified \
+  --predictions_path predictions/verified_500_v0_1_6_0_single_binary/predictions_sapp_0_1_6_0_verified_500_final.jsonl \
+  --max_workers 4 \
+  --run_id sapp_v0_1_6_0_single_binary_final
+
+python -m swebench.harness.run_evaluation \
+  --dataset_name SWE-bench/SWE-bench_Verified \
+  --predictions_path predictions/verified_500_v0_1_6_0_single_binary/predictions_sapp_0_1_6_0_verified_500_wave1.jsonl \
+  --max_workers 4 \
+  --run_id sapp_v0_1_6_0_single_binary_wave1
+
+# SWE-bench Verified — Archival v0.1.4.1..v0.1.5.5 500 / 500 Predictions
+python -m swebench.harness.run_evaluation \
+  --dataset_name SWE-bench/SWE-bench_Verified \
   --predictions_path predictions/verified_500/merged_sweeps1_4_500_predictions.jsonl \
   --max_workers 4 \
-  --run_id sapp_verified_full_500
+  --run_id sapp_verified_archival_500
 
 # SWE-bench Lite — 118-Instance Multi-Repo Gauntlet Predictions
 python -m swebench.harness.run_evaluation \
-  --dataset_name princeton-nlp/SWE-bench_Lite \
+  --dataset_name SWE-bench/SWE-bench_Lite \
   --predictions_path predictions/gauntlet_118/sapp_v0_1_2_9_merged_118_predictions.jsonl \
   --max_workers 4 \
   --run_id sapp_v0_1_2_9_118gauntlet
@@ -253,7 +270,10 @@ flowchart LR
 
 ## Repository Directory Map
 
-- `reports/SAPP_VERIFIED_500_FULL_GAUNTLET_AUDIT.md` — Complete `500 / 500` (`12`-repository) `SWE-bench Verified` empirical, methodological & failure-mode audit (`143 / 500` = `28.60%` `RESOLVED` on local Py3.12 post-hoc harness; `495 / 500` = `99.00%` Non-Regression Verdict Safety).
+- `reports/SAPP_V0_1_6_0_SINGLE_BINARY_500_AUDIT.md` & `reports/v0_1_6_0_single_binary_wave1_to_wave2_unlocks.csv` — **Primary Unconfounded Single-Binary `v0.1.6.0` `500 / 500` Technical Audit & `248`-row `Wave 1 SCRAM -> Wave 2` Unlock Ledger** (`129 / 500` = `25.80%` W1 $\rightarrow$ `147 / 500` = `29.40%` Final, `+18` zero-oracle Wave-2 solves, `491 / 500` = `98.20%` Non-Regression).
+- `predictions/verified_500_v0_1_6_0_single_binary/` & `grading_reports/verified_500_v0_1_6_0_single_binary/` — Verbatim `v0.1.6.0` single-binary unified git diffs (`sweep1..4` Wave-1 & Final, `predictions_sapp_0_1_6_0_verified_500_wave1.jsonl`, and `predictions_sapp_0_1_6_0_verified_500_final.jsonl`) + per-instance held-out `F2P`/`P2P` JSON reports and `rollup_sapp_0_1_6_0_verified_500.json`.
+- `manifests/frozen_v0_1_6_0_provenance_manifest.json` — Pre-run `SHA-256` cryptographic hash-lock manifest for `swe_bench_0_1_6_0.exe` (`49b38d51...`), `Qwen3.5-9B-Q4_K_M.gguf` (`cd76ec20...`), and all four blind `125`-issue splits.
+- `reports/SAPP_VERIFIED_500_FULL_GAUNTLET_AUDIT.md` — Archival `v0.1.4.1–v0.1.5.5` `500 / 500` (`12`-repository) `SWE-bench Verified` empirical, methodological & failure-mode audit (`143 / 500` = `28.60%` `RESOLVED`; `495 / 500` = `99.00%` Non-Regression Verdict Safety).
 - `reports/sweep4_experience_wheel_wave1_to_wave2_unlocks.csv` — `65`-row Sweep 4 `Wave 1 SCRAM -> Wave 2` zero-oracle unlock & held-out verdict ledger (`34 -> 38` `RESOLVED`, `0` `REGRESSION (P2P Fail)` verdicts).
 - `reports/SAPP_VERIFIED_375_AND_SWEEP4_LIVE_AUDIT.md` & `reports/sweep3_experience_wheel_wave1_to_wave3_unlocks.csv` — Archival `Sweeps 1–3` (`375 / 500`) milestone audit & `97`-row Sweep 3 unlock ledger (`+61.11%` relative lift, `0` `REGRESSION (P2P Fail)` verdicts).
 - `reports/SAPP_VERIFIED_250_EXPERIENCE_WHEEL_AUDIT.md`, `reports/sapp_verified_250_connectome_provenance.csv`, `reports/sweep2_experience_wheel_wave1_to_wave2_unlocks.csv`, `reports/sweep2_experience_wheel_wave2_to_wave3_unlocks.csv` — Archival `Sweeps 1–2` (`250 / 500`) milestone audit & unlock ledgers (`+46.43%` relative lift).
