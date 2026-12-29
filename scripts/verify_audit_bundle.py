@@ -554,11 +554,83 @@ def main():
     with open(os.path.join(ROOT, "reports", "v0_1_6_0_single_binary_wave1_to_wave2_unlocks.csv"), encoding="utf-8") as f:
         u_rows = list(csv.DictReader(f))
     assert_eq("v0.1.6.0 W1 SCRAM unlock CSV rows", len(u_rows), 248)
-    assert_eq("v0.1.6.0 W2 CSV unlocked & resolved counts", (sum(1 for r in u_rows if r["wave2_unlocked"] == "YES"), sum(1 for r in u_rows if r["held_out_resolved"] == "TRUE")), (55, 18))
+    assert_eq(
+        "v0.1.6.0 W2 CSV unlocked, Official Docker resolved & Local resolved counts",
+        (
+            sum(1 for r in u_rows if r["wave2_unlocked"] == "YES"),
+            sum(1 for r in u_rows if r["official_docker_resolved"] == "TRUE"),
+            sum(1 for r in u_rows if r["local_py312_resolved"] == "TRUE"),
+        ),
+        (55, 19, 18),
+    )
+
+    # 4E. Verify Canonical Upstream Princeton Linux Docker (swebench 5.0.2) 500/500 Evaluation Reports
+    off_dir = os.path.join(ROOT, "grading_reports", "official_princeton_docker_v0_1_6_0")
+    off_w1 = json.loads(
+        open(os.path.join(off_dir, "sapp-0.1.6.0__Qwen3.5-9B-Q4_K_M.sapp_v0_1_6_0_single_binary_wave1.json"), encoding="utf-8").read()
+    )
+    off_fn = json.loads(
+        open(os.path.join(off_dir, "sapp-0.1.6.0__Qwen3.5-9B-Q4_K_M.sapp_v0_1_6_0_single_binary_final.json"), encoding="utf-8").read()
+    )
+    off_307 = json.loads(
+        open(os.path.join(off_dir, "official_swebench_per_instance_307_reports.json"), encoding="utf-8").read()
+    )
+    assert_eq(
+        "Official Docker W1 totals (total, submitted, completed, empty, errors, resolved)",
+        (
+            off_w1["total_instances"],
+            off_w1["submitted_instances"],
+            off_w1["completed_instances"],
+            off_w1["empty_patch_instances"],
+            off_w1["error_instances"],
+            off_w1["resolved_instances"],
+        ),
+        (500, 500, 252, 248, 0, 126),
+    )
+    assert_eq(
+        "Official Docker Final totals (total, submitted, completed, empty, errors, resolved)",
+        (
+            off_fn["total_instances"],
+            off_fn["submitted_instances"],
+            off_fn["completed_instances"],
+            off_fn["empty_patch_instances"],
+            off_fn["error_instances"],
+            off_fn["resolved_instances"],
+        ),
+        (500, 500, 307, 193, 0, 145),
+    )
+    assert_eq("Official Docker per-instance bundle count", len(off_307["reports"]), 307)
+    off_w1_res_set = set(off_w1["resolved_ids"])
+    off_fn_res_set = set(off_fn["resolved_ids"])
+    assert_eq("Official Docker W1 subset of Final (byte-lock consistency)", len(off_w1_res_set - off_fn_res_set), 0)
+    assert_eq("Official Docker W2 Zero-Oracle Unlock Solves", len(off_fn_res_set - off_w1_res_set), 19)
+    per_inst_res_set = {iid for iid, rep in off_307["reports"].items() if rep.get("resolved")}
+    assert_eq("Official Docker summary vs 307 per-instance resolved match", per_inst_res_set, off_fn_res_set)
+
+    off_reg_cnt = 0
+    off_strict_p2p_fails = 0
+    for iid, rep in off_307["reports"].items():
+        if not rep.get("patch_successfully_applied", True):
+            off_strict_p2p_fails += 1
+            continue
+        ts = rep.get("tests_status", {})
+        f2p = ts.get("FAIL_TO_PASS", {})
+        p2p = ts.get("PASS_TO_PASS", {})
+        f2p_ok = len(f2p.get("failure", [])) == 0 and len(f2p.get("success", [])) > 0
+        p2p_ok = len(p2p.get("failure", [])) == 0
+        if not p2p_ok:
+            off_strict_p2p_fails += 1
+            if f2p_ok and not rep.get("resolved", False):
+                off_reg_cnt += 1
+    assert_eq("Official Docker Strict P2P & Non-Regression counts", (500 - off_strict_p2p_fails, 500 - off_reg_cnt), (454, 486))
 
     print(
-        f"[PASS] SINGLE-BINARY v0.1.6.0  : W1 {sb_w1_res_sum}/500 ({sb_w1_res_sum/5.0:.2f}%) -> Final {sb_fn_res_sum}/500 ({sb_fn_res_sum/5.0:.2f}%) "
-        f"[+18 Zero-Oracle W2 Lift, 2 Waves, 0-Engram Start] | Non-Reg: {500-sb_reg_sum}/500 ({(500-sb_reg_sum)/5.0:.2f}%)"
+        f"[PASS] SINGLE-BINARY (LOCAL PY): W1 {sb_w1_res_sum}/500 ({sb_w1_res_sum/5.0:.2f}%) -> Final {sb_fn_res_sum}/500 ({sb_fn_res_sum/5.0:.2f}%) "
+        f"[+18 W2 Lift] | Non-Reg: {500-sb_reg_sum}/500 ({(500-sb_reg_sum)/5.0:.2f}%)"
+    )
+    print(
+        f"[PASS] OFFICIAL PRINCETON DOCK : W1 126/500 (25.20%) -> Final 145/500 (29.00%) "
+        f"[+19 Zero-Oracle W2 Lift = +15.08%, 0 Errors] | Strict P2P: 454/500 (90.80%) | Non-Reg: 486/500 (97.20%)"
     )
 
     # 5. Zero-Proprietary-Source & Local-Path Privacy Boundary Check
