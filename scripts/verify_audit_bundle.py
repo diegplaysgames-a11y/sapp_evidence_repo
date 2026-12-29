@@ -633,6 +633,63 @@ def main():
         f"[+19 Zero-Oracle W2 Lift = +15.08%, 0 Errors] | Strict P2P: 454/500 (90.80%) | Non-Reg: 486/500 (97.20%)"
     )
 
+    # 4F. Verify Tandem Murmur3 Spinal + 4-Compartment VSA Robotics Simulation Benchmark (72 Rollouts + 3 URDF Audits + SWE Co-Residency)
+    rob_path = os.path.join(
+        ROOT,
+        "grading_reports",
+        "robotics_tandem_v0_1_7_5",
+        "robotics_multiwave_perturbation_report.json",
+    )
+    rob_obj = json.loads(open(rob_path, encoding="utf-8").read())
+    rob_pb = rob_obj["primary_benchmark"]
+    assert_eq(
+        "Robotics Tandem Benchmark invariants (gradients, network, per_wave, waves, total_eps, catastrophic)",
+        (
+            rob_pb["gpu_weight_gradients_computed"],
+            rob_pb["outbound_network_calls"],
+            rob_pb["episodes_per_wave"],
+            rob_pb["total_waves"],
+            rob_pb["total_episodes_executed"],
+            rob_pb["catastrophic_collisions_all_waves"],
+            len(rob_pb["episodes"]),
+            len(rob_pb["learned_vsa_engrams"]),
+            len(rob_pb["urdf_design_audits"]),
+        ),
+        (0, 0, 24, 3, 72, 0, 72, 6, 3),
+    )
+    rob_waves = rob_pb["waves"]
+    assert_eq(
+        "Robotics 3-Wave solve counts (W1 -> W2 -> W3)",
+        (
+            rob_waves[0]["episodes_solved"],
+            rob_waves[1]["episodes_solved"],
+            rob_waves[2]["episodes_solved"],
+        ),
+        (6, 23, 24),
+    )
+    assert_eq(
+        "Robotics URDF readiness verdicts",
+        [a["verdict"] for a in rob_pb["urdf_design_audits"]],
+        ["SAPP_READY", "SAPP_READY", "DESIGN_DEFICIT"],
+    )
+    rob_co = rob_obj["cross_domain_swe_coresidency"]
+    assert_eq(
+        "Robotics SWE-bench 304->310 Connectome Co-Residency",
+        (
+            rob_co["pre_robotics_autonomic_engrams"],
+            rob_co["post_robotics_autonomic_engrams"],
+            rob_co["zero_software_column_eviction_verified"],
+            rob_co["co_resident_catastrophic_collisions"],
+            rob_co["co_resident_wave3_solve_pct"],
+        ),
+        (304, 310, True, 0, 100.0),
+    )
+    print(
+        f"[PASS] ROBOTICS TANDEM SPINE   : W1 6/24 (25.00%) -> W2 23/24 (95.83%) -> W3 24/24 (100.00%, 4.00x) | "
+        f"0/72 Catastrophic Collisions ({rob_waves[0]['mean_spinal_reflex_us']:.2f}us mean / {rob_waves[0]['p99_spinal_reflex_us']:.2f}us p99) | "
+        f"SWE Co-Residency 304->310 Engrams (0 Evictions)"
+    )
+
     # 5. Zero-Proprietary-Source & Local-Path Privacy Boundary Check
     blocked_exts = {".rs", ".exe", ".dll", ".pdb", ".sappneuro", ".gguf"}
     prohibited_phrases = ("faster-than-human", "superintelligence", "gaming pc")
