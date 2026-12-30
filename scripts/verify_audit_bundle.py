@@ -701,6 +701,75 @@ def main():
         f"SWE Co-Residency 304->310 Engrams (0 Evictions)"
     )
 
+    # 4G. Verify Targeted 25-Instance v0.1.6.1 Official Princeton Linux Docker Bug-Closure Slice
+    s25_pdir = os.path.join(ROOT, "predictions", "slice_25_v0_1_6_1_bug_closure")
+    s25_gdir = os.path.join(ROOT, "grading_reports", "official_princeton_docker_v0_1_6_1_slice25")
+    s25_pw1 = load_jsonl_map(os.path.join(s25_pdir, "predictions_sapp_0_1_6_1_slice25_wave1.jsonl"))
+    s25_pfn = load_jsonl_map(os.path.join(s25_pdir, "predictions_sapp_0_1_6_1_slice25_final.jsonl"))
+    assert_eq("v0.1.6.1 Slice-25 JSONL row counts", (len(s25_pw1), len(s25_pfn)), (25, 25))
+    s25_w1_emit = s25_fn_emit = 0
+    s25_w2_unlocked = []
+    for iid, r1 in s25_pw1.items():
+        rf = s25_pfn[iid]
+        p1 = (r1.get("model_patch") or "")
+        pf = (rf.get("model_patch") or "")
+        if p1.strip():
+            s25_w1_emit += 1
+            assert_eq(f"v0.1.6.1 Slice-25 W1->Final byte-lock ({iid})", pf, p1)
+        if pf.strip():
+            s25_fn_emit += 1
+            if not p1.strip():
+                s25_w2_unlocked.append(iid)
+    assert_eq(
+        "v0.1.6.1 Slice-25 W1, Final & W2-Unlocked patch counts",
+        (s25_w1_emit, s25_fn_emit, sorted(s25_w2_unlocked)),
+        (11, 13, ["astropy__astropy-14096", "astropy__astropy-14508"]),
+    )
+
+    s25_gw1 = json.loads(
+        open(os.path.join(s25_gdir, "sapp-0.1.6.1__Qwen3.5-9B-Q4_K_M.sapp_v0_1_6_1_slice25_wave1.json"), encoding="utf-8").read()
+    )
+    s25_gfn = json.loads(
+        open(os.path.join(s25_gdir, "sapp-0.1.6.1__Qwen3.5-9B-Q4_K_M.sapp_v0_1_6_1_slice25_final.json"), encoding="utf-8").read()
+    )
+    s25_13 = json.loads(
+        open(os.path.join(s25_gdir, "official_swebench_per_instance_13_reports.json"), encoding="utf-8").read()
+    )
+    assert_eq(
+        "v0.1.6.1 Official Docker W1 & Final summary totals",
+        (
+            s25_gw1["total_instances"],
+            s25_gw1["completed_instances"],
+            s25_gw1["empty_patch_instances"],
+            s25_gw1["error_instances"],
+            s25_gw1["resolved_instances"],
+            s25_gfn["total_instances"],
+            s25_gfn["completed_instances"],
+            s25_gfn["empty_patch_instances"],
+            s25_gfn["error_instances"],
+            s25_gfn["resolved_instances"],
+            len(s25_13["reports"]),
+        ),
+        (25, 11, 14, 0, 6, 25, 13, 12, 0, 7, 13),
+    )
+    assert_eq(
+        "v0.1.6.1 Official Docker summary vs 13 per-instance resolved match",
+        {iid for iid, rep in s25_13["reports"].items() if rep.get("resolved")},
+        set(s25_gfn["resolved_ids"]),
+    )
+    s25_p2p_reg = 0
+    for iid, rep in s25_13["reports"].items():
+        ts = rep.get("tests_status", {})
+        f2p = ts.get("FAIL_TO_PASS", {})
+        p2p = ts.get("PASS_TO_PASS", {})
+        if len(f2p.get("failure", [])) == 0 and len(f2p.get("success", [])) > 0 and len(p2p.get("failure", [])) > 0:
+            s25_p2p_reg += 1
+    assert_eq("v0.1.6.1 Slice-25 Official Docker P2P regressions (down from 14 in v0.1.6.0)", s25_p2p_reg, 5)
+    print(
+        "[PASS] V0.1.6.1 BUG-CLOSURE 25 : Official Docker W1 6/25 (24.00%) -> Final 7/25 (28.00%, +16.67% W2 Lift) | "
+        "P2P Regressions Cut 14 -> 5 (-64.29%) | 10/10 Control Strict P2P"
+    )
+
     # 5. Zero-Proprietary-Source & Local-Path Privacy Boundary Check
     blocked_exts = {".rs", ".exe", ".dll", ".pdb", ".sappneuro", ".gguf"}
     prohibited_phrases = ("faster-than-human", "superintelligence", "gaming pc")

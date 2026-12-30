@@ -174,6 +174,13 @@
       "byte_size": 1252289,
       "sha256": "f2b1c77e9b0a7356e45f61c30ae14cdedf7969d966ba25f081c51f61855c49f9",
       "description": "v0.1.6.0 Single-Binary Final 500/500 Connectome After Sweep 4 Wave 2 (38/125 = 30.40% RESOLVED, +5 W2 lift, scikit-learn 12/32 = 37.50% @ 70.6% precision; Full Single-Binary 500/500: 129/500 W1 -> 147/500 = 29.40% Final [+18 zero-oracle W2 lift], 491/500 = 98.20% Non-Reg) (Hot Band-C=12, Cold-Vault=47, Header CRC 0xe4dec4ee)"
+    },
+    {
+      "stage": "v0_1_6_1_bug_closure_slice25_final",
+      "checkpoint_id": "sapp_cortical_ring_0_1_6_1_slice25_live",
+      "byte_size": 790026,
+      "sha256": "5cee0f36898d797afc1987d6f8fb31f079d4b2fffb2711771af23ff503646313",
+      "description": "v0.1.6.1 Adversarial 25-Instance Bug-Closure Validation Connectome (0-engram cold start -> 13 engrams, 199,219 lateral STDP updates, Ring CRC 0xfe35efc9 -> 0xbf9f12c6; Official Princeton Docker 6/25 W1 -> 7/25 Final RESOLVED [+16.67% W2 lift], cutting historical Stratum-A P2P regressions 14 -> 5 [-64.29%] with 10/10 Strict P2P on controls)"
     }
   ]
 }
