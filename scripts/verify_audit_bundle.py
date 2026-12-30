@@ -684,6 +684,17 @@ def main():
         ),
         (304, 310, True, 0, 100.0),
     )
+    rob_md_path = os.path.join(ROOT, "reports", "SAPP_ROBOTICS_TANDEM_SPINE_BENCHMARK.md")
+    rob_md_txt = open(rob_md_path, encoding="utf-8").read()
+    for w_obj in rob_waves:
+        w_idx = w_obj["wave_index"]
+        expected_lat_cell = f"`{w_obj['mean_spinal_reflex_us']:.3f}` / `{w_obj['p99_spinal_reflex_us']:.3f} µs`"
+        expected_swap_cell = f"`{w_obj['mean_cartridge_swap_us']:.3f} µs`"
+        assert_eq(
+            f"Robotics Markdown vs JSON Wave-{w_idx} latency parity ({expected_lat_cell}, {expected_swap_cell})",
+            (expected_lat_cell in rob_md_txt, expected_swap_cell in rob_md_txt),
+            (True, True),
+        )
     print(
         f"[PASS] ROBOTICS TANDEM SPINE   : W1 6/24 (25.00%) -> W2 23/24 (95.83%) -> W3 24/24 (100.00%, 4.00x) | "
         f"0/72 Catastrophic Collisions ({rob_waves[0]['mean_spinal_reflex_us']:.2f}us mean / {rob_waves[0]['p99_spinal_reflex_us']:.2f}us p99) | "

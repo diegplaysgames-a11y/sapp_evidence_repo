@@ -39,7 +39,7 @@ Artifact: `grading_reports/robotics_tandem_v0_1_7_5/robotics_multiwave_perturbat
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | **Wave 1 (Cold Zero-Shot)** | `0 -> 6` (minted post-ep) | **`6 / 24` (`25.00%`)** | **`0 / 24`** | `13` | `40.73 mm` | `18.63 N` | `2.318` / `4.600 µs` | `0.983 µs` | `0xfe35efc9 -> 0x920ff70c` |
 | **Wave 2 (1st VSA Recall)** | `6` | **`23 / 24` (`95.83%`, `+70.83 pp`)** | **`0 / 24`** | `3` (pre-impact halts) | `7.76 mm` | `9.41 N` | `2.010` / `3.300 µs` | `0.955 µs` | `0xf88d45a1` / `0xb8960cd014a9f82f` |
-| **Wave 3 (Refined VSA)** | `6` (integral CoM refined) | **`24 / 24` (`100.00%`, `4.00x`)** | **`0 / 24`** | `3` (pre-impact halts) | **`7.19 mm` (`-82.35%`)** | **`9.41 N` (`-49.49%`)** | `2.004` / `3.200 µs` | `0.941 µs` | `0xf88d45a1` / `0x78547f8ceb3d6b2f` |
+| **Wave 3 (Refined VSA)** | `6` (integral CoM refined) | **`24 / 24` (`100.00%`, `4.00x`)** | **`0 / 24`** | `3` (pre-impact halts) | **`7.19 mm` (`-82.35%`)** | **`9.41 N` (`-49.49%`)** | `2.072` / `3.500 µs` | `0.945 µs` | `0xf88d45a1` / `0x78547f8ceb3d6b2f` |
 
 ### Per-Suite Failure-to-Adaptation Breakdown (`4` Geometric / Physical Variations per Suite)
 
