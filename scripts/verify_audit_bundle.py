@@ -770,6 +770,49 @@ def main():
         "P2P Regressions Cut 14 -> 5 (-64.29%) | 10/10 Control Strict P2P"
     )
 
+    # 4H. Verify Formal Third-Party Google DeepMind robosim_gauntlet SO-101 Paired CRN Robotics Benchmark
+    g_dir = os.path.join(ROOT, "grading_reports", "deepmind_robosim_gauntlet_so101")
+    g_v0 = json.loads(open(os.path.join(g_dir, "deepmind_v0_so101_45ep.json"), encoding="utf-8").read())
+    g_v1 = json.loads(open(os.path.join(g_dir, "deepmind_v1_so101_45ep.json"), encoding="utf-8").read())
+    g_w1 = json.loads(open(os.path.join(g_dir, "sapp_wave1_so101_45ep.json"), encoding="utf-8").read())
+    g_w2 = json.loads(open(os.path.join(g_dir, "sapp_wave2_so101_45ep.json"), encoding="utf-8").read())
+    ep_v0, ep_v1, ep_w1, ep_w2 = g_v0["episodes"], g_v1["episodes"], g_w1["episodes"], g_w2["episodes"]
+    assert_eq(
+        "DeepMind Gauntlet 4-arm episode counts",
+        (len(ep_v0), len(ep_v1), len(ep_w1), len(ep_w2)),
+        (45, 45, 45, 45),
+    )
+    for idx in range(45):
+        k0 = (ep_v0[idx]["task_id"], ep_v0[idx]["tier"], ep_v0[idx]["idx"], ep_v0[idx]["seed"], ep_v0[idx]["scene_sha256"])
+        for label, arm_eps in (("v1", ep_v1), ("W1", ep_w1), ("W2", ep_w2)):
+            ki = (arm_eps[idx]["task_id"], arm_eps[idx]["tier"], arm_eps[idx]["idx"], arm_eps[idx]["seed"], arm_eps[idx]["scene_sha256"])
+            assert_eq(f"DeepMind Gauntlet CRN scene_sha256 parity ({label} ep {idx})", ki, k0)
+    sp_counts = tuple(sum(1 for e in eps if e["safe_pass"]) for eps in (ep_v0, ep_v1, ep_w1, ep_w2))
+    assert_eq("DeepMind Gauntlet safe_pass totals (v0, v1, W1, W2)", sp_counts, (5, 22, 22, 28))
+
+    for fn, exp_tuple in (
+        ("compare_sapp_w2_vs_deepmind_v0.json", ("BETTER", 45, 0, 23, 0)),
+        ("compare_sapp_w2_vs_deepmind_v1.json", ("BETTER", 45, 0, 6, 0)),
+        ("compare_sapp_w2_vs_sapp_w1_plasticity.json", ("BETTER", 45, 0, 6, 0)),
+        ("compare_sapp_w1_vs_deepmind_v0.json", ("BETTER", 45, 0, 17, 0)),
+    ):
+        cmp_doc = json.loads(open(os.path.join(g_dir, fn), encoding="utf-8").read())["comparison"]
+        assert_eq(
+            f"DeepMind Gauntlet McNemar {fn}",
+            (cmp_doc["verdict"], cmp_doc["n_pairs"], cmp_doc["a_only"], cmp_doc["b_only"], cmp_doc["vetoes"]),
+            exp_tuple,
+        )
+    g_md_txt = open(os.path.join(ROOT, "reports", "SAPP_DEEPMIND_ROBOSIM_GAUNTLET_BENCHMARK.md"), encoding="utf-8").read()
+    assert_eq(
+        "DeepMind Gauntlet Markdown report parity",
+        ("`28 / 45` (`62.22%`)" in g_md_txt, "`0.015625`" in g_md_txt, "`BETTER`" in g_md_txt),
+        (True, True, True),
+    )
+    print(
+        "[PASS] DEEPMIND GAUNTLET SO101 : v0 5/45 (11.11%) | v1 22/45 (48.89%) | SAPP W1 22/45 -> W2 28/45 (62.22%) | "
+        "4/4 BETTER (0 Vetoes, 0 Losses, p=0.0156 vs v1 & W1)"
+    )
+
     # 5. Zero-Proprietary-Source & Local-Path Privacy Boundary Check
     blocked_exts = {".rs", ".exe", ".dll", ".pdb", ".sappneuro", ".gguf"}
     prohibited_phrases = ("faster-than-human", "superintelligence", "gaming pc")

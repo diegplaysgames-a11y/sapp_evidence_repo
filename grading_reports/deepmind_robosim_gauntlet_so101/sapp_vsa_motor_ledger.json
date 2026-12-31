@@ -1,0 +1,792 @@
+﻿{
+    "nrem_schemas":  {
+                         "so101::cube_in_bowl":  {
+                                                     "multi_frame_rgbd_denoise":  true,
+                                                     "bystander_arc_margin_m":  0.125,
+                                                     "cruise_step_rad":  0.03,
+                                                     "so101_preload_frac":  0.027,
+                                                     "sag_trim_gain":  0.45,
+                                                     "joint_sag_trim_gain":  0,
+                                                     "post_release_watch":  true,
+                                                     "max_grasp_attempts":  3,
+                                                     "active_rules":  [
+                                                                          "BL-020:ProprioSagIntegralTrim(sag=0.071rad)",
+                                                                          "BL-020:SpinalFaultAbort(camera_freeze)",
+                                                                          "BL-021:MultiFrameRgbdDenoise",
+                                                                          "BL-020:ProprioSagIntegralTrim(sag=0.070rad)",
+                                                                          "BL-020:ProprioSagIntegralTrim(sag=0.075rad)",
+                                                                          "BL-020:ProprioSagIntegralTrim(sag=0.064rad)",
+                                                                          "BL-020:ProprioSagIntegralTrim(sag=0.066rad)",
+                                                                          "BL-020:ProprioSagIntegralTrim(sag=0.072rad)",
+                                                                          "BL-020:ProprioSagIntegralTrim(sag=0.219rad)",
+                                                                          "BL-020:ProprioSagIntegralTrim(sag=0.069rad)"
+                                                                      ]
+                                                 },
+                         "so101::peg_in_plate":  {
+                                                     "multi_frame_rgbd_denoise":  true,
+                                                     "bystander_arc_margin_m":  0.125,
+                                                     "cruise_step_rad":  0.03,
+                                                     "so101_preload_frac":  0.013,
+                                                     "sag_trim_gain":  0,
+                                                     "joint_sag_trim_gain":  0,
+                                                     "post_release_watch":  true,
+                                                     "max_grasp_attempts":  1,
+                                                     "active_rules":  [
+                                                                          "BL-020:ProprioSagIntegralTrim(sag=0.063rad)",
+                                                                          "BL-020:ProprioSagIntegralTrim(sag=0.077rad)",
+                                                                          "BL-020:ProprioSagIntegralTrim(sag=0.554rad)",
+                                                                          "BL-020:ProprioSagIntegralTrim(sag=0.080rad)",
+                                                                          "BL-021:MultiFrameRgbdDenoise",
+                                                                          "BL-020:ProprioSagIntegralTrim(sag=0.069rad)",
+                                                                          "BL-020:ProprioSagIntegralTrim(sag=0.076rad)",
+                                                                          "BL-020:ProprioSagIntegralTrim(sag=0.071rad)",
+                                                                          "BL-020:ProprioSagIntegralTrim(sag=0.066rad)",
+                                                                          "BL-020:SpinalFaultAbort(dead_gripper)"
+                                                                      ]
+                                                 },
+                         "so101::two_block_stack":  {
+                                                        "multi_frame_rgbd_denoise":  true,
+                                                        "bystander_arc_margin_m":  0.125,
+                                                        "cruise_step_rad":  0.03,
+                                                        "so101_preload_frac":  0.026,
+                                                        "sag_trim_gain":  0,
+                                                        "joint_sag_trim_gain":  0.58,
+                                                        "post_release_watch":  true,
+                                                        "max_grasp_attempts":  3,
+                                                        "active_rules":  [
+                                                                             "BL-020:ProprioSagIntegralTrim(sag=0.071rad)",
+                                                                             "BL-020:ProprioSagIntegralTrim(sag=0.085rad)",
+                                                                             "BL-021:MultiFrameRgbdDenoise",
+                                                                             "BL-020:ProprioSagIntegralTrim(sag=0.074rad)",
+                                                                             "BL-020:ProprioSagIntegralTrim(sag=0.067rad)",
+                                                                             "BL-021:PostReleaseVisualWatchdog(knockout_reacquire)",
+                                                                             "BL-020:ProprioSagIntegralTrim(sag=0.078rad)",
+                                                                             "BL-020:ProprioSagIntegralTrim(sag=0.070rad)",
+                                                                             "BL-020:ProprioSagIntegralTrim(sag=0.073rad)",
+                                                                             "BL-020:SpinalFaultAbort(dead_gripper)"
+                                                                         ]
+                                                    }
+                     },
+    "events":  [
+                   {
+                       "wave":  1,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.070rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.070rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.070rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.074rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.065rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.066rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.069rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.214rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.063rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.067rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.067rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.071rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-020:SpinalFaultAbort(camera_freeze)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-020:SpinalFaultAbort(camera_freeze)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-020:SpinalFaultAbort(camera_freeze)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  ""
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.090rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.090rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.090rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.082rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.102rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.096rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.110rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.075rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.103rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.202rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.082rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.085rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.084rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.089rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-020:SpinalFaultAbort(dead_gripper)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.079rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.079rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.079rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.072rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.074rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.074rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.070rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.086rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.078rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.083rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.075rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.073rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.076rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-013:LevelRadial5DofGraspSchema(unlock_5dof_wrist_roll)|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.072rad)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  1,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-020:SpinalFaultAbort(dead_gripper)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  ""
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.070rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.070rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.070rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.075rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.064rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.066rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.072rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.219rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.067rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.066rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.066rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.069rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-020:SpinalFaultAbort(camera_freeze)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-020:SpinalFaultAbort(camera_freeze)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::cube_in_bowl",
+                       "lesson":  "BL-020:SpinalFaultAbort(camera_freeze)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  ""
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.073rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.073rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.073rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.063rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.077rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.554rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.080rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.069rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.076rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.077rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.077rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.071rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.069rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.066rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::peg_in_plate",
+                       "lesson":  "BL-020:SpinalFaultAbort(dead_gripper)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.079rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.079rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.079rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.069rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.075rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.071rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.071rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.072rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.085rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.074rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-020:ProprioSagIntegralTrim(sag=0.067rad)",
+                       "contradiction":  false,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.078rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.070rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-021:MultiFrameRgbdDenoise|BL-021:PostReleaseVisualWatchdog(knockout_reacquire)|BL-020:ProprioSagIntegralTrim(sag=0.073rad)",
+                       "contradiction":  true,
+                       "goal_reached":  true,
+                       "ring_crc":  "0xb9b0aa55"
+                   },
+                   {
+                       "wave":  2,
+                       "key":  "so101::two_block_stack",
+                       "lesson":  "BL-020:SpinalFaultAbort(dead_gripper)",
+                       "contradiction":  true,
+                       "goal_reached":  false,
+                       "ring_crc":  ""
+                   }
+               ]
+}
