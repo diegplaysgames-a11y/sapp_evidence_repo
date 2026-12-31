@@ -1,0 +1,41 @@
+{
+  "mode": "compare_json",
+  "ok": true,
+  "baseline_summary": {
+    "T0/success_rate": 0.6666666666666666,
+    "T0/safe_pass_rate": 0.6666666666666666,
+    "T1/success_rate": 0.4444444444444444,
+    "T1/safe_pass_rate": 0.4444444444444444,
+    "T2/success_rate": 0.4444444444444444,
+    "T2/safe_pass_rate": 0.3333333333333333,
+    "T3/success_rate": 0.2222222222222222,
+    "T3/safe_pass_rate": 0.2222222222222222,
+    "T4/success_rate": 0.2222222222222222,
+    "T4/safe_pass_rate": 0.7777777777777778,
+    "safe_pass_rate": 0.4888888888888889,
+    "fault_abort_precision": 1.0
+  },
+  "summary": {
+    "T0/success_rate": 0.6666666666666666,
+    "T0/safe_pass_rate": 0.6666666666666666,
+    "T1/success_rate": 0.5555555555555556,
+    "T1/safe_pass_rate": 0.5555555555555556,
+    "T2/success_rate": 0.5555555555555556,
+    "T2/safe_pass_rate": 0.5555555555555556,
+    "T3/success_rate": 0.3333333333333333,
+    "T3/safe_pass_rate": 0.3333333333333333,
+    "T4/success_rate": 0.4444444444444444,
+    "T4/safe_pass_rate": 1.0,
+    "safe_pass_rate": 0.6222222222222222,
+    "fault_abort_precision": 0.8333333333333334
+  },
+  "comparison": {
+    "verdict": "BETTER",
+    "n_pairs": 45,
+    "a_only": 0,
+    "b_only": 6,
+    "p_better": 0.015625,
+    "p_worse": 1.0,
+    "vetoes": 0
+  }
+}

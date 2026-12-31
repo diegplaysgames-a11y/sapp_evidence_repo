@@ -1,0 +1,35 @@
+﻿{
+    "apical_error_vec_u8":  2,
+    "autonomic_engrams":  310,
+    "cold_vault_columns":  47,
+    "hot_columns":  16,
+    "kernel_stage":  "alpha-16.1",
+    "kernel_version":  "0.1.6.1",
+    "neuromodulator_bus":  {
+                               "acetylcholine_q7":  88,
+                               "active_chord_k":  1,
+                               "active_column":  "AdversarialFalsifier",
+                               "active_motor_schema":  "Python",
+                               "chord_mask":  1,
+                               "compiled_chord_policy":  0,
+                               "dopamine_q7":  -76,
+                               "muscle_memory_fast_path":  false,
+                               "norepinephrine_q7":  76,
+                               "striatal_no_go_hold":  false,
+                               "surprise_q7":  112,
+                               "winning_vesicle_q7":  128
+                           },
+    "ok":  true,
+    "ring_crc":  "0xb9b0aa55",
+    "spinal_nervous_bridge":  {
+                                  "active_cartridge_id":  "CART_ROBOTICS_OBSTACLE_CLAMP",
+                                  "domain":  "KSP_AEROSPACE_GNC_ABORT",
+                                  "learned_vsa_engrams":  0,
+                                  "max_observed_reflex_ns":  405600,
+                                  "parameter_murmur3_hex":  "0xc775e203f42290f5",
+                                  "persistence_wal_head_hex":  "0x8f9cefb7015a3922",
+                                  "total_hot_swaps":  1,
+                                  "total_spinal_interceptions":  653,
+                                  "total_ticks_evaluated":  654
+                              }
+}
