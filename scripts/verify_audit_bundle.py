@@ -813,6 +813,107 @@ def main():
         "4/4 BETTER (0 Vetoes, 0 Losses, p=0.0156 vs v1 & W1)"
     )
 
+    # 4I. Verify Controlled Single-Binary 50-Issue SWE-bench Verified A/B Architecture Ablation (Naked 9B vs Full SAPP v0.1.6.1)
+    ab_pdir = os.path.join(ROOT, "predictions", "ablation_50_v0_1_6_1_architecture_ab")
+    ab_gdir = os.path.join(ROOT, "grading_reports", "official_princeton_docker_v0_1_6_1_ablation50")
+    ab_man = json.loads(open(os.path.join(ab_pdir, "slice_50_manifest.json"), encoding="utf-8").read())
+    ab_pa = load_jsonl_map(os.path.join(ab_pdir, "predictions_arm_a_naked_9b_ablation50.jsonl"))
+    ab_pb_w1 = load_jsonl_map(os.path.join(ab_pdir, "predictions_arm_b_sapp_v0_1_6_1_ablation50_wave1.jsonl"))
+    ab_pb_fn = load_jsonl_map(os.path.join(ab_pdir, "predictions_arm_b_sapp_v0_1_6_1_ablation50_final.jsonl"))
+    assert_eq(
+        "Ablation-50 manifest & JSONL counts",
+        (ab_man["total_instances"], ab_man["total_repositories"], len(ab_pa), len(ab_pb_w1), len(ab_pb_fn)),
+        (50, 12, 50, 50, 50),
+    )
+    ab_w1_emit = ab_fn_emit = 0
+    ab_w2_unlocks = []
+    for iid in ab_man["instance_ids"]:
+        p1 = (ab_pb_w1[iid].get("model_patch") or "")
+        pf = (ab_pb_fn[iid].get("model_patch") or "")
+        if p1.strip():
+            ab_w1_emit += 1
+            assert_eq(f"Ablation-50 Arm B W1->Final byte-lock ({iid})", pf, p1)
+        if pf.strip():
+            ab_fn_emit += 1
+            if not p1.strip():
+                ab_w2_unlocks.append(iid)
+    assert_eq(
+        "Ablation-50 Arm B W1, Final & W2-Unlocked patch counts",
+        (ab_w1_emit, ab_fn_emit, len(ab_w2_unlocks)),
+        (30, 35, 5),
+    )
+
+    ab_ga = json.loads(
+        open(os.path.join(ab_gdir, "naked-9b-react__Qwen3.5-9B-Q4_K_M.ablation50_arm_a_naked_9b.json"), encoding="utf-8").read()
+    )
+    ab_gb_w1 = json.loads(
+        open(os.path.join(ab_gdir, "sapp-0.1.6.1__Qwen3.5-9B-Q4_K_M.ablation50_arm_b_sapp_wave1.json"), encoding="utf-8").read()
+    )
+    ab_gb_fn = json.loads(
+        open(os.path.join(ab_gdir, "sapp-0.1.6.1__Qwen3.5-9B-Q4_K_M.ablation50_arm_b_sapp_final.json"), encoding="utf-8").read()
+    )
+    ab_ra_33 = json.loads(
+        open(os.path.join(ab_gdir, "official_swebench_per_instance_arm_a_33_reports.json"), encoding="utf-8").read()
+    )
+    ab_rb_35 = json.loads(
+        open(os.path.join(ab_gdir, "official_swebench_per_instance_arm_b_35_reports.json"), encoding="utf-8").read()
+    )
+    ab_hyg = json.loads(
+        open(os.path.join(ab_gdir, "ablation50_paired_thrash_and_hygiene_summary.json"), encoding="utf-8").read()
+    )
+    assert_eq(
+        "Ablation-50 Official Docker totals",
+        (
+            ab_ga["total_instances"],
+            ab_ga["completed_instances"],
+            ab_ga["error_instances"],
+            len(ab_ra_33["reports"]),
+            ab_gb_w1["total_instances"],
+            ab_gb_w1["completed_instances"],
+            ab_gb_w1["error_instances"],
+            ab_gb_w1["resolved_instances"],
+            ab_gb_fn["total_instances"],
+            ab_gb_fn["completed_instances"],
+            ab_gb_fn["error_instances"],
+            ab_gb_fn["resolved_instances"],
+            len(ab_rb_35["reports"]),
+        ),
+        (50, 33, 0, 33, 50, 30, 0, 16, 50, 35, 0, 18, 35),
+    )
+    assert_eq(
+        "Ablation-50 per-instance vs summary resolved match",
+        (
+            {iid for iid, rep in ab_ra_33["reports"].items() if rep.get("resolved")},
+            {iid for iid, rep in ab_rb_35["reports"].items() if rep.get("resolved")},
+        ),
+        (set(ab_ga["resolved_ids"]), set(ab_gb_fn["resolved_ids"])),
+    )
+    assert_eq(
+        "Ablation-50 Paired Hygiene & Lift Invariants",
+        (
+            ab_hyg["gpu_weight_gradients_computed"],
+            ab_hyg["arm_a_naked_9b_core_off"]["turn_exhaustion_timeouts"],
+            ab_hyg["arm_a_naked_9b_core_off"]["valid_rule_compliant_submitted_resolved"],
+            ab_hyg["arm_a_naked_9b_core_off"]["unauthorized_test_file_edits_total"],
+            ab_hyg["arm_b_full_sapp_v0_1_6_1_core_on"]["unverified_dirty_timeout_dumps"],
+            ab_hyg["arm_b_full_sapp_v0_1_6_1_core_on"]["unauthorized_test_file_edits_total"],
+            ab_hyg["arm_b_full_sapp_v0_1_6_1_core_on"]["wave1_official_docker_resolved"],
+            ab_hyg["arm_b_full_sapp_v0_1_6_1_core_on"]["final_official_docker_resolved"],
+            ab_hyg["arm_b_full_sapp_v0_1_6_1_core_on"]["wave2_zero_oracle_new_docker_resolved_ids"],
+        ),
+        (0, 33, 10, 3, 0, 0, 16, 18, ["django__django-13410", "django__django-14493"]),
+    )
+    ab_md_txt = open(os.path.join(ROOT, "reports", "SAPP_V0_1_6_1_50_ISSUE_ARCHITECTURE_ABLATION.md"), encoding="utf-8").read()
+    assert_eq(
+        "Ablation-50 Markdown report parity",
+        ("`10 / 50` (`20.00%`)" in ab_md_txt, "`16 / 50` (`32.00%`)" in ab_md_txt, "`18 / 50` (`36.00%`)" in ab_md_txt, "`1.80x`" in ab_md_txt),
+        (True, True, True, True),
+    )
+    print(
+        "[PASS] V0.1.6.1 ABLATION 50 A/B: Arm A Valid Submit 10/50 (20.00%, 66% Timeouts, 3 Test Edits) -> "
+        "Arm B W1 16/50 (32.00%) -> W2 18/50 (36.00%, 1.80x Lift, 0 Test Edits, 0 Dirty Dumps)"
+    )
+
     # 5. Zero-Proprietary-Source & Local-Path Privacy Boundary Check
     blocked_exts = {".rs", ".exe", ".dll", ".pdb", ".sappneuro", ".gguf"}
     prohibited_phrases = ("faster-than-human", "superintelligence", "gaming pc")
