@@ -1,0 +1,297 @@
+{
+  "bundle_version": "sapp_printable_hardware_codesign_v1",
+  "simulation_boundary": "100% open-source OpenCASCADE (Build123d) B-Rep CAD + MuJoCo 4.2 rigid-body contact physics (xfrc_applied=0); 0 physical servo hardware tests claimed prior to Beta testbench.",
+  "so101_paired_crn_codesign": {
+    "comparison": {
+      "baseline_id": "bare_flat_jaw_unanchored_tray",
+      "candidate_id": "vgroove_jaw_plus_antislip_dual_caddy",
+      "matched_seeds": 12,
+      "baseline_success_rate": 0.083333,
+      "candidate_success_rate": 1.0,
+      "success_delta": 0.916667,
+      "candidate_only_wins": 11,
+      "baseline_only_wins": 0,
+      "mcnemar_p_value": 0.000977,
+      "candidate_safety_vetoes": 0,
+      "candidate_blind_drops": 0,
+      "verdict": "ADOPT",
+      "reasons": [
+        "Improved +91.7% (p=0.0010, b=11)."
+      ]
+    },
+    "baseline_autopsy": {
+      "route": "hardware_gap",
+      "failed_episodes": 11,
+      "total_episodes": 12,
+      "evidence": [
+        "2/12 exceeded 3.0 mm slip."
+      ],
+      "recommended_action": "Modify CAD/anchors and re-export via printable-cad-to-mujoco."
+    },
+    "candidate_autopsy": {
+      "route": "skill_gap",
+      "failed_episodes": 0,
+      "total_episodes": 12,
+      "evidence": [
+        "All 12 episodes succeeded with 0 safety vetoes."
+      ],
+      "recommended_action": "All episodes passed; no failure remediation is needed."
+    }
+  },
+  "so101_printable_brep_gates": {
+    "all_cad_gates_passed": true,
+    "parts": [
+      {
+        "part_id": "test_coupon",
+        "n_solids": 1,
+        "is_valid": true,
+        "volume_mm3": 9097.26,
+        "est_mass_pla_g": 6.2,
+        "min_ligament_verified_mm": 2.0,
+        "driver_sweep_overlap_mm3": 0,
+        "bbox_min_mm": [
+          -24.0,
+          -14.0,
+          0.0
+        ],
+        "bbox_max_mm": [
+          24.0,
+          14.0,
+          11.0
+        ],
+        "step_path": "parts/test_coupon.step",
+        "stl_path": "plates/test_coupon.stl"
+      },
+      {
+        "part_id": "so101_vgroove_jaw_pad",
+        "n_solids": 1,
+        "is_valid": true,
+        "volume_mm3": 7162.99,
+        "est_mass_pla_g": 5.77,
+        "min_ligament_verified_mm": 2.0,
+        "driver_sweep_overlap_mm3": 0,
+        "bbox_min_mm": [
+          -22.0,
+          -11.0,
+          0.0
+        ],
+        "bbox_max_mm": [
+          22.0,
+          11.0,
+          13.0
+        ],
+        "step_path": "parts/so101_vgroove_jaw_pad.step",
+        "stl_path": "plates/so101_vgroove_jaw_pad.stl"
+      },
+      {
+        "part_id": "sapp_antislip_dual_bin_caddy",
+        "n_solids": 1,
+        "is_valid": true,
+        "volume_mm3": 115918.81,
+        "est_mass_pla_g": 64.68,
+        "min_ligament_verified_mm": 2.0,
+        "driver_sweep_overlap_mm3": 0,
+        "cavity_centers_mm": [
+          [
+            -30.5,
+            0.0,
+            18.0
+          ],
+          [
+            30.5,
+            0.0,
+            18.0
+          ]
+        ],
+        "bbox_min_mm": [
+          -74.0,
+          -47.0,
+          0.0
+        ],
+        "bbox_max_mm": [
+          74.0,
+          47.0,
+          34.0
+        ],
+        "step_path": "parts/sapp_antislip_dual_bin_caddy.step",
+        "stl_path": "plates/sapp_antislip_dual_bin_caddy.stl"
+      }
+    ]
+  },
+  "talos5ft_printable_wrist_and_hand_brep_gates": {
+    "iso44_quick_swap_wrist_bayonet": {
+      "brep_audit": {
+        "n_solids": 1,
+        "is_valid": true,
+        "volume_cm3": 24.31,
+        "ligament_ge_2mm": true,
+        "driver_interference_mm3": 0.0
+      },
+      "watertight": true,
+      "mass_g": 24.0,
+      "overhang_pct": 0.0,
+      "bed_contact_mm2": 2335.6,
+      "step_file": "labs/android_5ft_codesign/parts/iso44_quick_swap_wrist_bayonet.step",
+      "stl_file": "labs/android_5ft_codesign/parts/iso44_quick_swap_wrist_bayonet.stl"
+    },
+    "mark1_3finger_adaptive_gripper": {
+      "brep_audit": {
+        "n_solids": 1,
+        "is_valid": true,
+        "volume_cm3": 89.86,
+        "ligament_ge_2mm": true,
+        "driver_interference_mm3": 0.0
+      },
+      "watertight": true,
+      "mass_g": 82.0,
+      "overhang_pct": 0.0,
+      "bed_contact_mm2": 4270.4,
+      "step_file": "labs/android_5ft_codesign/parts/mark1_3finger_adaptive_gripper.step",
+      "stl_file": "labs/android_5ft_codesign/parts/mark1_3finger_adaptive_gripper.stl"
+    },
+    "mark2_5finger_tendon_palm_r": {
+      "brep_audit": {
+        "n_solids": 1,
+        "is_valid": true,
+        "volume_cm3": 58.8,
+        "ligament_ge_2mm": true,
+        "driver_interference_mm3": 0.0
+      },
+      "watertight": true,
+      "mass_g": 72.0,
+      "overhang_pct": 0.31,
+      "bed_contact_mm2": 3162.2,
+      "step_file": "labs/android_5ft_codesign/parts/mark2_5finger_tendon_palm_r.step",
+      "stl_file": "labs/android_5ft_codesign/parts/mark2_5finger_tendon_palm_r.stl"
+    },
+    "mark2_5finger_tendon_palm_l": {
+      "brep_audit": {
+        "n_solids": 1,
+        "is_valid": true,
+        "volume_cm3": 58.8,
+        "ligament_ge_2mm": true,
+        "driver_interference_mm3": 0.0
+      },
+      "watertight": true,
+      "mass_g": 72.0,
+      "overhang_pct": 0.31,
+      "bed_contact_mm2": 3162.2,
+      "step_file": "labs/android_5ft_codesign/parts/mark2_5finger_tendon_palm_l.step",
+      "stl_file": "labs/android_5ft_codesign/parts/mark2_5finger_tendon_palm_l.stl"
+    },
+    "cf28_qdd_limb_clamp_bracket": {
+      "brep_audit": {
+        "n_solids": 1,
+        "is_valid": true,
+        "volume_cm3": 46.45,
+        "ligament_ge_2mm": true,
+        "driver_interference_mm3": 0.0
+      },
+      "watertight": true,
+      "mass_g": 44.0,
+      "overhang_pct": 0.0,
+      "bed_contact_mm2": 2937.9,
+      "step_file": "labs/android_5ft_codesign/parts/cf28_qdd_limb_clamp_bracket.step",
+      "stl_file": "labs/android_5ft_codesign/parts/cf28_qdd_limb_clamp_bracket.stl"
+    }
+  },
+  "talos5ft_3variant_unanchored_fleet_physics_audit": {
+    "ok": true,
+    "staged_meshes_count": 6,
+    "variants": {
+      "sapp_android_mk1_utility": {
+        "crown_height_m": 1.5155,
+        "settled_crown_height_m": 1.5137,
+        "settled_pelvis_z_m": 0.8278,
+        "final_pelvis_z_after_pick_place_m": 0.8278,
+        "robot_mass_kg": 32.17,
+        "initial_com_xyz_m": [
+          0.0504,
+          0.0005,
+          0.833
+        ],
+        "standing_foot_slip_mm": 0.034,
+        "pick_place_xy_err_mm": 5.65,
+        "remained_standing_and_placed": true,
+        "home_self_collisions": 0,
+        "home_self_penetration_mm": 0.0,
+        "adversarial_chest_push_max_pen_mm": 0.0,
+        "audited_joints_count": 34,
+        "range_violations": [],
+        "floating_joint_gaps": [],
+        "homeJoints": [
+          0.0,
+          -0.52,
+          -0.18,
+          0.1,
+          -1.06,
+          0.0,
+          1.2,
+          0.0
+        ]
+      },
+      "sapp_android_mk2_dexterous": {
+        "crown_height_m": 1.5155,
+        "settled_crown_height_m": 1.5137,
+        "settled_pelvis_z_m": 0.8278,
+        "final_pelvis_z_after_pick_place_m": 0.8278,
+        "robot_mass_kg": 32.21,
+        "initial_com_xyz_m": [
+          0.0509,
+          0.0006,
+          0.833
+        ],
+        "standing_foot_slip_mm": 0.034,
+        "pick_place_xy_err_mm": 21.22,
+        "remained_standing_and_placed": true,
+        "home_self_collisions": 0,
+        "home_self_penetration_mm": 0.0,
+        "adversarial_chest_push_max_pen_mm": 0.0,
+        "audited_joints_count": 52,
+        "range_violations": [],
+        "floating_joint_gaps": [],
+        "homeJoints": [
+          0.0,
+          -0.52,
+          -0.18,
+          0.1,
+          -1.06,
+          0.0,
+          1.2,
+          0.0
+        ]
+      },
+      "sapp_android_mk3_hybrid": {
+        "crown_height_m": 1.5155,
+        "settled_crown_height_m": 1.5137,
+        "settled_pelvis_z_m": 0.8278,
+        "final_pelvis_z_after_pick_place_m": 0.8278,
+        "robot_mass_kg": 32.19,
+        "initial_com_xyz_m": [
+          0.0507,
+          0.0008,
+          0.833
+        ],
+        "standing_foot_slip_mm": 0.034,
+        "pick_place_xy_err_mm": 5.62,
+        "remained_standing_and_placed": true,
+        "home_self_collisions": 0,
+        "home_self_penetration_mm": 0.0,
+        "adversarial_chest_push_max_pen_mm": 0.0,
+        "audited_joints_count": 43,
+        "range_violations": [],
+        "floating_joint_gaps": [],
+        "homeJoints": [
+          0.0,
+          -0.52,
+          -0.18,
+          0.1,
+          -1.06,
+          0.0,
+          1.2,
+          0.0
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "bundle_version": "sapp_embodied_9b_motor_isa_and_multi_env_v1",
+  "policy_backbone": "Qwen3.5-9B-Q4_K_M (5.6 GiB 4-bit GGUF, 0 weight gradients, $0.00 cloud/API spend)",
+  "physics_engine": "MuJoCo 4.2 unanchored 1.520 m, 32.2 kg 21-DOF+12-DOF bipedal humanoid (pelvis_free, xfrc_applied=0)",
+  "top_down_tabletop_and_vsa_engram_proofs": {
+    "test_a_6dof_midair_45deg_hold": {
+      "directive": "Pick and hold the yellow cube 1 foot above its platform at a 45 degree angle",
+      "synthesis_origin": "QWEN35_9B_ROCM_TOP_DOWN",
+      "solved": true,
+      "target_object": "cube_amber",
+      "platform_surface_z_m": 0.74,
+      "settled_height_above_platform_mm": 309.1,
+      "target_height_above_platform_mm": 304.8,
+      "settled_wrist_tilt_deg": 45.1,
+      "target_wrist_tilt_deg": 45.0,
+      "tilt_error_deg": 0.1,
+      "peak_contact_force_n": 6.2,
+      "spinal_vetoes": 0,
+      "remained_standing": true
+    },
+    "test_b_compound_place_and_first_principles_gesture_mint": {
+      "directive": "Move the emerald cube into the dual-bin caddy, and SAPP wave hello once you finish",
+      "synthesis_origin": "QWEN35_9B_ROCM_TOP_DOWN",
+      "solved": true,
+      "target_object": "cube_emerald",
+      "caddy_xy_residual_mm": 18.8,
+      "hardcoded_gesture_templates_used": 0,
+      "minted_vsa_engram_id": "wave_hello",
+      "minted_vsa_murmur3_hex": "0xb45f628a256e16c6",
+      "spinal_vetoes": 0,
+      "remained_standing": true
+    },
+    "test_c_system1_vsa_motor_engram_zero_token_recall": {
+      "directive": "wave hello",
+      "synthesis_origin": "SYSTEM1_VSA_MOTOR_ENGRAM",
+      "recalled_engram_id": "wave_hello",
+      "recalled_murmur3_hex": "0xb45f628a256e16c6",
+      "recall_latency_us": 846,
+      "llm_tokens_generated": 0,
+      "solved": true,
+      "spinal_vetoes": 0,
+      "remained_standing": true
+    },
+    "live_7878_multi_room_door_breach_and_engram_recall_cmd7": {
+      "command_id": 7,
+      "scene": "sapp_env_apartment_gauntlet (6.2m x 4.8m two-room suite, workbench X=5.15m)",
+      "directive": "Unlatch and open the lab door, walk into the second room, move the emerald cube into the dual-bin caddy, and wave hello once you finish",
+      "synthesis_origin": "QWEN35_9B_ROCM_TOP_DOWN + SYSTEM1_VSA_MOTOR_ENGRAM(wave_hello)",
+      "atomic_primitives_executed": 11,
+      "floor_obstacle_collisions": 0,
+      "door_open_settled_deg": 84.9,
+      "final_pelvis_xy_yaw": [
+        4.652,
+        -0.002,
+        -1.7
+      ],
+      "clear_distance_past_open_door_leaf_m": 1.262,
+      "placed_cube_emerald_xyz_m": [
+        5.103,
+        0.131,
+        0.768
+      ],
+      "caddy_xy_residual_mm": 19.6,
+      "spinal_vetoes": 0,
+      "remained_standing": true,
+      "solved": true
+    }
+  },
+  "minted_vsa_motor_engrams": [
+    {
+      "engram_id": "wave_hello",
+      "murmur3_hex": "0xb45f628a256e16c6",
+      "morphology_tag": "biped_bimanual_21dof",
+      "trigger_phrases": [
+        "wave hello",
+        "wave hi",
+        "wave"
+      ],
+      "steps": [
+        {
+          "duration_s": 0.36,
+          "grippers": {
+            "left": 255
+          },
+          "joints": {
+            "head_pan": -0.25,
+            "l_j1_shoulder_pitch": -0.85,
+            "l_j2_shoulder_roll": 0.45,
+            "l_j4_elbow_pitch": -1.45,
+            "l_j7_wrist_yaw": 0.55
+          },
+          "op": "joint_pose"
+        },
+        {
+          "duration_s": 0.36,
+          "grippers": {
+            "left": 255
+          },
+          "joints": {
+            "head_pan": 0.0,
+            "l_j1_shoulder_pitch": -0.38,
+            "l_j2_shoulder_roll": 0.24,
+            "l_j4_elbow_pitch": -1.11,
+            "l_j7_wrist_yaw": 0.0
+          },
+          "op": "joint_pose"
+        },
+        {
+          "duration_s": 0.36,
+          "grippers": {
+            "left": 255
+          },
+          "joints": {
+            "head_pan": 0.25,
+            "l_j1_shoulder_pitch": -0.85,
+            "l_j2_shoulder_roll": 0.45,
+            "l_j4_elbow_pitch": -1.45,
+            "l_j7_wrist_yaw": -0.55
+          },
+          "op": "joint_pose"
+        },
+        {
+          "duration_s": 0.36,
+          "grippers": {
+            "left": 255
+          },
+          "joints": {
+            "head_pan": 0.0,
+            "l_j1_shoulder_pitch": -0.38,
+            "l_j2_shoulder_roll": 0.24,
+            "l_j4_elbow_pitch": -1.11,
+            "l_j7_wrist_yaw": 0.0
+          },
+          "op": "joint_pose"
+        },
+        {
+          "duration_s": 1.5,
+          "keep_holding_at_end": true,
+          "op": "hold_pose"
+        }
+      ],
+      "verified_executions": 5,
+      "created_at_ms": 1798860814847,
+      "last_recalled_ms": 1798862305938
+    }
+  ],
+  "multi_environment_bipedal_suite": {
+    "suite_version": "sapp_multi_env_bipedal_gauntlet_v1",
+    "robot_model": "sapp_android_mk3_hybrid (1.520m, 32.2kg, unanchored pelvis_free, xfrc_applied=0)",
+    "wall_elapsed_s": 122.09,
+    "suite1_cluttered_room_5seeds": {
+      "pass_count": 5,
+      "total_seeds": 5,
+      "total_obstacle_collisions": 0,
+      "episodes": [
+        {
+          "seed": 101,
+          "obstacles_count": 5,
+          "astar_waypoints": [
+            [
+              0.66,
+              -0.78
+            ],
+            [
+              1.32,
+              -1.56
+            ],
+            [
+              2.1,
+              -1.74
+            ],
+            [
+              2.7,
+              -1.08
+            ],
+            [
+              2.82,
+              -0.3
+            ],
+            [
+              2.91,
+              0.0
+            ],
+            [
+              3.22,
+              0.0
+            ]
+          ],
+          "solved": true,
+          "remained_standing": true,
+          "floor_obstacle_collisions": 0,
+          "spinal_vetoes": 0,
+          "final_pelvis_xy_m": [
+            3.224,
+            0.075
+          ],
+          "cube_placement_err_mm": 6.2,
+          "sim_duration_s": 56.8
+        },
+        {
+          "seed": 202,
+          "obstacles_count": 5,
+          "astar_waypoints": [
+            [
+              0.72,
+              0.78
+            ],
+            [
+              0.9,
+              1.56
+            ],
+            [
+              1.62,
+              1.86
+            ],
+            [
+              2.4,
+              1.56
+            ],
+            [
+              2.82,
+              0.78
+            ],
+            [
+              2.91,
+              0.0
+            ],
+            [
+              3.22,
+              0.0
+            ]
+          ],
+          "solved": true,
+          "remained_standing": true,
+          "floor_obstacle_collisions": 0,
+          "spinal_vetoes": 0,
+          "final_pelvis_xy_m": [
+            3.232,
+            -0.083
+          ],
+          "cube_placement_err_mm": 2.9,
+          "sim_duration_s": 44.47
+        },
+        {
+          "seed": 303,
+          "obstacles_count": 5,
+          "astar_waypoints": [
+            [
+              0.66,
+              -0.78
+            ],
+            [
+              0.84,
+              -1.56
+            ],
+            [
+              1.56,
+              -1.92
+            ],
+            [
+              2.34,
+              -1.44
+            ],
+            [
+              2.64,
+              -0.66
+            ],
+            [
+              2.91,
+              0.0
+            ],
+            [
+              3.22,
+              0.0
+            ]
+          ],
+          "solved": true,
+          "remained_standing": true,
+          "floor_obstacle_collisions": 0,
+          "spinal_vetoes": 0,
+          "final_pelvis_xy_m": [
+            3.205,
+            0.067
+          ],
+          "cube_placement_err_mm": 7.0,
+          "sim_duration_s": 42.2
+        },
+        {
+          "seed": 404,
+          "obstacles_count": 5,
+          "astar_waypoints": [
+            [
+              0.72,
+              0.78
+            ],
+            [
+              1.02,
+              1.56
+            ],
+            [
+              1.8,
+              1.8
+            ],
+            [
+              2.58,
+              1.38
+            ],
+            [
+              2.82,
+              0.6
+            ],
+            [
+              2.91,
+              0.0
+            ],
+            [
+              3.22,
+              0.0
+            ]
+          ],
+          "solved": true,
+          "remained_standing": true,
+          "floor_obstacle_collisions": 0,
+          "spinal_vetoes": 0,
+          "final_pelvis_xy_m": [
+            3.239,
+            -0.069
+          ],
+          "cube_placement_err_mm": 5.3,
+          "sim_duration_s": 43.61
+        },
+        {
+          "seed": 505,
+          "obstacles_count": 5,
+          "astar_waypoints": [
+            [
+              0.48,
+              -0.78
+            ],
+            [
+              0.78,
+              -1.56
+            ],
+            [
+              1.56,
+              -1.8
+            ],
+            [
+              2.34,
+              -1.32
+            ],
+            [
+              2.7,
+              -0.54
+            ],
+            [
+              2.91,
+              0.0
+            ],
+            [
+              3.22,
+              0.0
+            ]
+          ],
+          "solved": true,
+          "remained_standing": true,
+          "floor_obstacle_collisions": 0,
+          "spinal_vetoes": 0,
+          "final_pelvis_xy_m": [
+            3.208,
+            0.056
+          ],
+          "cube_placement_err_mm": 3.7,
+          "sim_duration_s": 42.55
+        }
+      ]
+    },
+    "suite2_mechanical_latched_door": {
+      "negative_control_push_without_handle_deg": 0.25,
+      "negative_control_blocked_by_latch_bolt": true,
+      "sapp_peak_lever_depress_deg": 47.6,
+      "sapp_final_door_open_deg": 88.0,
+      "sapp_room_b_hold45_solved": true,
+      "sapp_room_b_hold45_residual_mm": 11.8,
+      "summary": "Hold check on `cube_amber`: held=True, height_above_platform=301.1mm (3D residual=11.8mm), tilt=45.4 deg (target 45.0 deg), standing=True."
+    },
+    "suite3_full_apartment_gauntlet": {
+      "solved": true,
+      "obstacle_collisions": 0,
+      "door_open_deg": 89.1,
+      "final_pelvis_xy_m": [
+        4.655,
+        -0.011
+      ],
+      "room_b_placement_err_mm": 3.4,
+      "recalled_vsa_engram": "0xb45f628a256e16c6",
+      "sim_duration_s": 51.1,
+      "summary": "Placed `cube_emerald` at [5.080, 0.131, 0.768]m (XY residual=3.4mm, released=True, 10 primitives executed, standing=True)."
+    },
+    "verification_render": "figures/robotics_v0_1_7_5/multi_env_obstacle_and_door_suite_verified.png"
+  }
+}

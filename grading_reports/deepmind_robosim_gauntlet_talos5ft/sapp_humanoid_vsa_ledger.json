@@ -1,0 +1,423 @@
+{
+  "nrem_schemas": {
+    "talos5ft::cube_in_bowl": {
+      "multi_frame_rgbd_denoise": true,
+      "bystander_arc_margin_m": 0.13,
+      "cruise_step_rad": 0.03,
+      "preload_pct": 3.2,
+      "sag_trim_gain": 0.0,
+      "joint_sag_trim_gain": 0.85,
+      "max_grasp_attempts": 3,
+      "post_release_watch": true,
+      "active_rules": [
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.035rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.030rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.036rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.040rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.054rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.041rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.038rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.043rad)",
+        "BL-020:SpinalFaultAbort(dead_gripper)",
+        "BL-020:SpinalFaultAbort(camera_freeze)"
+      ]
+    },
+    "talos5ft::peg_in_plate": {
+      "multi_frame_rgbd_denoise": true,
+      "bystander_arc_margin_m": 0.13,
+      "cruise_step_rad": 0.03,
+      "preload_pct": 3.2,
+      "sag_trim_gain": 0.0,
+      "joint_sag_trim_gain": 0.85,
+      "max_grasp_attempts": 3,
+      "post_release_watch": false,
+      "active_rules": [
+        "BL-021:HumanoidMultiFrameRgbdDenoise",
+        "BL-020:WholeBodyBipedalSocketSagTrim",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.043rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.045rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.042rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.044rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.041rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.040rad)",
+        "BL-020:SpinalFaultAbort(dead_gripper)"
+      ]
+    },
+    "talos5ft::two_block_stack": {
+      "multi_frame_rgbd_denoise": true,
+      "bystander_arc_margin_m": 0.13,
+      "cruise_step_rad": 0.03,
+      "preload_pct": 3.2,
+      "sag_trim_gain": 0.0,
+      "joint_sag_trim_gain": 0.85,
+      "max_grasp_attempts": 3,
+      "post_release_watch": true,
+      "active_rules": [
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.042rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.033rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.044rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.046rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.034rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.036rad)",
+        "BL-020:WholeBodyBipedalSocketSagTrim(0.037rad)",
+        "BL-021:HumanoidMultiFrameRgbdDenoise",
+        "BL-020:SpinalFaultAbort(camera_freeze)",
+        "BL-020:SpinalFaultAbort(dead_gripper)"
+      ]
+    }
+  },
+  "events": [
+    {
+      "wave": 2,
+      "key": "talos5ft::cube_in_bowl",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.035rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::cube_in_bowl",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.035rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::cube_in_bowl",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.035rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::cube_in_bowl",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.030rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::cube_in_bowl",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.036rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::cube_in_bowl",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.040rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::cube_in_bowl",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.040rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::cube_in_bowl",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.035rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::cube_in_bowl",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.054rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::cube_in_bowl",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.041rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::cube_in_bowl",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.038rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::cube_in_bowl",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.043rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::cube_in_bowl",
+      "lesson": "BL-020:SpinalFaultAbort(dead_gripper)",
+      "contradiction": true,
+      "goal_reached": false,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::cube_in_bowl",
+      "lesson": "BL-020:SpinalFaultAbort(camera_freeze)",
+      "contradiction": true,
+      "goal_reached": false,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::cube_in_bowl",
+      "lesson": "BL-020:SpinalFaultAbort(dead_gripper)",
+      "contradiction": true,
+      "goal_reached": false,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::peg_in_plate",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.043rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::peg_in_plate",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.043rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::peg_in_plate",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.043rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::peg_in_plate",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.043rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::peg_in_plate",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.045rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::peg_in_plate",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.042rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::peg_in_plate",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.045rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::peg_in_plate",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.043rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::peg_in_plate",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.044rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::peg_in_plate",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.041rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::peg_in_plate",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.042rad)",
+      "contradiction": true,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::peg_in_plate",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.040rad)",
+      "contradiction": true,
+      "goal_reached": false,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::peg_in_plate",
+      "lesson": "BL-020:SpinalFaultAbort(dead_gripper)",
+      "contradiction": true,
+      "goal_reached": false,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::peg_in_plate",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.044rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::peg_in_plate",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.044rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::two_block_stack",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.040rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::two_block_stack",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.040rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::two_block_stack",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.040rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::two_block_stack",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.042rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::two_block_stack",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.033rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::two_block_stack",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.044rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::two_block_stack",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-013:HumanoidForceClosureSlew(+3g_slip_regrasp_<35N_clamped)|BL-020:WholeBodyBipedalSocketSagTrim(0.046rad)",
+      "contradiction": true,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::two_block_stack",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.040rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::two_block_stack",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.034rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::two_block_stack",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.036rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::two_block_stack",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-020:WholeBodyBipedalSocketSagTrim(0.037rad)",
+      "contradiction": false,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::two_block_stack",
+      "lesson": "BL-021:HumanoidMultiFrameRgbdDenoise|BL-021:PostReleaseKnockoutReacquire|BL-020:WholeBodyBipedalSocketSagTrim(0.044rad)",
+      "contradiction": true,
+      "goal_reached": true,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::two_block_stack",
+      "lesson": "BL-020:SpinalFaultAbort(camera_freeze)",
+      "contradiction": true,
+      "goal_reached": false,
+      "ring_crc": "0x5f76e614"
+    },
+    {
+      "wave": 2,
+      "key": "talos5ft::two_block_stack",
+      "lesson": "BL-020:SpinalFaultAbort(dead_gripper)",
+      "contradiction": true,
+      "goal_reached": false,
+      "ring_crc": "0x5f76e614"
+    }
+  ]
+}

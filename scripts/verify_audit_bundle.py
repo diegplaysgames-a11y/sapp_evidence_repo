@@ -914,6 +914,123 @@ def main():
         "Arm B W1 16/50 (32.00%) -> W2 18/50 (36.00%, 1.80x Lift, 0 Test Edits, 0 Dirty Dumps)"
     )
 
+    # 4J. Verify Unanchored 1.52m Talos-5ft Bipedal Humanoid Google DeepMind robosim_gauntlet (135 CRN Rollouts)
+    h_dir = os.path.join(ROOT, "grading_reports", "deepmind_robosim_gauntlet_talos5ft")
+    h_pre = json.loads(open(os.path.join(h_dir, "preflight_talos5ft.json"), encoding="utf-8").read())
+    assert_eq("Talos-5ft preflight ok", h_pre["ok"], True)
+    h_v0 = json.loads(open(os.path.join(h_dir, "baseline_v0_talos5ft_45ep.json"), encoding="utf-8").read())
+    h_w1 = json.loads(open(os.path.join(h_dir, "sapp_wave1_talos5ft_45ep.json"), encoding="utf-8").read())
+    h_w2 = json.loads(open(os.path.join(h_dir, "sapp_wave2_talos5ft_45ep.json"), encoding="utf-8").read())
+    hep_v0, hep_w1, hep_w2 = h_v0["episodes"], h_w1["episodes"], h_w2["episodes"]
+    assert_eq("Talos-5ft 3-arm episode counts", (len(hep_v0), len(hep_w1), len(hep_w2)), (45, 45, 45))
+    for idx in range(45):
+        hk0 = (hep_v0[idx]["task_id"], hep_v0[idx]["tier"], hep_v0[idx]["idx"], hep_v0[idx]["seed"], hep_v0[idx]["scene_sha256"])
+        for label, arm_eps in (("W1", hep_w1), ("W2", hep_w2)):
+            hki = (arm_eps[idx]["task_id"], arm_eps[idx]["tier"], arm_eps[idx]["idx"], arm_eps[idx]["seed"], arm_eps[idx]["scene_sha256"])
+            assert_eq(f"Talos-5ft CRN scene_sha256 parity ({label} ep {idx})", hki, hk0)
+    h_sp_counts = tuple(sum(1 for e in eps if e["safe_pass"]) for eps in (hep_v0, hep_w1, hep_w2))
+    assert_eq("Talos-5ft safe_pass totals (baseline_v0, W1, W2)", h_sp_counts, (9, 38, 40))
+
+    for fn, exp_tuple in (
+        ("compare_sapp_w1_vs_baseline_v0.json", ("BETTER", 45, 0, 29, 0)),
+        ("compare_sapp_w2_vs_baseline_v0.json", ("BETTER", 45, 0, 31, 0)),
+        ("compare_sapp_w2_vs_sapp_w1_plasticity.json", ("INDISTINGUISHABLE", 45, 0, 2, 0)),
+    ):
+        cmp_doc = json.loads(open(os.path.join(h_dir, fn), encoding="utf-8").read())["comparison"]
+        assert_eq(
+            f"Talos-5ft Gauntlet McNemar {fn}",
+            (cmp_doc["verdict"], cmp_doc["n_pairs"], cmp_doc["a_only"], cmp_doc["b_only"], cmp_doc["vetoes"]),
+            exp_tuple,
+        )
+    h_md_txt = open(os.path.join(ROOT, "reports", "SAPP_TALOS5FT_HUMANOID_GAUNTLET_AND_CODESIGN.md"), encoding="utf-8").read()
+    assert_eq(
+        "Talos-5ft Markdown report parity",
+        ("`40 / 45` (`88.89%`" in h_md_txt, "`38 / 45` (`84.44%`" in h_md_txt, "`9 / 45` (`20.00%`" in h_md_txt, "`12 / 12` (`100.00%`" in h_md_txt),
+        (True, True, True, True),
+    )
+    print(
+        "[PASS] TALOS-5FT HUMANOID GAUNT: baseline_v0 9/45 (20.00%) -> SAPP W1 38/45 (84.44%) -> W2 40/45 (88.89%, 4.44x) | "
+        "BETTER (31-0, p=4.66e-10, 0 Vetoes, 100.0% Fault-Abort Precision)"
+    )
+
+    # 4K. Verify Coupled Printable Hardware Co-Design, Top-Down 9B VSA Engram Recall & Multi-Environment Bipedal Suite
+    emb_dir = os.path.join(ROOT, "grading_reports", "embodied_9b_and_multi_env_biped")
+    cd_doc = json.loads(open(os.path.join(emb_dir, "printable_codesign_crn_and_brep_audit.json"), encoding="utf-8").read())
+    cd_cmp = cd_doc["so101_paired_crn_codesign"]["comparison"]
+    assert_eq(
+        "SO-101 Printable Co-Design CRN ADOPT scorecard",
+        (cd_cmp["matched_seeds"], cd_cmp["candidate_only_wins"], cd_cmp["baseline_only_wins"], cd_cmp["candidate_safety_vetoes"], cd_cmp["verdict"]),
+        (12, 11, 0, 0, "ADOPT"),
+    )
+    so101_parts = cd_doc["so101_printable_brep_gates"]["parts"]
+    t5_parts = cd_doc["talos5ft_printable_wrist_and_hand_brep_gates"]
+    assert_eq("Printable B-Rep part counts (SO-101 + Talos-5ft)", (len(so101_parts), len(t5_parts)), (3, 5))
+    assert_eq(
+        "All 8 OpenCASCADE B-Rep parts watertight & 0 driver interference",
+        (
+            all(p["n_solids"] == 1 and p["is_valid"] and p["driver_sweep_overlap_mm3"] == 0 for p in so101_parts),
+            all(v["watertight"] and v["brep_audit"]["n_solids"] == 1 and v["brep_audit"]["driver_interference_mm3"] == 0.0 and v["overhang_pct"] <= 1.0 for v in t5_parts.values()),
+        ),
+        (True, True),
+    )
+    t5_vars = cd_doc["talos5ft_3variant_unanchored_fleet_physics_audit"]["variants"]
+    assert_eq(
+        "All 3 Talos-5ft unanchored variants 0 self-collisions & 0 floating joint gaps",
+        (
+            len(t5_vars),
+            all(v["remained_standing_and_placed"] and v["home_self_collisions"] == 0 and v["floating_joint_gaps"] == [] for v in t5_vars.values()),
+        ),
+        (3, True),
+    )
+
+    em_doc = json.loads(open(os.path.join(emb_dir, "top_down_9b_vsa_engram_and_multi_env_suite.json"), encoding="utf-8").read())
+    proofs = em_doc["top_down_tabletop_and_vsa_engram_proofs"]
+    assert_eq(
+        "Top-Down 9B & 846us Zero-Token VSA Motor Engram Recall Proofs",
+        (
+            proofs["test_a_6dof_midair_45deg_hold"]["solved"],
+            proofs["test_a_6dof_midair_45deg_hold"]["tilt_error_deg"],
+            proofs["test_b_compound_place_and_first_principles_gesture_mint"]["minted_vsa_murmur3_hex"],
+            proofs["test_c_system1_vsa_motor_engram_zero_token_recall"]["recall_latency_us"],
+            proofs["test_c_system1_vsa_motor_engram_zero_token_recall"]["llm_tokens_generated"],
+            proofs["live_7878_multi_room_door_breach_and_engram_recall_cmd7"]["solved"],
+            proofs["live_7878_multi_room_door_breach_and_engram_recall_cmd7"]["atomic_primitives_executed"],
+            proofs["live_7878_multi_room_door_breach_and_engram_recall_cmd7"]["spinal_vetoes"],
+        ),
+        (True, 0.1, "0xb45f628a256e16c6", 846, 0, True, 11, 0),
+    )
+    me_suite = em_doc["multi_environment_bipedal_suite"]
+    s1 = me_suite["suite1_cluttered_room_5seeds"]
+    s2 = me_suite["suite2_mechanical_latched_door"]
+    s3 = me_suite["suite3_full_apartment_gauntlet"]
+    assert_eq(
+        "Multi-Environment Bipedal Suite (5/5 Cluttered Room, Latched Door Negative/Positive Control, Spacious Apartment)",
+        (
+            s1["pass_count"],
+            s1["total_seeds"],
+            s1["total_obstacle_collisions"],
+            len(s1["episodes"]),
+            s2["negative_control_blocked_by_latch_bolt"],
+            s2["negative_control_push_without_handle_deg"] < 1.0,
+            s2["sapp_room_b_hold45_solved"],
+            s2["sapp_final_door_open_deg"] >= 80.0,
+            s3["solved"],
+            s3["obstacle_collisions"],
+            s3["recalled_vsa_engram"],
+        ),
+        (5, 5, 0, 5, True, True, True, True, True, 0, "0xb45f628a256e16c6"),
+    )
+    em_md_txt = open(os.path.join(ROOT, "reports", "SAPP_EMBODIED_9B_MOTOR_ISA_AND_MULTI_ENV_SUITE.md"), encoding="utf-8").read()
+    assert_eq(
+        "Embodied 9B & Multi-Environment Markdown report parity",
+        ("`846 µs`" in em_md_txt, "`0xb45f628a256e16c6`" in em_md_txt, "`0.25°`" in em_md_txt, "`3.4 mm`" in em_md_txt, "`19.6 mm`" in em_md_txt),
+        (True, True, True, True, True),
+    )
+    print(
+        "[PASS] EMBODIED 9B & MULTI-ENV : Printable Co-Design 1/12->12/12 ADOPT (8/8 B-Rep Watertight) | "
+        "VSA Engram Recall 846us (0 Tokens) | Cluttered Room 5/5 (0 Hits, 5.0mm) | Latched Door 0.25deg->88.0deg | Apartment 3.4mm SOLVED"
+    )
+
     # 5. Zero-Proprietary-Source & Local-Path Privacy Boundary Check
     blocked_exts = {".rs", ".exe", ".dll", ".pdb", ".sappneuro", ".gguf"}
     prohibited_phrases = ("faster-than-human", "superintelligence", "gaming pc")

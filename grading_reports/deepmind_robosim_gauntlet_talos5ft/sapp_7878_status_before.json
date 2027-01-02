@@ -1,0 +1,46 @@
+{
+  "apical_error_vec_u8": 2,
+  "autonomic_engrams": 304,
+  "cold_vault_columns": 47,
+  "hot_columns": 16,
+  "kernel_stage": "alpha-16.1",
+  "kernel_version": "0.1.6.1",
+  "last_command_ack": {
+    "actions_executed": 1,
+    "command_id": 5,
+    "directive": "Move the emerald cube into the dual-bin caddy",
+    "peak_force_n": 55.13,
+    "placement_error_mm": 391.93,
+    "robot_model": "Antigravity_Studio_Talos_5ft_Android",
+    "solved": false,
+    "summary": "Executed live inside Antigravity MuJoCo 4.2 Studio (Talos_5ft_Android, err=391.9mm)."
+  },
+  "neuromodulator_bus": {
+    "acetylcholine_q7": 88,
+    "active_chord_k": 1,
+    "active_column": "AdversarialFalsifier",
+    "active_motor_schema": "Python",
+    "chord_mask": 1,
+    "compiled_chord_policy": 0,
+    "dopamine_q7": -76,
+    "muscle_memory_fast_path": false,
+    "norepinephrine_q7": 76,
+    "striatal_no_go_hold": true,
+    "surprise_q7": 112,
+    "winning_vesicle_q7": 128
+  },
+  "ok": true,
+  "pending_commands": 5,
+  "ring_crc": "0x5f76e614",
+  "spinal_nervous_bridge": {
+    "active_cartridge_id": "CART_ROBOTICS_OBSTACLE_CLAMP",
+    "domain": "KSP_AEROSPACE_GNC_ABORT",
+    "learned_vsa_engrams": 0,
+    "max_observed_reflex_ns": 366500,
+    "parameter_murmur3_hex": "0xc775e203f42290f5",
+    "persistence_wal_head_hex": "0x5aa9d334c0947822",
+    "total_hot_swaps": 1,
+    "total_spinal_interceptions": 47,
+    "total_ticks_evaluated": 47
+  }
+}

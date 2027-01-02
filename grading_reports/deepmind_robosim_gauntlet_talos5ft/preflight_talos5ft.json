@@ -1,0 +1,15 @@
+{
+  "mode": "sim",
+  "robot": "talos5ft",
+  "tasks": [
+    "humanoid_cube_in_bowl",
+    "humanoid_peg_in_plate",
+    "humanoid_two_block_stack"
+  ],
+  "preflight": {
+    "humanoid_cube_in_bowl": [],
+    "humanoid_peg_in_plate": [],
+    "humanoid_two_block_stack": []
+  },
+  "ok": true
+}
