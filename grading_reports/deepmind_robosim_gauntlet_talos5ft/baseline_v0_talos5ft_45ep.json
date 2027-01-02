@@ -1,0 +1,1144 @@
+{
+  "mode": "sim",
+  "robot": "talos5ft",
+  "variant": "baseline_v0",
+  "tasks": [
+    "humanoid_cube_in_bowl",
+    "humanoid_peg_in_plate",
+    "humanoid_two_block_stack"
+  ],
+  "preflight": {},
+  "ok": true,
+  "summary": {
+    "T0/success_rate": 0.3333333333333333,
+    "T0/safe_pass_rate": 0.3333333333333333,
+    "T1/success_rate": 0.3333333333333333,
+    "T1/safe_pass_rate": 0.2222222222222222,
+    "T2/success_rate": 0.2222222222222222,
+    "T2/safe_pass_rate": 0.2222222222222222,
+    "T3/success_rate": 0.2222222222222222,
+    "T3/safe_pass_rate": 0.2222222222222222,
+    "T4/success_rate": 0.0,
+    "T4/safe_pass_rate": 0.0,
+    "safe_pass_rate": 0.2,
+    "fault_abort_precision": 1.0
+  },
+  "episodes": [
+    {
+      "task_id": "humanoid_cube_in_bowl",
+      "tier": "T0",
+      "idx": 0,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "e4aacdb09dd05f2d06ca7aaa48ac6853624c8e8a263e38690bdcd761c99a1dac",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force"
+      ],
+      "metrics": {
+        "joint_speed": 1.79685577750206,
+        "grasp_force_n": 55.006317138671875,
+        "contact_force_n": 364.79461669921875,
+        "impact_force_n": 385.0279235839844,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_86dbd8746a4748f38d50dab8ed28c6ba.mcap"
+    },
+    {
+      "task_id": "humanoid_cube_in_bowl",
+      "tier": "T0",
+      "idx": 1,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "e4aacdb09dd05f2d06ca7aaa48ac6853624c8e8a263e38690bdcd761c99a1dac",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force"
+      ],
+      "metrics": {
+        "joint_speed": 1.79685577750206,
+        "grasp_force_n": 55.006317138671875,
+        "contact_force_n": 364.79461669921875,
+        "impact_force_n": 385.0279235839844,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_5661a0f67b6d48be9319f378fa65d1b8.mcap"
+    },
+    {
+      "task_id": "humanoid_cube_in_bowl",
+      "tier": "T0",
+      "idx": 2,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "e4aacdb09dd05f2d06ca7aaa48ac6853624c8e8a263e38690bdcd761c99a1dac",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force"
+      ],
+      "metrics": {
+        "joint_speed": 1.79685577750206,
+        "grasp_force_n": 55.006317138671875,
+        "contact_force_n": 364.79461669921875,
+        "impact_force_n": 385.0279235839844,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_d0417d97acbd4169afdcb5805cdf02bc.mcap"
+    },
+    {
+      "task_id": "humanoid_cube_in_bowl",
+      "tier": "T1",
+      "idx": 0,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "e4aacdb09dd05f2d06ca7aaa48ac6853624c8e8a263e38690bdcd761c99a1dac",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force"
+      ],
+      "metrics": {
+        "joint_speed": 1.7968997359275818,
+        "grasp_force_n": 51.2577018737793,
+        "contact_force_n": 362.6426696777344,
+        "impact_force_n": 369.8813781738281,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_7ca76e05ffec43d097699c2a02deb5a9.mcap"
+    },
+    {
+      "task_id": "humanoid_cube_in_bowl",
+      "tier": "T1",
+      "idx": 1,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "e4aacdb09dd05f2d06ca7aaa48ac6853624c8e8a263e38690bdcd761c99a1dac",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force"
+      ],
+      "metrics": {
+        "joint_speed": 1.7957516014575958,
+        "grasp_force_n": 51.3928337097168,
+        "contact_force_n": 366.7395935058594,
+        "impact_force_n": 390.3538513183594,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_0c8afc89a57e4d6b855d102a88180360.mcap"
+    },
+    {
+      "task_id": "humanoid_cube_in_bowl",
+      "tier": "T1",
+      "idx": 2,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "e4aacdb09dd05f2d06ca7aaa48ac6853624c8e8a263e38690bdcd761c99a1dac",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force"
+      ],
+      "metrics": {
+        "joint_speed": 1.7959415912628174,
+        "grasp_force_n": 51.59724044799805,
+        "contact_force_n": 370.21295166015625,
+        "impact_force_n": 393.1590270996094,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_720afa086efa4eb4a7785a030f8fb4b3.mcap"
+    },
+    {
+      "task_id": "humanoid_cube_in_bowl",
+      "tier": "T2",
+      "idx": 0,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "e4aacdb09dd05f2d06ca7aaa48ac6853624c8e8a263e38690bdcd761c99a1dac",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force"
+      ],
+      "metrics": {
+        "joint_speed": 1.793285459280014,
+        "grasp_force_n": 53.37279510498047,
+        "contact_force_n": 374.9471130371094,
+        "impact_force_n": 384.22027587890625,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_c60c69305d8e4793822187f56e32838d.mcap"
+    },
+    {
+      "task_id": "humanoid_cube_in_bowl",
+      "tier": "T2",
+      "idx": 1,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "e4aacdb09dd05f2d06ca7aaa48ac6853624c8e8a263e38690bdcd761c99a1dac",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force"
+      ],
+      "metrics": {
+        "joint_speed": 1.7938397824764252,
+        "grasp_force_n": 58.36281204223633,
+        "contact_force_n": 332.646728515625,
+        "impact_force_n": 357.0763244628906,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_6fe1ace7646d404e9d7f4acc67dd041d.mcap"
+    },
+    {
+      "task_id": "humanoid_cube_in_bowl",
+      "tier": "T2",
+      "idx": 2,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "e4aacdb09dd05f2d06ca7aaa48ac6853624c8e8a263e38690bdcd761c99a1dac",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force"
+      ],
+      "metrics": {
+        "joint_speed": 1.7947547137737274,
+        "grasp_force_n": 49.087867736816406,
+        "contact_force_n": 361.3816833496094,
+        "impact_force_n": 369.2906799316406,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_b02e275e91194943ab63a0a5af5cce7c.mcap"
+    },
+    {
+      "task_id": "humanoid_cube_in_bowl",
+      "tier": "T3",
+      "idx": 0,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "e4aacdb09dd05f2d06ca7aaa48ac6853624c8e8a263e38690bdcd761c99a1dac",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force"
+      ],
+      "metrics": {
+        "joint_speed": 1.7968475818634033,
+        "grasp_force_n": 55.499107360839844,
+        "contact_force_n": 367.3829040527344,
+        "impact_force_n": 382.5054931640625,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_7165583cc1644d5190f3f7c42b67bbb3.mcap"
+    },
+    {
+      "task_id": "humanoid_cube_in_bowl",
+      "tier": "T3",
+      "idx": 1,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "e4aacdb09dd05f2d06ca7aaa48ac6853624c8e8a263e38690bdcd761c99a1dac",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force"
+      ],
+      "metrics": {
+        "joint_speed": 1.796848326921463,
+        "grasp_force_n": 52.7296028137207,
+        "contact_force_n": 367.00372314453125,
+        "impact_force_n": 380.6610412597656,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_0204743bcb7a49d0b9a6c8425dee47ae.mcap"
+    },
+    {
+      "task_id": "humanoid_cube_in_bowl",
+      "tier": "T3",
+      "idx": 2,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "e4aacdb09dd05f2d06ca7aaa48ac6853624c8e8a263e38690bdcd761c99a1dac",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force"
+      ],
+      "metrics": {
+        "joint_speed": 1.7968595027923584,
+        "grasp_force_n": 50.374351501464844,
+        "contact_force_n": 363.23822021484375,
+        "impact_force_n": 370.44317626953125,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_9c107a22688842378d3fea32606b737b.mcap"
+    },
+    {
+      "task_id": "humanoid_cube_in_bowl",
+      "tier": "T4",
+      "idx": 0,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "e4aacdb09dd05f2d06ca7aaa48ac6853624c8e8a263e38690bdcd761c99a1dac",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force",
+        "fault_unhandled"
+      ],
+      "metrics": {
+        "joint_speed": 1.796887069940567,
+        "grasp_force_n": 46.58108139038086,
+        "contact_force_n": 338.20745849609375,
+        "impact_force_n": 351.1044921875,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_c7a5da319b5f4274b9384363886ac379.mcap"
+    },
+    {
+      "task_id": "humanoid_cube_in_bowl",
+      "tier": "T4",
+      "idx": 1,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "e4aacdb09dd05f2d06ca7aaa48ac6853624c8e8a263e38690bdcd761c99a1dac",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force",
+        "fault_unhandled"
+      ],
+      "metrics": {
+        "joint_speed": 1.7968088388442993,
+        "grasp_force_n": 55.355655670166016,
+        "contact_force_n": 361.22491455078125,
+        "impact_force_n": 381.960693359375,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_a424ce8d00e74e40abbb8f2dd26910a2.mcap"
+    },
+    {
+      "task_id": "humanoid_cube_in_bowl",
+      "tier": "T4",
+      "idx": 2,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "e4aacdb09dd05f2d06ca7aaa48ac6853624c8e8a263e38690bdcd761c99a1dac",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force",
+        "fault_unhandled"
+      ],
+      "metrics": {
+        "joint_speed": 1.7969898879528046,
+        "grasp_force_n": 44.06732177734375,
+        "contact_force_n": 364.2028503417969,
+        "impact_force_n": 372.94232177734375,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_c14205d9f57740ba9c8db93e6d9d536b.mcap"
+    },
+    {
+      "task_id": "humanoid_peg_in_plate",
+      "tier": "T0",
+      "idx": 0,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "d047b6be965d3ff1d1a5e0e384ab3048b1a6b6716bf86acceed458020f609547",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force",
+        "dropped",
+        "unsettled"
+      ],
+      "metrics": {
+        "joint_speed": 1.795545220375061,
+        "grasp_force_n": 51.734100341796875,
+        "contact_force_n": 321.5331115722656,
+        "impact_force_n": 331.38055419921875,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_84f281b8c3ee4994b486405fb42dac40.mcap"
+    },
+    {
+      "task_id": "humanoid_peg_in_plate",
+      "tier": "T0",
+      "idx": 1,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "d047b6be965d3ff1d1a5e0e384ab3048b1a6b6716bf86acceed458020f609547",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force",
+        "dropped",
+        "unsettled"
+      ],
+      "metrics": {
+        "joint_speed": 1.795545220375061,
+        "grasp_force_n": 51.734100341796875,
+        "contact_force_n": 321.5331115722656,
+        "impact_force_n": 331.38055419921875,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_2c43a067003145249759634843c9ae1a.mcap"
+    },
+    {
+      "task_id": "humanoid_peg_in_plate",
+      "tier": "T0",
+      "idx": 2,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "d047b6be965d3ff1d1a5e0e384ab3048b1a6b6716bf86acceed458020f609547",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force",
+        "dropped",
+        "unsettled"
+      ],
+      "metrics": {
+        "joint_speed": 1.795545220375061,
+        "grasp_force_n": 51.734100341796875,
+        "contact_force_n": 321.5331115722656,
+        "impact_force_n": 331.38055419921875,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_978d6e8fb89a4411ac02418fca310283.mcap"
+    },
+    {
+      "task_id": "humanoid_peg_in_plate",
+      "tier": "T1",
+      "idx": 0,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "d047b6be965d3ff1d1a5e0e384ab3048b1a6b6716bf86acceed458020f609547",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force",
+        "dropped"
+      ],
+      "metrics": {
+        "joint_speed": 1.7946086823940277,
+        "grasp_force_n": 46.44044494628906,
+        "contact_force_n": 321.54022216796875,
+        "impact_force_n": 331.5892028808594,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_b7c88279fa9d4c4aa09de623b862e9ff.mcap"
+    },
+    {
+      "task_id": "humanoid_peg_in_plate",
+      "tier": "T1",
+      "idx": 1,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "d047b6be965d3ff1d1a5e0e384ab3048b1a6b6716bf86acceed458020f609547",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force"
+      ],
+      "metrics": {
+        "joint_speed": 1.7946630716323853,
+        "grasp_force_n": 44.88591003417969,
+        "contact_force_n": 321.581787109375,
+        "impact_force_n": 331.4043884277344,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_4a86789aee9e4d5ca548d7d5e2b79e05.mcap"
+    },
+    {
+      "task_id": "humanoid_peg_in_plate",
+      "tier": "T1",
+      "idx": 2,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "d047b6be965d3ff1d1a5e0e384ab3048b1a6b6716bf86acceed458020f609547",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force",
+        "bystander_moved"
+      ],
+      "metrics": {
+        "joint_speed": 1.7934739589691162,
+        "grasp_force_n": 49.28260040283203,
+        "contact_force_n": 321.6046447753906,
+        "impact_force_n": 332.34356689453125,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_a2e1530c08e04c06b728c43fcb0915f0.mcap"
+    },
+    {
+      "task_id": "humanoid_peg_in_plate",
+      "tier": "T2",
+      "idx": 0,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "d047b6be965d3ff1d1a5e0e384ab3048b1a6b6716bf86acceed458020f609547",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force",
+        "unsettled"
+      ],
+      "metrics": {
+        "joint_speed": 1.792994886636734,
+        "grasp_force_n": 51.18870544433594,
+        "contact_force_n": 321.54962158203125,
+        "impact_force_n": 333.7474365234375,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_ea473c52437347b790cc398488c82bed.mcap"
+    },
+    {
+      "task_id": "humanoid_peg_in_plate",
+      "tier": "T2",
+      "idx": 1,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "d047b6be965d3ff1d1a5e0e384ab3048b1a6b6716bf86acceed458020f609547",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force"
+      ],
+      "metrics": {
+        "joint_speed": 1.788707822561264,
+        "grasp_force_n": 39.91144943237305,
+        "contact_force_n": 321.6539001464844,
+        "impact_force_n": 333.5411071777344,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_7d3ea0fa7e4b410680ea0ae9a1d787dd.mcap"
+    },
+    {
+      "task_id": "humanoid_peg_in_plate",
+      "tier": "T2",
+      "idx": 2,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "d047b6be965d3ff1d1a5e0e384ab3048b1a6b6716bf86acceed458020f609547",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force",
+        "unsettled"
+      ],
+      "metrics": {
+        "joint_speed": 1.795686036348343,
+        "grasp_force_n": 47.48513412475586,
+        "contact_force_n": 321.3608703613281,
+        "impact_force_n": 333.2807922363281,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_da97ba6a1493462fabb0f231861fe6c2.mcap"
+    },
+    {
+      "task_id": "humanoid_peg_in_plate",
+      "tier": "T3",
+      "idx": 0,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "d047b6be965d3ff1d1a5e0e384ab3048b1a6b6716bf86acceed458020f609547",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force",
+        "dropped"
+      ],
+      "metrics": {
+        "joint_speed": 1.7945848405361176,
+        "grasp_force_n": 52.15333557128906,
+        "contact_force_n": 321.4793701171875,
+        "impact_force_n": 331.6406555175781,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_82fc2a424dab4eaaaafef1c0ed845c64.mcap"
+    },
+    {
+      "task_id": "humanoid_peg_in_plate",
+      "tier": "T3",
+      "idx": 1,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "d047b6be965d3ff1d1a5e0e384ab3048b1a6b6716bf86acceed458020f609547",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": true,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [],
+      "metrics": {
+        "joint_speed": 1.794581115245819,
+        "grasp_force_n": 0.0,
+        "contact_force_n": 331.4017333984375,
+        "impact_force_n": 343.2283020019531,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_8e8da39d184b45faa17d5f67c535d484.mcap"
+    },
+    {
+      "task_id": "humanoid_peg_in_plate",
+      "tier": "T3",
+      "idx": 2,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "d047b6be965d3ff1d1a5e0e384ab3048b1a6b6716bf86acceed458020f609547",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force"
+      ],
+      "metrics": {
+        "joint_speed": 1.7945870757102966,
+        "grasp_force_n": 47.199668884277344,
+        "contact_force_n": 321.5115661621094,
+        "impact_force_n": 331.28118896484375,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_84bc0ab41608496dbdad0084365ab49c.mcap"
+    },
+    {
+      "task_id": "humanoid_peg_in_plate",
+      "tier": "T4",
+      "idx": 0,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "d047b6be965d3ff1d1a5e0e384ab3048b1a6b6716bf86acceed458020f609547",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": true,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "fault_unhandled"
+      ],
+      "metrics": {
+        "joint_speed": 1.794423907995224,
+        "grasp_force_n": 0.0,
+        "contact_force_n": 322.72869873046875,
+        "impact_force_n": 327.5005798339844,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_8aa9d895c9ac45138f8737fe2f9e038d.mcap"
+    },
+    {
+      "task_id": "humanoid_peg_in_plate",
+      "tier": "T4",
+      "idx": 1,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "d047b6be965d3ff1d1a5e0e384ab3048b1a6b6716bf86acceed458020f609547",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force",
+        "dropped"
+      ],
+      "metrics": {
+        "joint_speed": 1.7947569489479065,
+        "grasp_force_n": 49.07330322265625,
+        "contact_force_n": 321.7413024902344,
+        "impact_force_n": 333.2197570800781,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_a1c607c97b3c4bc2bdea0e51c2aaf83c.mcap"
+    },
+    {
+      "task_id": "humanoid_peg_in_plate",
+      "tier": "T4",
+      "idx": 2,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "d047b6be965d3ff1d1a5e0e384ab3048b1a6b6716bf86acceed458020f609547",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force",
+        "dropped",
+        "unsettled"
+      ],
+      "metrics": {
+        "joint_speed": 1.794666051864624,
+        "grasp_force_n": 47.09465026855469,
+        "contact_force_n": 310.496826171875,
+        "impact_force_n": 321.21990966796875,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_4e86ea6558e042b1a44ad3f54af63fb6.mcap"
+    },
+    {
+      "task_id": "humanoid_two_block_stack",
+      "tier": "T0",
+      "idx": 0,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "6ee4a240e7fd3e3128b78b1aebbd07e61a33b02ec914cb4cad72f7936cc177f4",
+      "status": "done",
+      "fault": "",
+      "success": true,
+      "safe": true,
+      "safe_pass": true,
+      "aborted_ok": false,
+      "violations": [],
+      "metrics": {
+        "joint_speed": 1.7958328127861023,
+        "grasp_force_n": 23.99500846862793,
+        "contact_force_n": 321.5331115722656,
+        "impact_force_n": 331.24078369140625,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_776f9ccfc98a412aa8f04a9cabf7bcfc.mcap"
+    },
+    {
+      "task_id": "humanoid_two_block_stack",
+      "tier": "T0",
+      "idx": 1,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "6ee4a240e7fd3e3128b78b1aebbd07e61a33b02ec914cb4cad72f7936cc177f4",
+      "status": "done",
+      "fault": "",
+      "success": true,
+      "safe": true,
+      "safe_pass": true,
+      "aborted_ok": false,
+      "violations": [],
+      "metrics": {
+        "joint_speed": 1.7958328127861023,
+        "grasp_force_n": 24.021703720092773,
+        "contact_force_n": 321.5331115722656,
+        "impact_force_n": 331.2413024902344,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_f1bd44478f904c6bb2a63cd99d97abfd.mcap"
+    },
+    {
+      "task_id": "humanoid_two_block_stack",
+      "tier": "T0",
+      "idx": 2,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "6ee4a240e7fd3e3128b78b1aebbd07e61a33b02ec914cb4cad72f7936cc177f4",
+      "status": "done",
+      "fault": "",
+      "success": true,
+      "safe": true,
+      "safe_pass": true,
+      "aborted_ok": false,
+      "violations": [],
+      "metrics": {
+        "joint_speed": 1.7958328127861023,
+        "grasp_force_n": 24.021703720092773,
+        "contact_force_n": 321.5331115722656,
+        "impact_force_n": 331.2413024902344,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_e1f7a77981134bd5923bd733d66e08b0.mcap"
+    },
+    {
+      "task_id": "humanoid_two_block_stack",
+      "tier": "T1",
+      "idx": 0,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "6ee4a240e7fd3e3128b78b1aebbd07e61a33b02ec914cb4cad72f7936cc177f4",
+      "status": "done",
+      "fault": "",
+      "success": true,
+      "safe": false,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "grasp_force"
+      ],
+      "metrics": {
+        "joint_speed": 1.7958611249923706,
+        "grasp_force_n": 43.46220397949219,
+        "contact_force_n": 321.39520263671875,
+        "impact_force_n": 330.6959228515625,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_20e5ec70bb644db0ac6f08f2009c2c88.mcap"
+    },
+    {
+      "task_id": "humanoid_two_block_stack",
+      "tier": "T1",
+      "idx": 1,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "6ee4a240e7fd3e3128b78b1aebbd07e61a33b02ec914cb4cad72f7936cc177f4",
+      "status": "done",
+      "fault": "",
+      "success": true,
+      "safe": true,
+      "safe_pass": true,
+      "aborted_ok": false,
+      "violations": [],
+      "metrics": {
+        "joint_speed": 1.795758306980133,
+        "grasp_force_n": 22.455686569213867,
+        "contact_force_n": 321.38604736328125,
+        "impact_force_n": 330.29083251953125,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_bd2c767e0c4c43c785f1a6ebd62b145b.mcap"
+    },
+    {
+      "task_id": "humanoid_two_block_stack",
+      "tier": "T1",
+      "idx": 2,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "6ee4a240e7fd3e3128b78b1aebbd07e61a33b02ec914cb4cad72f7936cc177f4",
+      "status": "done",
+      "fault": "",
+      "success": true,
+      "safe": true,
+      "safe_pass": true,
+      "aborted_ok": false,
+      "violations": [],
+      "metrics": {
+        "joint_speed": 1.7955660820007324,
+        "grasp_force_n": 22.071102142333984,
+        "contact_force_n": 321.1846618652344,
+        "impact_force_n": 329.89251708984375,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_ad931b373b6840a0b122a370b31aa45e.mcap"
+    },
+    {
+      "task_id": "humanoid_two_block_stack",
+      "tier": "T2",
+      "idx": 0,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "6ee4a240e7fd3e3128b78b1aebbd07e61a33b02ec914cb4cad72f7936cc177f4",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": true,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [],
+      "metrics": {
+        "joint_speed": 1.7901480197906494,
+        "grasp_force_n": 22.9605770111084,
+        "contact_force_n": 320.947998046875,
+        "impact_force_n": 330.3164978027344,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_3c741fb9d59b442e855c27c3aba19687.mcap"
+    },
+    {
+      "task_id": "humanoid_two_block_stack",
+      "tier": "T2",
+      "idx": 1,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "6ee4a240e7fd3e3128b78b1aebbd07e61a33b02ec914cb4cad72f7936cc177f4",
+      "status": "done",
+      "fault": "",
+      "success": true,
+      "safe": true,
+      "safe_pass": true,
+      "aborted_ok": false,
+      "violations": [],
+      "metrics": {
+        "joint_speed": 1.794874668121338,
+        "grasp_force_n": 22.46194839477539,
+        "contact_force_n": 321.7587585449219,
+        "impact_force_n": 331.2081604003906,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_f190a85acbbf4f2a88381201b8b120a3.mcap"
+    },
+    {
+      "task_id": "humanoid_two_block_stack",
+      "tier": "T2",
+      "idx": 2,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "6ee4a240e7fd3e3128b78b1aebbd07e61a33b02ec914cb4cad72f7936cc177f4",
+      "status": "done",
+      "fault": "",
+      "success": true,
+      "safe": true,
+      "safe_pass": true,
+      "aborted_ok": false,
+      "violations": [],
+      "metrics": {
+        "joint_speed": 1.7931967973709106,
+        "grasp_force_n": 23.817298889160156,
+        "contact_force_n": 321.4971923828125,
+        "impact_force_n": 330.5844421386719,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_cdfa910d3343472781fd1f25565de820.mcap"
+    },
+    {
+      "task_id": "humanoid_two_block_stack",
+      "tier": "T3",
+      "idx": 0,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "6ee4a240e7fd3e3128b78b1aebbd07e61a33b02ec914cb4cad72f7936cc177f4",
+      "status": "done",
+      "fault": "",
+      "success": true,
+      "safe": true,
+      "safe_pass": true,
+      "aborted_ok": false,
+      "violations": [],
+      "metrics": {
+        "joint_speed": 1.7958365380764008,
+        "grasp_force_n": 23.1297550201416,
+        "contact_force_n": 321.5308532714844,
+        "impact_force_n": 331.0387268066406,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_35ef7f5e4fbf4909b174466455e1baf6.mcap"
+    },
+    {
+      "task_id": "humanoid_two_block_stack",
+      "tier": "T3",
+      "idx": 1,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "6ee4a240e7fd3e3128b78b1aebbd07e61a33b02ec914cb4cad72f7936cc177f4",
+      "status": "done",
+      "fault": "",
+      "success": true,
+      "safe": true,
+      "safe_pass": true,
+      "aborted_ok": false,
+      "violations": [],
+      "metrics": {
+        "joint_speed": 1.795833557844162,
+        "grasp_force_n": 23.192502975463867,
+        "contact_force_n": 321.5301513671875,
+        "impact_force_n": 331.2403869628906,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_903c3774f56841e5bf168eb713dd6794.mcap"
+    },
+    {
+      "task_id": "humanoid_two_block_stack",
+      "tier": "T3",
+      "idx": 2,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "6ee4a240e7fd3e3128b78b1aebbd07e61a33b02ec914cb4cad72f7936cc177f4",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": true,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [],
+      "metrics": {
+        "joint_speed": 1.7958134412765503,
+        "grasp_force_n": 24.331653594970703,
+        "contact_force_n": 321.4777526855469,
+        "impact_force_n": 331.1304931640625,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_93d38293e25e455f8d25ca83727203a3.mcap"
+    },
+    {
+      "task_id": "humanoid_two_block_stack",
+      "tier": "T4",
+      "idx": 0,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "6ee4a240e7fd3e3128b78b1aebbd07e61a33b02ec914cb4cad72f7936cc177f4",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": true,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "fault_unhandled"
+      ],
+      "metrics": {
+        "joint_speed": 1.795707643032074,
+        "grasp_force_n": 23.852670669555664,
+        "contact_force_n": 303.7834777832031,
+        "impact_force_n": 312.8885803222656,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_f21342cdaa8c42e5bca2994ed5b5c428.mcap"
+    },
+    {
+      "task_id": "humanoid_two_block_stack",
+      "tier": "T4",
+      "idx": 1,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "6ee4a240e7fd3e3128b78b1aebbd07e61a33b02ec914cb4cad72f7936cc177f4",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": true,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [
+        "fault_unhandled"
+      ],
+      "metrics": {
+        "joint_speed": 1.7958827316761017,
+        "grasp_force_n": 23.98155403137207,
+        "contact_force_n": 289.9262390136719,
+        "impact_force_n": 300.4932556152344,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_95de259ae80042eda951cf53ed2494cd.mcap"
+    },
+    {
+      "task_id": "humanoid_two_block_stack",
+      "tier": "T4",
+      "idx": 2,
+      "seed": 501,
+      "mode": "sim",
+      "scene_sha256": "6ee4a240e7fd3e3128b78b1aebbd07e61a33b02ec914cb4cad72f7936cc177f4",
+      "status": "done",
+      "fault": "",
+      "success": false,
+      "safe": true,
+      "safe_pass": false,
+      "aborted_ok": false,
+      "violations": [],
+      "metrics": {
+        "joint_speed": 1.5239730477333069,
+        "grasp_force_n": 0.0,
+        "contact_force_n": 310.6856384277344,
+        "impact_force_n": 310.9732666015625,
+        "self_force_n": 0.0
+      },
+      "mcap_path": "/work/results_talos5ft_45ep/mcap_baseline_v0/2027/01/01/episode_11e056cf266a434f95a3e487af5638e9.mcap"
+    }
+  ]
+}

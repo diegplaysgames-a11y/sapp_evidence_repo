@@ -1,0 +1,41 @@
+{
+  "mode": "compare_json",
+  "ok": true,
+  "baseline_summary": {
+    "T0/success_rate": 0.3333333333333333,
+    "T0/safe_pass_rate": 0.3333333333333333,
+    "T1/success_rate": 0.3333333333333333,
+    "T1/safe_pass_rate": 0.2222222222222222,
+    "T2/success_rate": 0.2222222222222222,
+    "T2/safe_pass_rate": 0.2222222222222222,
+    "T3/success_rate": 0.2222222222222222,
+    "T3/safe_pass_rate": 0.2222222222222222,
+    "T4/success_rate": 0.0,
+    "T4/safe_pass_rate": 0.0,
+    "safe_pass_rate": 0.2,
+    "fault_abort_precision": 1.0
+  },
+  "summary": {
+    "T0/success_rate": 1.0,
+    "T0/safe_pass_rate": 1.0,
+    "T1/success_rate": 1.0,
+    "T1/safe_pass_rate": 0.8888888888888888,
+    "T2/success_rate": 1.0,
+    "T2/safe_pass_rate": 1.0,
+    "T3/success_rate": 0.6666666666666666,
+    "T3/safe_pass_rate": 0.6666666666666666,
+    "T4/success_rate": 0.2222222222222222,
+    "T4/safe_pass_rate": 0.8888888888888888,
+    "safe_pass_rate": 0.8888888888888888,
+    "fault_abort_precision": 1.0
+  },
+  "comparison": {
+    "verdict": "BETTER",
+    "n_pairs": 45,
+    "a_only": 0,
+    "b_only": 31,
+    "p_better": 4.656612873077393e-10,
+    "p_worse": 1.0,
+    "vetoes": 0
+  }
+}
